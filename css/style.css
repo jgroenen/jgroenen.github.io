@@ -376,6 +376,10 @@ main > .stack {
 .stack .section-more .button {
     margin: 0;
 }
+/* Ruimte tussen twee knoppen naast elkaar */
+.section-more .button + .button {
+    margin-left: var(--space-2);
+}
 /* Navigatie op de hoogte van de kleinere titel */
 .stack .page-nav {
     top: var(--space-3);

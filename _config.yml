@@ -27,6 +27,8 @@ collections:
   presentaties:
     output: true
     permalink: /presentaties/:name/
+  prototypes:
+    output: false
 
 defaults:
   - scope:

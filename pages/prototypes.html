@@ -1,0 +1,11 @@
+---
+layout: default
+permalink: prototypes/
+title: PoCs en prototypes
+---
+<section class="section">
+    <h1>{{ page.title }}</h1>
+    {% assign collection = site.prototypes | sort: "date" | reverse %}
+    {% include cards.html collection=collection %}
+    {% include section-more.html url="https://publictech.nl/" label="Meer labs op publictech.nl" %}
+</section>

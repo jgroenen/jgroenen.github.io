@@ -12,6 +12,13 @@ Per kaart een paar kleine previews en een knop naar het overzicht.
         <p class="section-text">{{ site.about }}</p>
     </section>
 
+    <section class="section" id="prototypes" style="--tab: var(--jg-purple)">
+        <h1><a href="/prototypes/">PoCs en prototypes</a></h1>
+        {% assign collection = site.prototypes | sort: "date" | reverse %}
+        {% include cards.html collection=collection limit=3 compact=true %}
+        {% include section-more.html url="/prototypes/" label="Bekijk alle prototypes" extra_url="https://publictech.nl/" extra_label="Meer labs op publictech.nl" %}
+    </section>
+
     <section class="section" id="projecten" style="--tab: var(--jg-red)">
         <h1><a href="/projecten/">Mijn Projecten</a></h1>
         {% assign projecten = site.data.projecten | where: "publicatie_status", "live" | reverse %}
