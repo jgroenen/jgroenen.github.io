@@ -4,6 +4,7 @@ teaser: Herbruikbare JSON-schema's voor vastgestelde standaarden en standaarden 
 date: 2024-02-08
 event: Prototype
 extern: https://www.algoritmeregister.org/schemas/
+screenshot: /img/prototypes/vit-schemas.jpg
 repo: https://github.com/Algoritmeregister/schemas
 tags: ['open source', 'algoritmeregister']
 ---

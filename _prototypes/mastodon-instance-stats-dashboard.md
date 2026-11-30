@@ -4,6 +4,7 @@ teaser: Dagelijks bijgewerkte statistieken over de Mastodon-instance social.over
 date: 2026-11-27
 event: Prototype
 extern: https://www.jgroenen.nl/mastodon-instance-stats-dashboard/
+screenshot: /img/prototypes/mastodon-instance-stats-dashboard.jpg
 repo: https://github.com/jgroenen/mastodon-instance-stats-dashboard
 tags: ['open source', 'social web']
 ---

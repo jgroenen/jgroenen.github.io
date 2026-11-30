@@ -182,6 +182,19 @@ main > .section {
     margin-right: var(--space-1);
     vertical-align: -1px;
 }
+/* Screenshot van een prototype, strak met een haarlijn */
+.card-screenshot {
+    display: block;
+    margin: var(--space-3) 0;
+}
+.card-screenshot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-xs);
+    box-shadow: 0 0 0 1px var(--line);
+}
+
 /* Tijdlijn van deelprojecten in een kaart: bolletjes met een lijn erdoor */
 .card-timeline {
     list-style: none;
