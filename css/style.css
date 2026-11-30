@@ -52,7 +52,7 @@ main > .section {
 /* ===== Sectie: een witte kaart op papier ===== */
 .section {
     background: var(--card);
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-xs);
     box-shadow: 0 0 0 1px var(--line);
     padding: 0;
     max-width: var(--column-main);
@@ -169,15 +169,66 @@ main > .section {
     padding: 2px var(--space-1);
 }
 .card-active .card-year {
-    background: var(--accent);
-    color: white;
+    color: var(--accent);
+    font-weight: 600;
+}
+.card-active .card-year::before {
+    content: "";
+    display: inline-block;
     width: var(--space-2);
     height: var(--space-2);
-    border-radius: 10px;
-    font-size: 0;
-    padding: 0;
-    margin: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    margin-right: var(--space-1);
+    vertical-align: -1px;
 }
+/* Tijdlijn van deelprojecten in een kaart: bolletjes met een lijn erdoor */
+.card-timeline {
+    list-style: none;
+    margin: var(--space-3) 0 0;
+    padding: 0;
+    position: relative;
+}
+.card-timeline::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 8px;
+    bottom: 8px;
+    border-left: 2px solid var(--line);
+}
+.card-timeline li {
+    position: relative;
+    padding: 0 0 var(--space-3) var(--space-5);
+    line-height: 1.4em;
+}
+.card-timeline li:last-child {
+    padding-bottom: 0;
+}
+.card-timeline li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 2px solid var(--accent);
+}
+.card-timeline-klant,
+.card-timeline-tekst {
+    color: var(--muted);
+}
+.card-timeline-tekst {
+    font-size: 0.9em;
+}
+.card-timeline-jaar {
+    font-size: 0.8em;
+    color: var(--muted);
+    white-space: nowrap;
+}
+
 .cards-header {
     text-align: center;
 }
@@ -187,7 +238,7 @@ main > .section {
 
 /* ===== Atomen ===== */
 .button {
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-xs);
     background: var(--accent);
     color: var(--card);
     padding: 10px 20px;
@@ -233,7 +284,7 @@ main > .section {
 /* ===== Kop van de site ===== */
 .banner-image {
     width: 100%;
-    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    border-radius: var(--radius-xs) var(--radius-xs) 0 0;
 }
 .profile-image {
     border-radius: 100%;
@@ -268,12 +319,12 @@ main > .section {
     height: 48px;
     padding: 10px;
     box-sizing: border-box;
-    background: var(--card);
-    border-radius: var(--radius-md);
-    box-shadow: 0 0 0 1px var(--line);
+    background: transparent;
+    border-radius: var(--radius-xs);
 }
+/* Lichte tint werkt op zowel de witte kaart als het papier van het menu */
 .profile-link:hover {
-    background: var(--paper);
+    background: var(--line);
 }
 .profile-link img {
     width: 100%;
@@ -331,9 +382,9 @@ main > .section {
     justify-content: center;
 }
 
-/* ===== Kaartenbak: kaarten achter elkaar in plaats van onder elkaar =====
-   Alle kaarten zijn open. Elke volgende kaart ligt een stukje over de
-   onderrand van de vorige, met een randje in zijn eigen kleur (--tab).
+/* ===== Kaartenbak: secties strak onder elkaar in één paneel =====
+   Geen afgeronde hoeken of overlap: elke sectie begint met een rechte
+   lijn in zijn eigen kleur (--tab).
    Compact: kleine titels, kleine previews, weinig witruimte. */
 main > .stack {
     margin-left: 20px;
@@ -341,27 +392,22 @@ main > .stack {
     max-width: var(--column-main);
 }
 .stack {
-    --stack-radius: var(--radius-lg);
-    --stack-overlap: var(--space-3);
     display: flex;
     flex-direction: column;
     margin-bottom: 18px;
+    background: var(--card);
+    border-radius: var(--radius-xs);
+    box-shadow: 0 0 0 1px var(--line);
+    overflow: hidden;
 }
 .stack > .section {
     min-width: 0;
     max-width: none;
     margin: 0;
     padding-bottom: var(--space-1);
-    border-radius: var(--stack-radius);
+    border-radius: 0;
     border-top: 3px solid var(--tab, var(--line));
-    box-shadow: 0 0 0 1px var(--line), 0 -2px 8px rgba(0, 0, 0, 0.05);
-}
-/* Over de onderrand van de vorige kaart; die krijgt daar extra ruimte voor */
-.stack > .section + .section {
-    margin-top: calc(-1 * var(--stack-overlap));
-}
-.stack > .section:not(:last-child) {
-    padding-bottom: calc(var(--space-1) + var(--stack-overlap));
+    box-shadow: none;
 }
 .stack > .section > h1 {
     font-size: 1.4em;
@@ -372,6 +418,12 @@ main > .stack {
 }
 .stack .section-more {
     margin: var(--space-3) var(--space-5) var(--space-4);
+    position: relative;
+}
+/* Na previews schuift de knop omhoog over de vervagende laatste preview */
+.stack .card-compact + .section-more,
+.stack section + .section-more {
+    margin-top: calc(-1 * var(--space-6));
 }
 .stack .section-more .button {
     margin: 0;
@@ -402,6 +454,12 @@ main > .stack {
 .card-compact .card-logo img {
     width: var(--space-6);
     height: var(--space-6);
+}
+/* Laatste preview boven de knop vervaagt: de lijst loopt verder */
+.stack .card-compact:has(+ .section-more),
+.stack section:has(+ .section-more) > .card-compact:last-child {
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.15) 45%, transparent 75%);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.15) 45%, transparent 75%);
 }
 .card-compact h2 {
     font-size: 1em;
@@ -435,7 +493,7 @@ main > .stack {
     align-items: center;
     gap: .6rem;
     padding: .6rem 1rem;
-    border-radius: var(--radius-md);
+    border-radius: var(--radius-xs);
     border: 1px solid var(--mastodon);
     background: var(--card);
     color: #111;
@@ -483,6 +541,6 @@ main > .stack {
         margin-left: 0;
     }
     .stack {
-        --stack-radius: 0;
+        border-radius: 0;
     }
 }

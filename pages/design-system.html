@@ -105,7 +105,7 @@ stylesheets:
     <p>Tags (<code>.tag</code>, via <code>tag-list.html</code>) zijn klikbaar: ze filteren de kaarten op de pagina.</p>
 
     <h2>Moleculen</h2>
-    <p><code>org-card.html</code> is de kaart voor projecten, communities en resources uit <code>_data/</code>. Met <code>years=true</code> komen er jaartallen bij en krijgt een lopend project een rood bolletje; met <code>quote=true</code> staat de omschrijving er als citaat bij.</p>
+    <p><code>org-card.html</code> is de kaart voor projecten, communities en resources uit <code>_data/</code>. Met <code>years=true</code> komen er jaartallen bij en krijgt een lopend project een rood bolletje met "startdatum - heden"; met <code>quote=true</code> staat de omschrijving er als citaat bij.</p>
     {% assign projecten = site.data.projecten | where: "publicatie_status", "live" | reverse %}
     {% include org-card.html item=projecten.first years=true %}
     {% assign tools = site.data.tools | where: "publicatie_status", "live" %}

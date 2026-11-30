@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#000"/>
+  <g fill="none" stroke="#3ddc4a" stroke-width="3" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="200" text-anchor="middle">
+    <text x="100" y="102" font-size="46" fill="#3ddc4a" stroke="none" letter-spacing="2">slim</text>
+    <text x="100" y="134" font-size="20" fill="#3ddc4a" stroke="none" letter-spacing="3">webdesign</text>
+  </g>
+</svg>

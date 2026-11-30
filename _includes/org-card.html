@@ -3,6 +3,8 @@ Kaart voor een project, community of resource uit _data.
 Parameters: item, quote (omschrijving als citaat tonen),
 more (tekst achter de titel in de link), years (van-tot tonen en lopend markeren),
 compact (kleine preview: logo, kopje, titel als link en organisatie).
+Heeft het item een lijst `projecten` (titel, klant of rol, omschrijving, url, jaar),
+dan komen die als tijdlijn onder de kaart.
 {% endcomment %}
 {% assign card_item = include.item %}
 {% assign kicker = card_item.rol | default: card_item.opdracht | default: card_item.type %}
@@ -30,13 +32,24 @@ compact (kleine preview: logo, kopje, titel als link en organisatie).
     {% endif %}
     <div class="card-inner">
         <div class="card-logo">
-            <a href="{{ card_item.org_url }}" aria-label="Naar de organisatiepagina van {{ card_item.org_naam }}">
+            {% if card_item.org_url %}<a href="{{ card_item.org_url }}" aria-label="Naar de organisatiepagina van {{ card_item.org_naam }}">{% endif %}
                 <img src="{{ card_item.org_logo | default: site.data.person.picture | relative_url }}" width="48" height="48" alt="{{ card_item.org_naam }} logo">
-            </a>
+            {% if card_item.org_url %}</a>{% endif %}
         </div>
         <div class="card-body">
             <h2><span class="card-kicker">{{ kicker }}</span><br>{{ card_item.titel }}</h2>
-            <p class="card-subtitle"><a href="{{ card_item.org_url }}">{{ card_item.org_naam }}</a></p>
+            <p class="card-subtitle">{% if card_item.org_url %}<a href="{{ card_item.org_url }}">{{ card_item.org_naam }}</a>{% else %}{{ card_item.org_naam }}{% endif %}</p>
+
+            {% if card_item.projecten %}
+            <ul class="card-timeline">
+                {% for sub in card_item.projecten %}
+                <li>
+                    <strong>{% if sub.url %}<a href="{{ sub.url }}">{{ sub.titel }}</a>{% else %}{{ sub.titel }}{% endif %}</strong>{% assign sub_label = sub.klant | default: sub.rol %}{% if sub_label %} <span class="card-timeline-klant">· {{ sub_label }}</span>{% endif %}{% if sub.jaar != "" and sub.jaar %} <span class="card-timeline-jaar">{{ sub.jaar }}</span>{% endif %}
+                    {% if sub.omschrijving != "" and sub.omschrijving %}<br><span class="card-timeline-tekst">{{ sub.omschrijving }}</span>{% endif %}
+                </li>
+                {% endfor %}
+            </ul>
+            {% endif %}
 
             {% if include.quote %}
             <p class="card-quote">"{{ card_item.omschrijving }}"</p>

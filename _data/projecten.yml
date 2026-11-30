@@ -1,48 +1,156 @@
 -
     publicatie_status: live
-    titel: Media Injection Platform Refactoring
-    rol: Platform Architect
-    org_naam: Media Injection
-    org_url: https://www.linkedin.com/company/media-injection/
-    org_logo: /img/logos/media-injection.jpg
-    url: https://www.mediainjection.com/
-    aanpak: null
-    omschrijving: Dit project is nog niet goed omschreven.
+    titel: "Websites en drukwerk"
+    rol: "ZZP Webdesign & ontwikkeling"
+    org_naam: Slim webdesign
+    org_url: 
+    org_logo: /img/logos/slim-webdesign.svg
+    url: 
+    aanpak: Traditioneel
+    omschrijving: "Websites en drukwerk als zzp'er onder de naam Slim webdesign."
     van: jan. 1900
     tot: jan. 1900
-    skills: null
+    skills: 
     star: 
-    tags: startup
+    tags: web, zzp
+    projecten:
+        -
+            titel: "Sinopia"
+            klant: ""
+            omschrijving: "Website."
+            jaar: ""
+        -
+            titel: "ArtsClub"
+            klant: ""
+            omschrijving: "Website."
+            jaar: ""
+        -
+            titel: "LIMSC"
+            klant: ""
+            omschrijving: "Congreswebsites en posters."
+            jaar: ""
+        -
+            titel: "Letterencongres"
+            klant: "Universiteit Leiden"
+            omschrijving: "Website en congresboekje."
+            jaar: ""
+        -
+            titel: "Tinbergen Lezingen"
+            klant: "Universiteit Leiden"
+            omschrijving: "Websites, gemaakt tijdens mijn studie."
+            jaar: ""
 -
     publicatie_status: live
-    titel: Media Injection Mobile App
-    rol: Product Lead
-    org_naam: Media Injection
-    org_url: https://www.linkedin.com/company/media-injection/
-    org_logo: /img/logos/media-injection.jpg
-    url: https://www.mediainjection.com/
-    aanpak: null
-    omschrijving: Outsourcing aansturen
-    van: jan. 1900
-    tot: jan. 1900
-    skills: null
+    titel: "Maatwerk web- en mobiele applicaties"
+    rol: "Product Lead"
+    org_naam: Thirdwave
+    org_url: https://www.thirdwave.nl/
+    org_logo: /img/logos/thirdwave.png
+    url: 
+    aanpak: Traditioneel
+    omschrijving: "Maatwerk web- en mobiele applicaties voor klanten van webbureau Thirdwave."
+    van: 2009
+    tot: 2012
+    skills: 
     star: 
-    tags: startup
+    tags: thirdwave
+    projecten:
+        -
+            titel: "Find a Lawyer / Zoek een Advocaat"
+            klant: "Nederlandse Orde van Advocaten"
+            omschrijving: "Publieke zoekdienst voor advocaten."
+            jaar: ""
+        -
+            titel: "Kwaliteitsmonitor"
+            klant: "Nederlandse Orde van Advocaten"
+            omschrijving: "Monitoring- en rapportagesysteem voor advocatenkantoren."
+            jaar: ""
+        -
+            titel: "Huurlastencalculator"
+            klant: "Bouwinvest"
+            omschrijving: "Rekenmodule voor maximale huur op basis van inkomen en lasten."
+            jaar: ""
+        -
+            titel: "Publicatiestraat"
+            klant: "Vilans"
+            omschrijving: "Publicatie- en kennisplatform."
+            jaar: ""
+        -
+            titel: "Twalk with Me"
+            klant: ""
+            omschrijving: "Interactieve campagne- en communitywebsite rond de wandeltocht van Wijnand Boon."
+            jaar: ""
+        -
+            titel: "Opleidings- en ledenomgeving"
+            klant: "Stichting Opleidingen Advocaten Amsterdam"
+            omschrijving: "Opleidings- en ledenomgeving."
+            jaar: ""
+        -
+            titel: "Donatiemodule"
+            klant: "Dokters van de Wereld"
+            omschrijving: "Module voor online doneren, met mogelijke betalingsintegratie."
+            jaar: ""
+        -
+            titel: "BW2"
+            klant: "Berghauser Pont"
+            omschrijving: "Digitale kennisomgeving voor Burgerlijk Wetboek Boek 2: Rechtspersonen, inclusief wetswijzigingen rond BV-recht."
+            jaar: ""
+        -
+            titel: "Bedrijfsportaal"
+            klant: "Afval Verwijdering Utrecht"
+            omschrijving: "Maatwerkwebapplicatie en bedrijfsportaal."
+            jaar: ""
+        -
+            titel: "Club Manager"
+            klant: ""
+            omschrijving: "Club- en ledenmanagementapplicatie."
+            jaar: ""
+        -
+            titel: "Eerste PvdD-app"
+            klant: "Partij voor de Dieren"
+            omschrijving: "Eerste app van de partij, met een eigen CMS-backend: destijds heel vernieuwend. Gaf mobiel toegang tot campagnemateriaal en het campagnecentrum, en werd later ook gebruikt rond de campagne van 2012."
+            jaar: ""
+        -
+            titel: "Beroepen Shaker"
+            klant: ""
+            omschrijving: "Interactieve campagnesite en keuzehulp voor beroepen."
+            jaar: ""
+        -
+            titel: "Nummerherkenning"
+            klant: "Politie, DJI, AIVD en MIVD"
+            omschrijving: "Systeem om geheimhoudernummers te herkennen en opname of verder gebruik van beschermde communicatie te voorkomen."
+            jaar: ""
 -
     publicatie_status: live
-    titel: Media Library
-    rol: Product Lead
+    titel: "Media Injection"
+    rol: "Platform Architect, Product Lead"
     org_naam: Media Injection
     org_url: https://www.linkedin.com/company/media-injection/
     org_logo: /img/logos/media-injection.jpg
-    url: https://www.mediainjection.com/
+    url: 
     aanpak: null
-    omschrijving: Ontwikkelen media library en browser extentie
-    van: jan. 1900
-    tot: jan. 1900
+    omschrijving: "Platformarchitectuur en productontwikkeling bij Media Injection."
+    van: 2012
+    tot: 2015
     skills: null
     star: 
     tags: startup
+    projecten:
+        -
+            titel: "Platform Refactoring"
+            rol: "Platform Architect"
+            omschrijving: ""
+            jaar: ""
+        -
+            titel: "Mobile App"
+            rol: "Product Lead"
+            omschrijving: "Outsourcing aansturen."
+            jaar: ""
+        -
+            titel: "Media Library"
+            rol: "Product Lead"
+            omschrijving: "Ontwikkelen media library en browserextensie."
+            jaar: ""
 -
     publicatie_status: live
     titel: The Next Ad
@@ -53,86 +161,93 @@
     url: https://nl.thenextad.com/
     aanpak: null
     omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
+    van: 2012
+    tot: 2015
     skills: null
     star: 
     tags: startup
 -
     publicatie_status: live
-    titel: Datapunt Amsterdam
-    rol: Technisch Adviseur, API Architect
+    titel: "Datalab Amsterdam"
+    rol: "Kwartiermaker, Strategisch Adviseur"
     org_naam: Gemeente Amsterdam
     org_url: https://www.linkedin.com/company/gemeente-amsterdam/
     org_logo: /img/logos/gemeente-amsterdam.jpg
-    url: https://data.amsterdam.nl/
+    url: 
     aanpak: Kwartiermaken
-    omschrijving: Opstarten van Datalab Amsterdam, dé data- en innovatiewerkplaats van de Gemeente Amsterdam. Eerste in zijn soort, daarna veel navolging gekregen. Intake en advies, methodeontwikkeling, productstrategie.
-    van: jan. 1900
-    tot: jan. 1900
+    omschrijving: "Opstarten van Datalab Amsterdam, dé data- en innovatiewerkplaats van de Gemeente Amsterdam. Eerste in zijn soort, daarna veel navolging gekregen. Intake en advies, methodeontwikkeling, productstrategie."
+    van: 2015
+    tot: 2020
     skills: strategie, productstrategie
     star: 
-    tags: datagedrevenwerken,startup,innovatie
--
-    publicatie_status: live
-    titel: Datalab Amsterdam
-    rol: Kwartiermaker, Strategisch Adviseur
-    org_naam: Gemeente Amsterdam
-    org_url: https://www.linkedin.com/company/gemeente-amsterdam/
-    org_logo: /img/logos/gemeente-amsterdam.jpg
-    url: https://www.amsterdam.nl/bestuur-organisatie/organisatie/overige/datalab-amsterdam/
-    aanpak: Kwartiermaken
-    omschrijving: Opstarten van Datalab Amsterdam, dé data- en innovatiewerkplaats van de Gemeente Amsterdam. Eerste in zijn soort, daarna veel navolging gekregen. Intake en advies, methodeontwikkeling, productstrategie.
-    van: jan. 1900
-    tot: jan. 1900
-    skills: strategie, productstrategie
-    star: 
-    tags: datagedrevenwerken,startup,innovatie
--
-    publicatie_status: live
-    titel: Fixxx “Straatnotes”
-    rol: Product Lead
-    org_naam: Gemeente Amsterdam
-    org_url: https://www.linkedin.com/company/gemeente-amsterdam/
-    org_logo: /img/logos/gemeente-amsterdam.jpg
-    url: 
-    aanpak: Agile Development
-    omschrijving: veilige communicatie straatcoaches, slimme analyse
-    van: jan. 1900
-    tot: jan. 1900
-    skills: null
-    star: 
-    tags: datagedrevenwerken,privacybydesign,commonground,innovatie,fixxx
--
-    publicatie_status: live
-    titel: Fixxx “Tourbuzz”
-    rol: Product Lead, Tech Lead
-    org_naam: Gemeente Amsterdam
-    org_url: https://www.linkedin.com/company/gemeente-amsterdam/
-    org_logo: /img/logos/gemeente-amsterdam.jpg
-    url: 
-    aanpak: Agile Development
-    omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
-    skills: null
-    star: 
-    tags: datagedrevenwerken,commonground,innovatie,fixxx
--
-    publicatie_status: live
-    titel: Fixxx “Overlast Rembrandtplein”
-    rol: Concept Design
-    org_naam: Gemeente Amsterdam
-    org_url: https://www.linkedin.com/company/gemeente-amsterdam/
-    org_logo: /img/logos/gemeente-amsterdam.jpg
-    url: 
-    aanpak: Agile Development
-    omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
-    skills: null
-    star: 
-    tags: datagedrevenwerken,commonground,innovatie,fixxx
+    tags: datagedrevenwerken,startup,innovatie,fixxx,commonground
+    projecten:
+        -
+            titel: "Datapunt Amsterdam"
+            rol: "Technisch Adviseur, API Architect"
+            omschrijving: ""
+            url: https://data.amsterdam.nl/
+            jaar: ""
+        -
+            titel: "Fixxx “Straatnotes”"
+            rol: "Product Lead"
+            omschrijving: "Veilige communicatie voor straatcoaches en slimme analyse."
+            url: 
+            jaar: ""
+        -
+            titel: "Fixxx “Tourbuzz”"
+            rol: "Product Lead, Tech Lead"
+            omschrijving: "Actuele tourbusinformatie om verstoppingen en overlast te voorkomen."
+            url: 
+            jaar: ""
+        -
+            titel: "Fixxx “Overlast Rembrandtplein”"
+            rol: "Concept Design"
+            omschrijving: "Omwonenden kunnen snel overlast melden, zodat handhaving en toezicht direct ter plaatse kunnen optreden."
+            url: 
+            jaar: ""
+        -
+            titel: "Andreas Open Raadsinformatie"
+            rol: "Concept Design"
+            omschrijving: "Andreas is het systeem voor raadsinformatie van de Gemeente Amsterdam. In deze explore ontwikkelden wij in co-creatie met potentiële afnemers een aantal concepten voor beter gebruik van open raadsinformatie."
+            url: 
+            jaar: ""
+        -
+            titel: "Clean Street"
+            rol: "Concept Design"
+            omschrijving: "Aanpak van vuilnisoverlast: ondernemers stimuleren om vuilnisbakken te plaatsen, de inzet van een straatconciërge en een klein meldings- en taaksysteem voor vuilnisoverlast."
+            url: 
+            jaar: ""
+        -
+            titel: "Taakapplicatie Handhaving en Toezicht Evenementen"
+            rol: "Product Strateeg / Developer"
+            omschrijving: "Op locatie controles uitvoeren, met alle informatie bij de hand."
+            url: 
+            jaar: ""
+        -
+            titel: "Fixxx \"Makkelijke Markt: Digitaal Bonnenboekje\""
+            rol: 
+            omschrijving: "Administratie op orde."
+            url: 
+            jaar: ""
+        -
+            titel: "Fixxx \"Makkelijke Markt: Eerlijk Controleren\""
+            rol: "Product Strateeg / Adviseur Algoritmes"
+            omschrijving: "Met de introductie van het bonnenboekje, kregen we zicht op overtredingen van de marktregels. Dit leverde een oneerlijk voordeel op ten opzichte van anderen. In dit traject voegden we functionaliteit toe om marktkooplieden op een slimme en eerlijke manier extra te controleren."
+            url: 
+            jaar: ""
+        -
+            titel: "Fixxx \"Makkelijke Markt: Digitaal Indelen\""
+            rol: "Product Strateeg / Adviseur Algoritmes"
+            omschrijving: "Digitaal indelen van de straatmarkten is geen sinecure. De markten digitaliseren, aanmelden voor alle marktkooplieden mogelijk maken, slim en eerlijk indelen met een duidelijke link naar beleid en het laatste woord aan de marktmeesters: al deze aspecten passeerden de revue."
+            url: 
+            jaar: ""
+        -
+            titel: "Ontwikkeling ADUS Amsterdam"
+            rol: "Product Strateeg / (Platform) Architect"
+            omschrijving: "Informatie delen."
+            url: 
+            jaar: ""
 -
     publicatie_status: live
     titel: NL Design System
@@ -143,8 +258,8 @@
     url: https://www.nldesignsystem.nl
     aanpak: Open Samenwerking
     omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
+    van: 2017
+    tot: 2018
     skills: strategie, community-ontwikkeling, community management
     star: 
     tags: commonground,communityofpractice,innovatie
@@ -158,54 +273,9 @@
     url: 
     aanpak: Kwartiermaken
     omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
+    van: 2017
+    tot: 2018
     skills: null
-    star: 
-    tags: innovatie
--
-    publicatie_status: live
-    titel: Andreas Open Raadsinformatie
-    rol: Concept Design
-    org_naam: Gemeente Amsterdam
-    org_url: https://www.linkedin.com/company/gemeente-amsterdam/
-    org_logo: /img/logos/gemeente-amsterdam.jpg
-    url: 
-    aanpak: Design Sprint
-    omschrijving: Andreas is het systeem voor raadsinformatie van de Gemeente Amsterdam. In deze explore ontwikkelden wij in co-creatie met potentiële afnemers een aantal concepten voor beter gebruik van open raadsinformatie.
-    van: jan. 1900
-    tot: jan. 1900
-    skills: design thinking,
-    star: 
-    tags: innovatie
--
-    publicatie_status: live
-    titel: Clean Street
-    rol: Concept Design
-    org_naam: Gemeente Amsterdam
-    org_url: https://www.linkedin.com/company/gemeente-amsterdam/
-    org_logo: /img/logos/gemeente-amsterdam.jpg
-    url: 
-    aanpak: Service Design
-    omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
-    skills: null
-    star: 
-    tags: datagedrevenwerken,commonground,innovatie,fixxx
--
-    publicatie_status: live
-    titel: Taakapplicatie Handhaving en Toezicht Evenementen
-    rol: Product Strateeg / Developer
-    org_naam: Gemeente Amsterdam
-    org_url: https://www.linkedin.com/company/gemeente-amsterdam/
-    org_logo: /img/logos/gemeente-amsterdam.jpg
-    url: 
-    aanpak: Design Sprint
-    omschrijving: 
-    van: jan. 1900
-    tot: jan. 1900
-    skills: design thinking, design sprint
     star: 
     tags: innovatie
 -
@@ -218,8 +288,8 @@
     url: 
     aanpak: Adviestraject
     omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
+    van: 2017
+    tot: 2018
     skills: null
     star: 
     tags: innovatie
@@ -233,8 +303,8 @@
     url: 
     aanpak: Agile Development
     omschrijving: Groot onderhoud aan bruggen en sluizen levert veel overlast voor omwonenden en bedrijven. Die moeten daardoor namelijk ver omrijden. Zij wilden graag via SMS op de hoogte gehouden worden van werkzaamheden en stremmingen.
-    van: jan. 1900
-    tot: jan. 1900
+    van: 2017
+    tot: 2018
     skills: design research, service design, prototyping, software development
     star: 
     tags: innovatie
@@ -248,56 +318,11 @@
     url: 
     aanpak: Design Sprint
     omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
+    van: 2017
+    tot: 2018
     skills: null
     star: 
     tags: innovatie
--
-    publicatie_status: live
-    titel: 'Fixxx "Makkelijke Markt: Eerlijk Controleren"'
-    rol: Product Strateeg / Adviseur Algoritmes
-    org_naam: Gemeente Amsterdam
-    org_url: https://www.linkedin.com/company/gemeente-amsterdam/
-    org_logo: /img/logos/gemeente-amsterdam.jpg
-    url: 
-    aanpak: Agile Development
-    omschrijving: Met de introductie van het bonnenboekje, kregen we zicht op overtredingen van de marktregels. Dit leverde een oneerlijk voordeel op ten opzichte van anderen. In dit traject voegden we functionaliteit toe om marktkooplieden op een slimme en eerlijke manier extra te controleren.
-    van: jan. 1900
-    tot: jan. 1900
-    skills: null
-    star: 
-    tags: datagedrevenwerken,commonground,innovatie,fixxx
--
-    publicatie_status: live
-    titel: 'Fixxx "Makkelijke Markt: Digitaal Indelen"'
-    rol: Product Strateeg / Adviseur Algoritmes
-    org_naam: Gemeente Amsterdam
-    org_url: https://www.linkedin.com/company/gemeente-amsterdam/
-    org_logo: /img/logos/gemeente-amsterdam.jpg
-    url: 
-    aanpak: Agile Development
-    omschrijving: "Digitaal indelen van de straatmarkten is geen sinecure. De markten digitaliseren, aanmelden voor alle marktkooplieden mogelijk maken, slim en eerlijk indelen met een duidelijke link naar beleid en het laatste woord aan de marktmeesters: al deze aspecten passeerden de revue."
-    van: jan. 1900
-    tot: jan. 1900
-    skills: null
-    star: 
-    tags: digitaletransformatie,datagedrevenwerken,commonground,innovatie,fixxx
--
-    publicatie_status: live
-    titel: Ontwikkeling ADUS Amsterdam
-    rol: Product Strateeg / (Platform) Architect
-    org_naam: Gemeente Amsterdam
-    org_url: https://www.linkedin.com/company/gemeente-amsterdam/
-    org_logo: /img/logos/gemeente-amsterdam.jpg
-    url: 
-    aanpak: Platform Refactoring
-    omschrijving: informatie delen
-    van: jan. 1900
-    tot: jan. 1900
-    skills: null
-    star: 
-    tags: datagedrevenwerken,privacybydesign,commonground,innovatie
 -
     publicatie_status: live
     titel: Code for NL Community
@@ -308,8 +333,8 @@
     url: https://www.codefor.nl
     aanpak: Open Meetups
     omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
+    van: 2017
+    tot: 
     skills: null
     star: 
     tags: null
@@ -323,8 +348,8 @@
     url: 
     aanpak: Interventie
     omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
+    van: 2017
+    tot: 2018
     skills: null
     star: 
     tags: digitaletransformatie,innovatie
@@ -338,8 +363,8 @@
     url: 
     aanpak: Agile Development
     omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
+    van: 2019
+    tot: 2019
     skills: null
     star: 
     tags: digitaletransformatie,innovatie
@@ -353,8 +378,8 @@
     url: 
     aanpak: Community of Practice
     omschrijving: Dit project is nog niet goed omschreven.
-    van: jan. 1900
-    tot: jan. 1900
+    van: 2019
+    tot: 2019
     skills: strategie, community-ontwikkeling, community management
     star: 
     tags: datagedrevenwerken,AI
@@ -713,7 +738,7 @@
     url: https://code.overheid.nl/
     aanpak: Platform
     omschrijving: Dit project is nog niet goed omschreven.
-    van: sept. '25
+    van: apr. '26
     tot: 
     skills: null
     star: 
@@ -728,7 +753,7 @@
     url: https://social.overheid.nl/
     aanpak: Platform
     omschrijving: Dit project is nog niet goed omschreven.
-    van: mrt. '26
+    van: apr. '26
     tot: 
     skills: null
     star: 
@@ -743,7 +768,7 @@
     url: https://www.praatmeemetdeoverheid.nl/
     aanpak: Platform
     omschrijving: Dit project is nog niet goed omschreven.
-    van: mrt. '26
+    van: apr. '26
     tot: 
     skills: null
     star: 
