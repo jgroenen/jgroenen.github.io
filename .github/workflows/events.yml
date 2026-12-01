@@ -1,0 +1,33 @@
+name: events-sync
+
+# Haalt dagelijks de Public Tech-agenda (Google ICS) op en zet die om naar
+# _data/events.json. Alleen bij wijzigingen volgt een commit (en dus een
+# nieuwe Pages-build); voorbije events haalt js/modules/events.mjs weg.
+
+on:
+  schedule:
+    - cron: '30 5 * * *' # Dagelijks om 5:30 UTC
+  workflow_dispatch: # Handmatig starten
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+
+    - name: agenda omzetten
+      run: python3 scripts/ics_to_events.py _data/events.json
+
+    - name: commit bij wijzigingen
+      run: |
+        git config --global user.name 'Git bot'
+        git config --global user.email 'bot@noreply.github.com'
+        git add _data/events.json
+        git diff --cached --quiet && echo "Geen wijzigingen" || (git commit -m "Events bijgewerkt" && git push)

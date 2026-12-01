@@ -1,0 +1,38 @@
+{% comment %}
+Lijst met events uit _data/events.json (dagelijks bijgewerkt door .github/workflows/events.yml).
+Bij het bouwen vallen voorbije events al weg; js/modules/events.mjs haalt in de browser
+ook events weg die sindsdien voorbij zijn, en toont er hooguit `limit`.
+Parameter: limit (maximaal aantal, optioneel).
+{% endcomment %}
+{% assign vandaag = site.time | date: "%Y-%m-%d" %}
+{% assign maanden = "jan.,feb.,mrt.,apr.,mei,juni,juli,aug.,sep.,okt.,nov.,dec." | split: "," %}
+{% assign aantal = 0 %}
+{% for event in site.data.events %}{% assign eind_dag = event.eind | slice: 0, 10 %}{% if eind_dag >= vandaag %}{% assign aantal = aantal | plus: 1 %}{% endif %}{% endfor %}
+<section class="events" data-events{% if include.limit %} data-limit="{{ include.limit }}"{% endif %}>
+    <p class="events-empty"{% if aantal > 0 %} hidden{% endif %}>Er staan op dit moment geen events gepland.</p>
+    {% for event in site.data.events %}
+    {% assign eind_dag = event.eind | slice: 0, 10 %}
+    {% if eind_dag >= vandaag %}
+    {% assign start_dag = event.start | slice: 0, 10 %}
+    {% assign m = event.start | slice: 5, 2 | plus: 0 | minus: 1 %}
+    {% assign dag = event.start | slice: 8, 2 | plus: 0 %}
+    {% assign em = event.eind | slice: 5, 2 | plus: 0 | minus: 1 %}
+    {% assign edag = event.eind | slice: 8, 2 | plus: 0 %}
+    <div class="card card-compact card-event" data-start="{{ event.start }}" data-eind="{{ event.eind }}">
+        <div class="card-inner">
+            <div class="card-logo">
+                <div class="event-date" aria-hidden="true"><span>{{ dag }}</span>{{ maanden[m] }}</div>
+            </div>
+            <div class="card-body">
+                <h2>
+                    {% assign start_tijd = event.start | slice: 11, 5 %}{% assign eind_tijd = event.eind | slice: 11, 5 %}
+                    <span class="card-kicker">{% if event.hele_dag %}{{ dag }} {{ maanden[m] }}{% if eind_dag != start_dag %} – {{ edag }} {{ maanden[em] }}{% endif %}{% elsif eind_dag != start_dag %}{{ dag }} {{ maanden[m] }} {{ start_tijd }} – {{ edag }} {{ maanden[em] }} {{ eind_tijd }}{% else %}{{ dag }} {{ maanden[m] }} · {{ start_tijd }}{% if eind_tijd != start_tijd %} – {{ eind_tijd }}{% endif %}{% endif %}</span><br>
+                    {% if event.url != "" %}<a href="{{ event.url }}" target="_blank" rel="noopener">{{ event.titel }}</a>{% else %}{{ event.titel }}{% endif %}
+                </h2>
+                {% if event.locatie != "" %}<p class="card-subtitle">{{ event.locatie }}</p>{% endif %}
+            </div>
+        </div>
+    </div>
+    {% endif %}
+    {% endfor %}
+</section>

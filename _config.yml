@@ -15,6 +15,9 @@ banner: "/img/banner-remix.jpeg"
 include:
   - .well-known
 
+exclude:
+  - scripts
+
 collections:
   aantekeningen:
     output: true

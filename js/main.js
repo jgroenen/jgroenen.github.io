@@ -1,4 +1,7 @@
 import EasterEgg from './modules/EasterEgg.mjs';
+import initEvents from './modules/events.mjs';
+
+initEvents();
 
 var imageElement = document.getElementsByClassName("profile-image")[0];
 var canvasElement = document.getElementsByTagName("canvas")[0];

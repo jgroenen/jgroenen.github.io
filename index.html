@@ -12,6 +12,12 @@ Per kaart een paar kleine previews en een knop naar het overzicht.
         <p class="section-text">{{ site.about }}</p>
     </section>
 
+    <section class="section" id="events" style="--tab: var(--jg-indigo)">
+        <h1><a href="/events/">Public Tech Events</a></h1>
+        {% include event-list.html limit=3 %}
+        {% include section-more.html url="/events/" label="Bekijk alle events" %}
+    </section>
+
     <section class="section" id="prototypes" style="--tab: var(--jg-purple)">
         <h1><a href="/prototypes/">PoCs en prototypes</a></h1>
         {% assign collection = site.prototypes | sort: "date" | reverse %}
