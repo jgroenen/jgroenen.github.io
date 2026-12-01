@@ -30,5 +30,6 @@
   name: Codeberg
 - url: https://www.linkedin.com/in/jgroenen/
   name: LinkedIn
-- url: https://github.com/jgroenen
+- url: https://github.com/jgroenen/jgroenen.github.io
   name: GitHub
+  label: Broncode van deze site op GitHub

@@ -1,7 +1,8 @@
 {% capture links %}
     {% for profile in site.data.externalProfiles %}
         {% if profile.icon %}{% assign icon = profile.icon %}{% else %}{% assign icon = 'https://www.google.com/s2/favicons?sz=64&domain=' | append: profile.url %}{% endif %}
-        <a class="profile-link" href="{{ profile.url }}"{% if profile.rel %} rel="{{ profile.rel }}"{% endif %} title="{{ profile.name }}" aria-label="Naar mijn profielpagina op {{ profile.name }}"><img src="{{ icon }}" alt=""></a>
+        {% if profile.label %}{% assign profile_label = profile.label %}{% else %}{% assign profile_label = 'Naar mijn profielpagina op ' | append: profile.name %}{% endif %}
+        <a class="profile-link" href="{{ profile.url }}"{% if profile.rel %} rel="{{ profile.rel }}"{% endif %} title="{{ profile.label | default: profile.name }}" aria-label="{{ profile_label }}"><img src="{{ icon }}" alt=""></a>
     {% endfor %}
 {% endcapture %}
 {% if include.bare %}
