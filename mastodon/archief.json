@@ -1,5 +1,49 @@
 [
  {
+  "id": "117719251815429353",
+  "created_at": "2026-12-02T23:13:52.047Z",
+  "edited_at": "2026-12-02T23:14:02.865Z",
+  "url": "https://social.codefor.nl/@johan/117719251815429353",
+  "visibility": "public",
+  "language": "en",
+  "in_reply_to_id": "117718968963055551",
+  "in_reply_to_account_id": "116165454980382478",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://someone.elses.computer/@xot\" class=\"u-url mention\">@<span>xot</span></a></span> 1) Keep a local list of your own Mastodon posts, fetched from the API; 2) Check if there is a posts which contains the article&#39;s URL; 3) When the article loads, fetch the first few replies to that post from the API; 4) Add a button that links to the post on Mastodon, where the full discussion is.</p>",
+  "tags": [],
+  "mentions": [
+   "xot@someone.elses.computer"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117719227943893245",
+  "created_at": "2026-12-02T23:07:47.798Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117719227943893245/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117717537171508694",
+   "url": "https://mastodon.social/@Mastodon/117717532634152564",
+   "account": "Mastodon@mastodon.social",
+   "created_at": "2026-12-02T15:56:39.000Z"
+  }
+ },
+ {
   "id": "117718849834915266",
   "created_at": "2026-12-02T21:31:38.313Z",
   "edited_at": null,
