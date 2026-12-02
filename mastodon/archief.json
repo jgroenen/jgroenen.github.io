@@ -1,5 +1,78 @@
 [
  {
+  "id": "117718769248845406",
+  "created_at": "2026-12-02T21:11:08.666Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117718769248845406",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>I now just point to the corresponding Mastodon discussion under my writings - that is: the thread under a post in which I shared the link to the article.</p>",
+  "tags": [],
+  "mentions": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/718/759/401/636/398/original/c37ef2f67808bea4.png",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/718/759/401/636/398/small/c37ef2f67808bea4.png",
+    "description": "Screenshot of my personal website, showing a discussion under an article, which fades out and shows \"Talk about this on Mastodon\""
+   }
+  ],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117718682804883558",
+  "created_at": "2026-12-02T20:49:09.637Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117718682804883558/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117718680888479033",
+   "url": "https://mastodon.social/@ErikJonker/117718678306602343",
+   "account": "ErikJonker@mastodon.social",
+   "created_at": "2026-12-02T20:48:01.000Z"
+  }
+ },
+ {
+  "id": "117718680992154853",
+  "created_at": "2026-12-02T20:48:41.977Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117718680992154853/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117716074471475499",
+   "url": "https://social.codefor.nl/@tomootes/117716074471475499",
+   "account": "tomootes",
+   "created_at": "2026-12-02T09:45:49.629Z"
+  }
+ },
+ {
   "id": "117717707171848959",
   "created_at": "2026-12-02T16:41:02.657Z",
   "edited_at": null,
