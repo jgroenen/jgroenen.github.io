@@ -153,6 +153,24 @@
     "uid": "6grmap9iccq38b9lc4smcb9k68p32bb1clgm6b9i6kom8opkclgm2pb4c4@google.com"
   },
   {
+    "titel": "Workshop: van repository naar open source project",
+    "start": "2026-12-01T10:00:46+01:00",
+    "eind": "2026-12-01T15:00:46+01:00",
+    "hele_dag": false,
+    "locatie": "Barchman Wuytierslaan 10, 3818 LH Amersfoort",
+    "url": "https://opensourcewerken.nl/events/view/f370147e-acf1-4fa3-a77a-3abcf774cbf3/workshop-van-repository-naar-open-source-project",
+    "uid": "54ge3ur75opdl5p2vti6jc2nf3@google.com"
+  },
+  {
+    "titel": "Congres 'Baas in eigen data'",
+    "start": "2026-12-03T09:00:00+01:00",
+    "eind": "2026-12-03T16:30:00+01:00",
+    "hele_dag": false,
+    "locatie": "Cultuur- en congrescentrum Antropia, Hoofdstraat 8, Driebergen 3972 LA, Nederland",
+    "url": "",
+    "uid": "5of1dlap2i07758eqnp0mj2sh5@google.com"
+  },
+  {
     "titel": "Scrum Day Europe",
     "start": "2026-12-03T09:30:00+01:00",
     "eind": "2026-12-03T18:00:00+01:00",
@@ -162,6 +180,24 @@
     "uid": "1dohnk89uv5d9h2be61f8e6f37@google.com"
   },
   {
+    "titel": "Open Donderdag: op zoek naar de menselijke maat in een digitale overheid",
+    "start": "2026-12-03T15:30:00+01:00",
+    "eind": "2026-12-03T18:00:00+01:00",
+    "hele_dag": false,
+    "locatie": "TU Delft Campus Den Haag | Spui 5 | 4e verdieping",
+    "url": "",
+    "uid": "5pksbg9hr58na0gv6dfbeesl83@google.com"
+  },
+  {
+    "titel": "OneGov Hackathon #3: digitale autonomie en soevereiniteit",
+    "start": "2026-12-09T09:00:38+01:00",
+    "eind": "2026-12-10T17:00:38+01:00",
+    "hele_dag": false,
+    "locatie": "",
+    "url": "https://digitaleautonomie.pleio.nl/events/view/33856533-7c42-40f2-b030-d6bab57ceb3c/onegov-hackathon-3-digitale-autonomie-en-soevereiniteit",
+    "uid": "5t37qp176v1lavpeq8vpvd0kc6@google.com"
+  },
+  {
     "titel": "DACC volwassenheidsmodel Digitale Autonomie",
     "start": "2026-12-10T14:00:00+01:00",
     "eind": "2026-12-10T16:00:00+01:00",
@@ -169,5 +205,41 @@
     "locatie": "",
     "url": "https://digitaleautonomie.pleio.nl/events/view/06b5eb12-b4a0-42f9-abb3-9bd50dc1ec4f/denk-mee-over-de-volgende-fase-van-het-dacc-volwassenheidsmodel",
     "uid": "4geblnmj4kv7ncre5602lucmto@google.com"
+  },
+  {
+    "titel": "developer.overheid.nl meetup | Samen.Beter.Bouwen.",
+    "start": "2026-12-15T12:30:48+01:00",
+    "eind": "2026-12-15T16:00:48+01:00",
+    "hele_dag": false,
+    "locatie": "Meetup Utrecht",
+    "url": "https://opensourcewerken.nl/events/view/8dfe1365-3742-4832-8359-f2efed31126a/developeroverheidnl-meetup-samenbeterbouwen",
+    "uid": "55esommskm9qt7vnnpnsio1pm7@google.com"
+  },
+  {
+    "titel": "Digitale Autonomie Unconference (zesde editie)",
+    "start": "2027-01-29T10:00:35+01:00",
+    "eind": "2027-01-29T16:00:35+01:00",
+    "hele_dag": false,
+    "locatie": "",
+    "url": "https://digitaleautonomie.pleio.nl/events/view/83a7e91e-d2a0-45f3-b064-894b7397925c/digitale-autonomie-unconference-zesde-editie",
+    "uid": "4u6963lpaavhjalgnl8foc0h76@google.com"
+  },
+  {
+    "titel": "FOSDEM 2027",
+    "start": "2027-01-30T09:00:29+01:00",
+    "eind": "2027-01-31T18:00:29+01:00",
+    "hele_dag": false,
+    "locatie": "ULB, Brussel, België",
+    "url": "https://fosdem.org/2027/",
+    "uid": "4uremqq85vqrek6cucg8mqbt10@google.com"
+  },
+  {
+    "titel": "DOSBAzaar",
+    "start": "2027-02-10T09:00:04+01:00",
+    "eind": "2027-02-10T17:00:04+01:00",
+    "hele_dag": false,
+    "locatie": "Ede",
+    "url": "https://opensourcewerken.nl/events/view/5973e892-07a9-4040-bc32-64b13f43be97/dosbazaar",
+    "uid": "4cm0k7lmv9fdjpo4n0mfcg6vk9@google.com"
   }
 ]
