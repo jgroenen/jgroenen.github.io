@@ -1,17 +1,214 @@
 ---
 permalink: resume.json
 ---
+{%- assign p = site.data.person -%}
+{%- assign r = site.data.resume -%}
 {
-    "meta": { "theme": "kendall" },
-    "basics": {
-      "name": "{{ site.data.person.name }}",
-      "label": "{{ site.data.person.label }}",
-      "image": "{{ site.data.person.picture }}",
-      "summary": "{{ site.data.person.summary }}",
-      "url": "{{ site.data.person.website }}",
-      "email": "{{ site.data.person.email }}"
-    },
-    "skills": [{
-      "keywords": ["{{ site.data.person.keywords | join: '", "' }}"]
-    }]
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "meta": {
+    "theme": "kendall",
+    "canonical": {{ site.url | append: "/resume.json" | jsonify }},
+    "lastModified": {{ site.time | date: "%Y-%m-%dT%H:%M:%S" | jsonify }}
+  },
+  "basics": {
+    "name": {{ p.name | jsonify }},
+    "label": {{ p.label | jsonify }},
+    "image": {{ p.picture | jsonify }},
+    "email": {{ p.email | jsonify }},
+    "url": {{ p.website | jsonify }},
+    "summary": {{ p.summary | jsonify }},
+    "profiles": [
+      {%- for profiel in site.data.externalProfiles %}
+      {
+        "network": {{ profiel.name | jsonify }},
+        "url": {{ profiel.url | jsonify }}
+      }{% unless forloop.last %},{% endunless %}
+      {%- endfor %}
+    ]
+  },
+  "work": [
+    {%- for w in r.work %}
+    {
+      "name": {{ w.company | jsonify }},
+      "position": {{ w.position | jsonify }},
+      "url": {{ w.website | jsonify }},
+      {%- capture start %}{% include resume-datum.html d=w.startDate %}{% endcapture %}
+      {%- capture eind %}{% include resume-datum.html d=w.endDate %}{% endcapture %}
+      {%- if start != "" %}
+      "startDate": {{ start | jsonify }},
+      {%- endif %}
+      {%- if eind != "" %}
+      "endDate": {{ eind | jsonify }},
+      {%- endif %}
+      {%- if w._location %}
+      "location": {{ w._location | jsonify }},
+      {%- endif %}
+      {%- if w._motto %}
+      "description": {{ w._motto | jsonify }},
+      {%- endif %}
+      "summary": {{ w.summary | jsonify }},
+      "highlights": {{ w.highlights | compact | jsonify | default: "[]" }}
+    }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ],
+  "volunteer": [
+    {%- assign sep = "" -%}
+    {%- for v in r.volunteer %}{{ sep }}
+    {
+      "organization": {{ v.organization | jsonify }},
+      "position": {{ v.position | jsonify }},
+      "url": {{ v.website | jsonify }},
+      {%- capture start %}{% include resume-datum.html d=v.startDate %}{% endcapture %}
+      {%- capture eind %}{% include resume-datum.html d=v.endDate %}{% endcapture %}
+      {%- if start != "" %}
+      "startDate": {{ start | jsonify }},
+      {%- endif %}
+      {%- if eind != "" %}
+      "endDate": {{ eind | jsonify }},
+      {%- endif %}
+      "summary": {{ v.summary | jsonify }},
+      "highlights": {{ v.highlights | compact | jsonify | default: "[]" }}
+    }
+    {%- assign sep = "," -%}
+    {%- endfor -%}
+    {%- assign communities = site.data.communities | where: "publicatie_status", "live" -%}
+    {%- assign al_vrijwillig = r.volunteer | map: "website" -%}
+    {%- for c in communities %}
+    {%- if al_vrijwillig contains c.org_url %}{% continue %}{% endif %}{{ sep }}
+    {
+      "organization": {{ c.org_naam | jsonify }},
+      "position": {{ c.type | prepend: "Deelnemer " | jsonify }},
+      "url": {{ c.org_url | jsonify }},
+      "summary": {{ c.omschrijving | jsonify }}
+    }
+    {%- assign sep = "," -%}
+    {%- endfor %}
+  ],
+  "education": [
+    {%- for e in r.education %}
+    {
+      "institution": {{ e.institution | jsonify }},
+      "url": {{ e._website | jsonify }},
+      "area": {{ e.area | jsonify }},
+      "studyType": {{ e.studyType | jsonify }},
+      {%- capture start %}{% include resume-datum.html d=e.startDate %}{% endcapture %}
+      {%- capture eind %}{% include resume-datum.html d=e.endDate %}{% endcapture %}
+      {%- if start != "" %}
+      "startDate": {{ start | jsonify }},
+      {%- endif %}
+      {%- if eind != "" %}
+      "endDate": {{ eind | jsonify }},
+      {%- endif %}
+      "courses": {{ e.courses | compact | jsonify | default: "[]" }}
+    }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ],
+  "projects": [
+    {%- assign sep = "" -%}
+    {%- assign projecten = site.data.projecten | where: "publicatie_status", "live" | reverse -%}
+    {%- for pr in projecten %}{{ sep }}
+    {
+      "name": {{ pr.titel | jsonify }},
+      "type": "opdracht",
+      "entity": {{ pr.org_naam | jsonify }},
+      {%- if pr.rol %}
+      "roles": [
+        {%- assign rollen = pr.rol | split: "," -%}
+        {%- for rol in rollen %}{{ rol | strip | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor -%}
+      ],
+      {%- endif %}
+      {%- if pr.url %}
+      "url": {{ pr.url | jsonify }},
+      {%- endif %}
+      {%- capture start %}{% include resume-datum.html d=pr.van %}{% endcapture %}
+      {%- capture eind %}{% include resume-datum.html d=pr.tot %}{% endcapture %}
+      {%- if start != "" %}
+      "startDate": {{ start | jsonify }},
+      {%- endif %}
+      {%- if eind != "" %}
+      "endDate": {{ eind | jsonify }},
+      {%- endif %}
+      {%- if pr.tags %}
+      "keywords": [
+        {%- assign tags = pr.tags | split: "," -%}
+        {%- for tag in tags %}{{ tag | strip | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor -%}
+      ],
+      {%- endif %}
+      "highlights": [
+        {%- for sub in pr.projecten %}
+        {%- capture regel %}{{ sub.titel }}{% if sub.klant and sub.klant != "" %} ({{ sub.klant }}){% endif %}{% if sub.omschrijving and sub.omschrijving != "" %}: {{ sub.omschrijving }}{% endif %}{% endcapture %}
+        {{ regel | jsonify }}{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+      {%- if pr.omschrijving and pr.omschrijving != "" %}{% unless pr.omschrijving contains "nog niet goed omschreven" %},
+      "description": {{ pr.omschrijving | jsonify }}
+      {%- endunless %}{% endif %}
+    }
+    {%- assign sep = "," -%}
+    {%- endfor -%}
+    {%- assign prototypes = site.prototypes | sort: "date" | reverse -%}
+    {%- for pt in prototypes %}{{ sep }}
+    {
+      "name": {{ pt.title | jsonify }},
+      "type": "prototype",
+      "description": {{ pt.teaser | jsonify }},
+      "startDate": {{ pt.date | date: "%Y-%m-%d" | jsonify }},
+      {%- if pt.repo %}
+      "highlights": [{{ pt.repo | prepend: "Broncode: " | jsonify }}],
+      {%- endif %}
+      "keywords": {% if pt.tags %}{{ pt.tags | jsonify }}{% else %}[]{% endif %},
+      "url": {{ pt.extern | jsonify }}
+    }
+    {%- assign sep = "," -%}
+    {%- endfor %}
+  ],
+  "publications": [
+    {%- assign sep = "" -%}
+    {%- assign presentaties = site.presentaties | sort: "date" | reverse -%}
+    {%- for pres in presentaties %}{{ sep }}
+    {
+      "name": {{ pres.title | jsonify }},
+      "publisher": {{ pres.event | default: "Presentatie" | jsonify }},
+      {%- unless pres.hide_date %}
+      "releaseDate": {{ pres.date | date: "%Y-%m-%d" | jsonify }},
+      {%- endunless %}
+      {%- assign pres_url = site.url | append: pres.url %}
+      "url": {{ pres.extern | default: pres_url | jsonify }},
+      "summary": {{ pres.teaser | jsonify }}
+    }
+    {%- assign sep = "," -%}
+    {%- endfor -%}
+    {%- assign aantekeningen = site.aantekeningen | sort: "date" | reverse -%}
+    {%- for a in aantekeningen %}{{ sep }}
+    {
+      "name": {{ a.title | jsonify }},
+      "publisher": {{ site.title | jsonify }},
+      "releaseDate": {{ a.date | date: "%Y-%m-%d" | jsonify }},
+      "url": {{ site.url | append: a.url | jsonify }},
+      "summary": {{ a.teaser | strip_html | jsonify }}
+    }
+    {%- assign sep = "," -%}
+    {%- endfor %}
+  ],
+  "skills": [
+    {
+      "name": "kernvaardigheden",
+      "keywords": {{ p.keywords | jsonify }}
+    }
+    {%- for s in r.skills %},
+    {
+      "name": {{ s.name | jsonify }},
+      "keywords": {{ s.keywords | compact | jsonify | default: "[]" }}
+    }
+    {%- endfor %}
+  ],
+  "interests": [
+    {%- assign kaarten = site.kaarten | sort: "title" -%}
+    {%- for k in kaarten %}
+    {
+      "name": {{ k.title | jsonify }},
+      "keywords": {% if k.tags %}{{ k.tags | jsonify }}{% else %}[]{% endif %}
+    }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ]
 }

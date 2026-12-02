@@ -1,0 +1,27 @@
+{%- comment -%}
+Zet een datum uit de data om naar ISO 8601 voor resume.json.
+"2017" -> 2017, "apr. '26" -> 2026-04, "jan. 1900" (placeholder) en "heden" -> leeg.
+{%- endcomment -%}
+{%- assign d = include.d | append: "" | strip | downcase -%}
+{%- if d == "" or d contains "1900" or d == "heden" -%}
+{%- elsif d.size == 4 -%}{{ d }}
+{%- elsif d contains "'" -%}
+{%- assign delen = d | split: " " -%}
+{%- assign m = delen[0] | remove: "." | slice: 0, 3 -%}
+{%- assign j = delen[1] | remove: "'" -%}
+{%- case m -%}
+{%- when "jan" -%}{%- assign mm = "01" -%}
+{%- when "feb" -%}{%- assign mm = "02" -%}
+{%- when "mrt" -%}{%- assign mm = "03" -%}
+{%- when "apr" -%}{%- assign mm = "04" -%}
+{%- when "mei" -%}{%- assign mm = "05" -%}
+{%- when "jun" -%}{%- assign mm = "06" -%}
+{%- when "jul" -%}{%- assign mm = "07" -%}
+{%- when "aug" -%}{%- assign mm = "08" -%}
+{%- when "sep" -%}{%- assign mm = "09" -%}
+{%- when "okt" -%}{%- assign mm = "10" -%}
+{%- when "nov" -%}{%- assign mm = "11" -%}
+{%- when "dec" -%}{%- assign mm = "12" -%}
+{%- endcase -%}
+20{{ j }}-{{ mm }}
+{%- endif -%}
