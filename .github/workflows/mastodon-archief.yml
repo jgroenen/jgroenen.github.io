@@ -1,0 +1,49 @@
+name: mastodon-archief
+
+# Houdt mastodon/archief.json bij met alle publieke posts van @johan@social.codefor.nl
+# en _data/mastodon_links.json met per pagina de posts die ernaar linken.
+# Elk uur alleen de nieuwe posts; op maandag ook de laatste 200 opnieuw
+# (bewerkingen, tellingen en verwijderingen). Alleen bij wijzigingen een commit.
+
+on:
+  schedule:
+    - cron: '17 * * * *'  # elk uur
+    - cron: '47 4 * * 1'  # maandag 4:47 UTC: controle
+  workflow_dispatch:
+    inputs:
+      controle:
+        description: 'Aantal laatste posts opnieuw ophalen (leeg = alleen nieuwe)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mastodon-archief
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+
+    - name: archief bijwerken
+      run: |
+        if [ -n "${{ github.event.inputs.controle }}" ]; then
+          python3 scripts/mastodon_archief.py --controle "${{ github.event.inputs.controle }}"
+        elif [ "${{ github.event.schedule }}" = "47 4 * * 1" ]; then
+          python3 scripts/mastodon_archief.py --controle 200
+        else
+          python3 scripts/mastodon_archief.py
+        fi
+
+    - name: commit bij wijzigingen
+      run: |
+        git config --global user.name 'Git bot'
+        git config --global user.email 'bot@noreply.github.com'
+        git add mastodon/archief.json _data/mastodon_links.json
+        git diff --cached --quiet && echo "Geen wijzigingen" || (git commit -m "Mastodon-archief bijgewerkt" && git push)

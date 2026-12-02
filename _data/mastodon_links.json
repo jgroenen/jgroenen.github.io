@@ -1,0 +1,139 @@
+{
+  "/": [
+    {
+      "id": "116515431586991480",
+      "url": "https://social.codefor.nl/@johan/116515431586991480",
+      "created_at": "2026-05-04T08:46:33.114Z"
+    },
+    {
+      "id": "116630728354466088",
+      "url": "https://social.codefor.nl/@johan/116630728354466088",
+      "created_at": "2026-05-24T17:28:02.169Z"
+    },
+    {
+      "id": "116714802591716641",
+      "url": "https://social.codefor.nl/@johan/116714802591716641",
+      "created_at": "2026-06-08T13:49:13.217Z"
+    }
+  ],
+  "/aantekeningen/2020/01/01/digitaleoverheid-datagedreven-werken/": [
+    {
+      "id": "116373632449300919",
+      "url": "https://social.codefor.nl/@johan/116373632449300919",
+      "created_at": "2026-04-09T07:45:09.985Z"
+    }
+  ],
+  "/aantekeningen/2021/02/15/public-code-of-source-available/": [
+    {
+      "id": "117710241836616467",
+      "url": "https://social.codefor.nl/@johan/117710241836616467",
+      "created_at": "2026-12-01T09:02:30.681Z"
+    }
+  ],
+  "/aantekeningen/2021/05/03/unix-filosofie/": [
+    {
+      "id": "117447060230574625",
+      "url": "https://social.codefor.nl/@johan/117447060230574625",
+      "created_at": "2026-10-15T21:31:58.069Z"
+    }
+  ],
+  "/aantekeningen/2024/04/10/alternatieve-software-en-services/": [
+    {
+      "id": "116161941344073557",
+      "url": "https://social.codefor.nl/@johan/116161941344073557",
+      "created_at": "2026-03-02T22:29:20.062Z"
+    }
+  ],
+  "/aantekeningen/2025/08/31/single-point-of-failure/": [
+    {
+      "id": "116148011829077466",
+      "url": "https://social.codefor.nl/@johan/116148011829077466",
+      "created_at": "2026-02-28T11:26:52.535Z"
+    }
+  ],
+  "/aantekeningen/2026/01/30/clean-desk/": [
+    {
+      "id": "116737738910420906",
+      "url": "https://social.codefor.nl/@johan/116737738910420906",
+      "created_at": "2026-06-12T15:02:13.670Z"
+    }
+  ],
+  "/docs-no-cloud/": [
+    {
+      "id": "116245310537288225",
+      "url": "https://social.codefor.nl/@johan/116245310537288225",
+      "created_at": "2026-03-17T15:51:12.990Z"
+    },
+    {
+      "id": "116352241108144880",
+      "url": "https://social.codefor.nl/@johan/116352241108144880",
+      "created_at": "2026-04-05T13:05:04.015Z"
+    }
+  ],
+  "/embed-mastodon-post/": [
+    {
+      "id": "117157111598577537",
+      "url": "https://social.codefor.nl/@johan/117157111598577537",
+      "created_at": "2026-08-25T16:34:13.055Z"
+    }
+  ],
+  "/fedifriends/": [
+    {
+      "id": "117314981672630474",
+      "url": "https://social.codefor.nl/@johan/117314981672630474",
+      "created_at": "2026-09-22T13:42:39.214Z"
+    }
+  ],
+  "/markitzero/": [
+    {
+      "id": "117676222778071459",
+      "url": "https://social.codefor.nl/@johan/117676222778071459",
+      "created_at": "2026-11-25T08:51:01.041Z"
+    }
+  ],
+  "/mastodon-external-accounts-feed/": [
+    {
+      "id": "116704717213428290",
+      "url": "https://social.codefor.nl/@johan/116704717213428290",
+      "created_at": "2026-06-06T19:04:22.560Z"
+    },
+    {
+      "id": "116735930647683947",
+      "url": "https://social.codefor.nl/@johan/116735930647683947",
+      "created_at": "2026-06-12T07:22:21.768Z"
+    },
+    {
+      "id": "117711800562554775",
+      "url": "https://social.codefor.nl/@johan/117711800562554775",
+      "created_at": "2026-12-01T15:38:54.955Z"
+    }
+  ],
+  "/mastodon-instance-stats-dashboard/": [
+    {
+      "id": "117689594802399191",
+      "url": "https://social.codefor.nl/@johan/117689594802399191",
+      "created_at": "2026-11-27T17:31:41.944Z"
+    }
+  ],
+  "/mastodon-instance-stats-dashboard/codefornl/": [
+    {
+      "id": "117704730358487837",
+      "url": "https://social.codefor.nl/@johan/117704730358487837",
+      "created_at": "2026-11-30T09:40:52.199Z"
+    }
+  ],
+  "/samenMuziekMaken/": [
+    {
+      "id": "116245625123488034",
+      "url": "https://social.codefor.nl/@johan/116245625123488034",
+      "created_at": "2026-03-17T17:11:13.195Z"
+    }
+  ],
+  "/teksten-tool/": [
+    {
+      "id": "116245618227779406",
+      "url": "https://social.codefor.nl/@johan/116245618227779406",
+      "created_at": "2026-03-17T17:09:27.974Z"
+    }
+  ]
+}
