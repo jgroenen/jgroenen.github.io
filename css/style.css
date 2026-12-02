@@ -161,6 +161,14 @@ main > .section {
 .card-more {
     text-align: right;
 }
+/* "Lees …"/"Bekijk …" in de kleur van het type content */
+.card-lees a {
+    color: var(--card-kleur, var(--accent));
+    font-weight: 600;
+}
+.card-lees a:hover {
+    text-decoration: underline;
+}
 .card-year {
     float: right;
     font-size: 0.6em;
@@ -374,12 +382,26 @@ main > .section {
     object-fit: contain;
 }
 
-/* ===== Navigatie: home en menu, naast de bovenste titel ===== */
+/* ===== Navigatie: home en menu, rechts naast de profielfoto ===== */
 .section {
     position: relative;
 }
-.section:has(> .page-nav) > h1 {
-    padding-right: 104px;
+.header-bar {
+    display: flex;
+    align-items: flex-start;
+}
+.header-bar .page-nav {
+    position: static;
+    margin: var(--space-3) var(--space-5) 0 auto;
+    gap: var(--space-1);
+}
+.header-bar .page-nav a,
+.header-bar .page-nav a:hover {
+    color: #000;
+}
+.header-bar .page-nav svg {
+    width: 20px;
+    height: 20px;
 }
 .page-nav {
     position: absolute;
@@ -474,10 +496,6 @@ main > .stack {
 .section-more .button + .button {
     margin-left: var(--space-2);
 }
-/* Navigatie op de hoogte van de kleinere titel */
-.stack .page-nav {
-    top: var(--space-3);
-}
 
 /* Kleine preview: logo, kopje, titel en organisatie op een paar regels */
 .card-compact {
@@ -527,6 +545,7 @@ main > .stack {
 .mastodon-actions {
     display: flex;
     flex-wrap: wrap;
+    justify-content: flex-end;
     gap: .75rem;
     margin: var(--space-5);
 }
@@ -561,11 +580,22 @@ main > .stack {
     margin: var(--space-4) 0;
 }
 .mastodon-reacties-intro {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--space-3);
     color: var(--muted);
+}
+.mastodon-reacties > .section-more {
+    text-align: right;
+    position: relative;
+}
+.mastodon-reageer {
+    --tab: var(--mastodon);
+}
+/* Net als op de hoofdpagina: de laatste reactie vervaagt en de knop schuift eroverheen */
+.mastodon-reacties.ingekort .mastodon-reactie:last-child {
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.15) 45%, transparent 75%);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.15) 45%, transparent 75%);
+}
+.mastodon-reacties.ingekort > .section-more {
+    margin-top: calc(-1 * var(--space-6));
 }
 .mastodon-reacties-lijst {
     list-style: none;

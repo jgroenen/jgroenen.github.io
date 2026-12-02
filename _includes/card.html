@@ -32,7 +32,8 @@
             <a class="card-screenshot" href="{{ item.extern | default: item.url }}"{{ card_target }}><img src="{{ item.screenshot }}" alt="Screenshot van {{ item.title }}" loading="lazy" width="960" height="600"></a>
             {% endif %}
 
-            <p><a href="{{ item.extern | default: item.url }}"{{ card_target }}>{% if item.collection == "presentaties" or item.collection == "prototypes" %}Bekijk{% else %}Lees{% endif %} {{ item.label | default: item.title }}</a>{% if item.repo %} · <a href="{{ item.repo }}"{{ card_target }}>Broncode</a>{% endif %}</p>
+            {% case item.collection %}{% when "prototypes" %}{% assign card_kleur = "--jg-purple" %}{% when "presentaties" %}{% assign card_kleur = "--jg-indigo" %}{% when "aantekeningen" %}{% assign card_kleur = "--jg-pink" %}{% else %}{% assign card_kleur = "--accent" %}{% endcase %}
+            <p class="card-more card-lees" style="--card-kleur: var({{ card_kleur }})">{% if item.repo %}<a href="{{ item.repo }}"{{ card_target }}>Broncode</a> · {% endif %}<a href="{{ item.extern | default: item.url }}"{{ card_target }}>{% if item.collection == "presentaties" or item.collection == "prototypes" %}Bekijk{% else %}Lees{% endif %} {{ item.label | default: item.title }} »</a></p>
         </div>
     </div>
 </div>

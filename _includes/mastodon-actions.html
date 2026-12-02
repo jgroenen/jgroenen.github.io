@@ -3,7 +3,6 @@
 {% assign page_abs = page.url | absolute_url %}
 
 {% assign article_text = 'Ik las dit artikel "' | append: page.title | append: '" van ' | append: mastodon_user | append: ' ' | append: page_abs %}
-{% assign reply_text   = mastodon_user | append: ' ik las je artikel "' | append: page.title | append: '" ' | append: page_abs %}
 
 <div class="mastodon-actions">
 
@@ -16,17 +15,6 @@
          loading="lazy"
          decoding="async" />
     <span>Deel op Mastodon</span>
-  </button>
-
-  <button class="mastodon-btn"
-          type="button"
-          data-masto-text='{{ reply_text | escape }}'>
-    <img class="mastodon-icon"
-         src="https://joinmastodon.org/logos/logo-purple.svg"
-         alt=""
-         loading="lazy"
-         decoding="async" />
-    <span>Praat verder op Mastodon</span>
   </button>
 
 </div>

@@ -7,15 +7,10 @@ halen we daarvan live de replies op bij {{ site.mastodon_instance }}.
 {%- if toots -%}
 <div class="mastodon-reacties" data-instance="{{ site.mastodon_instance }}" data-toots='{{ toots | jsonify | escape }}'>
     <h2>Reacties via Mastodon</h2>
-    <p class="mastodon-reacties-intro">
-        Dit artikel is gedeeld op Mastodon. Reacties daarop verschijnen hier.
-        <button class="mastodon-btn mastodon-reageer" type="button">
-            <img class="mastodon-icon" src="https://joinmastodon.org/logos/logo-purple.svg" alt="" loading="lazy" decoding="async">
-            <span>Reageer op Mastodon</span>
-        </button>
-    </p>
+    <p class="mastodon-reacties-intro">Dit artikel is gedeeld op Mastodon. Reacties daarop verschijnen hier.</p>
     <ol class="mastodon-reacties-lijst" aria-live="polite"></ol>
     <p class="mastodon-reacties-status">Reacties laden…</p>
+    <p class="section-more">{% assign laatste_toot = toots | last %}<a class="button button-outline mastodon-reageer" href="{{ laatste_toot.url }}" target="_blank" rel="noopener">Praat mee op Mastodon »</a></p>
 </div>
 
 <script>
@@ -26,20 +21,9 @@ halen we daarvan live de replies op bij {{ site.mastodon_instance }}.
   const toots = JSON.parse(blok.dataset.toots);
   const lijst = blok.querySelector(".mastodon-reacties-lijst");
   const status = blok.querySelector(".mastodon-reacties-status");
+  const MAX = 3;
   const maanden = ["januari", "februari", "maart", "april", "mei", "juni", "juli",
                    "augustus", "september", "oktober", "november", "december"];
-
-  // Reageren: de toot openen op je eigen server
-  blok.querySelector(".mastodon-reageer").addEventListener("click", function () {
-    const eigen = prompt("Wat is je Mastodon instance?", instance);
-    if (!eigen) return;
-    const host = eigen.trim().replace(/^https?:\/\//, "").replace(/\/+$/, "");
-    const toot = toots[toots.length - 1].url;
-    const doel = host === instance
-      ? toot
-      : "https://" + host + "/authorize_interaction?uri=" + encodeURIComponent(toot);
-    window.open(doel, "_blank", "noopener");
-  });
 
   // Tekst van buiten: alleen p, br en a (http/https) blijven over
   function schoon(html) {
@@ -145,11 +129,15 @@ halen we daarvan live de replies op bij {{ site.mastodon_instance }}.
       if (!kinderen.has(ouder)) kinderen.set(ouder, []);
       kinderen.get(ouder).push(s);
     });
+    // Hele draad op volgorde, maar alleen de eerste paar tonen; de rest staat op Mastodon
+    const draad = [];
     (function toon(ouder, diepte) {
       (kinderen.get(ouder) || [])
         .sort(function (a, b) { return a.created_at < b.created_at ? -1 : 1; })
-        .forEach(function (s) { lijst.appendChild(reactie(s, diepte)); toon(s.id, diepte + 1); });
+        .forEach(function (s) { draad.push([s, diepte]); toon(s.id, diepte + 1); });
     })("wortel", 0);
+    draad.slice(0, MAX).forEach(function (r) { lijst.appendChild(reactie(r[0], r[1])); });
+    blok.classList.toggle("ingekort", draad.length > MAX);
     status.textContent = alle.size ? "" : "Nog geen reacties. Wees de eerste!";
     status.hidden = !alle.size ? false : true;
   });

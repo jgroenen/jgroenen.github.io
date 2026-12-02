@@ -12,8 +12,7 @@
             </aside>
 
             <main>
-                {% capture title_with_nav %}</h1>{% include page-nav.html %}{% endcapture %}
-                {{ content | replace_first: "</h1>", title_with_nav }}
+                {{ content }}
             </main>
         </div>
 
