@@ -382,18 +382,24 @@ main > .section {
     object-fit: contain;
 }
 
-/* ===== Navigatie: home en menu, rechts naast de profielfoto ===== */
+/* ===== Navigatie: home en menu, rechts naast de Mastodon-knop ===== */
 .section {
     position: relative;
 }
 .header-bar {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
+    padding: var(--space-3) 0;
 }
+.header-bar .button {
+    margin: 0;
+}
+/* Iconen op de hoogte van het woord "Mastodon", dat iets boven het midden van de knop staat */
 .header-bar .page-nav {
     position: static;
-    margin: var(--space-3) var(--space-5) 0 auto;
+    margin-left: auto;
     gap: var(--space-1);
+    transform: translateY(-1px);
 }
 .header-bar .page-nav a,
 .header-bar .page-nav a:hover {

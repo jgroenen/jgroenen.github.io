@@ -3,14 +3,14 @@
         <img class="banner-image" src="{{ site.banner | relative_url }}" alt="Tiltshift banner">
         {% include computer.html %}
     </a>
-    <div class="header-bar">
-        <img class="profile-image" src="{{ site.data.person.picture }}" alt="Profielfoto">
-        <img class="klik" src="{{ "/img/klik.svg" | relative_url }}" alt="">
-        {% include page-nav.html %}
-    </div>
+    <img class="profile-image" src="{{ site.data.person.picture }}" alt="Profielfoto">
+    <img class="klik" src="{{ "/img/klik.svg" | relative_url }}" alt="">
     <h1 class="header-name">{{ site.title }}</h1>
     <div class="section-body">
         <p>{{ site.description }}</p>
-        <p><a class="button button-mastodon" rel="me" href="https://social.codefor.nl/@johan" aria-label="Mastodon">Mastodon</a></p>
+        <div class="header-bar">
+            <a class="button button-mastodon" rel="me" href="https://social.codefor.nl/@johan" aria-label="Mastodon">Mastodon</a>
+            {% include page-nav.html %}
+        </div>
     </div>
 </header>
