@@ -1,5 +1,47 @@
 [
  {
+  "id": "117721749805663706",
+  "created_at": "2026-12-03T09:49:08.355Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117721749805663706/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117715345338013039",
+   "url": "https://thecanadian.social/@MostlyHarmless/117715345317246641",
+   "account": "MostlyHarmless@thecanadian.social",
+   "created_at": "2026-12-02T06:40:23.000Z"
+  }
+ },
+ {
+  "id": "117721745868567508",
+  "created_at": "2026-12-03T09:48:08.278Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117721745868567508",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p class=\"quote-inline\">RE: <a href=\"https://fediscience.org/@kaiarzheimer/117715625076287187\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">fediscience.org/@kaiarzheimer/</span><span class=\"invisible\">117715625076287187</span></a></p><p>🤣</p>",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
   "id": "117721429962676214",
   "created_at": "2026-12-03T08:27:47.937Z",
   "edited_at": "2026-12-03T08:29:48.696Z",
