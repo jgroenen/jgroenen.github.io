@@ -607,6 +607,10 @@ main > .stack {
     padding: var(--space-3) var(--space-4);
     border-left: 3px solid var(--mastodon-light);
 }
+/* De oorspronkelijke post, boven de reacties */
+.mastodon-reactie.mastodon-post {
+    border-left-color: var(--mastodon);
+}
 .mastodon-reactie-kop {
     display: flex;
     flex-wrap: wrap;

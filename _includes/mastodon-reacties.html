@@ -7,7 +7,7 @@ halen we daarvan live de replies op bij {{ site.mastodon_instance }}.
 {%- if toots -%}
 <div class="mastodon-reacties" data-instance="{{ site.mastodon_instance }}" data-toots='{{ toots | jsonify | escape }}'>
     <h2>Reacties via Mastodon</h2>
-    <p class="mastodon-reacties-intro">Dit artikel is gedeeld op Mastodon. Reacties daarop verschijnen hier.</p>
+    <p class="mastodon-reacties-intro">Dit artikel is gedeeld op Mastodon. De post en de reacties daarop verschijnen hier.</p>
     <ol class="mastodon-reacties-lijst" aria-live="polite"></ol>
     <p class="mastodon-reacties-status">Reacties laden…</p>
     <p class="section-more">{% assign laatste_toot = toots | last %}<a class="button button-outline mastodon-reageer" href="{{ laatste_toot.url }}" target="_blank" rel="noopener">Praat mee op Mastodon »</a></p>
@@ -21,7 +21,7 @@ halen we daarvan live de replies op bij {{ site.mastodon_instance }}.
   const toots = JSON.parse(blok.dataset.toots);
   const lijst = blok.querySelector(".mastodon-reacties-lijst");
   const status = blok.querySelector(".mastodon-reacties-status");
-  const MAX = 3;
+  const MAX = 4; // de post zelf en de eerste drie reacties
   const maanden = ["januari", "februari", "maart", "april", "mei", "juni", "juli",
                    "augustus", "september", "oktober", "november", "december"];
 
@@ -116,30 +116,50 @@ halen we daarvan live de replies op bij {{ site.mastodon_instance }}.
     return li;
   }
 
+  function haal(pad, leeg) {
+    return fetch("https://" + instance + "/api/v1/statuses/" + pad)
+      .then(function (r) { return r.ok ? r.json() : leeg; })
+      .catch(function () { return leeg; });
+  }
+
+  // Per post: de post zelf en de reacties eronder
   Promise.all(toots.map(function (t) {
-    return fetch("https://" + instance + "/api/v1/statuses/" + t.id + "/context")
-      .then(function (r) { return r.ok ? r.json() : { descendants: [] }; })
-      .catch(function () { return { descendants: [] }; });
-  })).then(function (contexten) {
+    return Promise.all([haal(t.id, null), haal(t.id + "/context", { descendants: [] })]);
+  })).then(function (resultaten) {
+    const posts = [];
     const alle = new Map();
-    contexten.forEach(function (c) { c.descendants.forEach(function (s) { alle.set(s.id, s); }); });
+    resultaten.forEach(function (r) {
+      if (r[0]) { posts.push(r[0]); alle.set(r[0].id, r[0]); }
+      r[1].descendants.forEach(function (s) { alle.set(s.id, s); });
+    });
     const kinderen = new Map();
+    let reacties = 0;
     alle.forEach(function (s) {
-      const ouder = alle.has(s.in_reply_to_id) ? s.in_reply_to_id : "wortel";
+      if (posts.includes(s)) return;
+      reacties++;
+      const ouder = alle.has(s.in_reply_to_id) ? s.in_reply_to_id : posts.length ? posts[0].id : "wortel";
       if (!kinderen.has(ouder)) kinderen.set(ouder, []);
       kinderen.get(ouder).push(s);
     });
-    // Hele draad op volgorde, maar alleen de eerste paar tonen; de rest staat op Mastodon
+    // Hele draad op volgorde, maar alleen het begin tonen; de rest staat op Mastodon
     const draad = [];
-    (function toon(ouder, diepte) {
+    function toon(ouder, diepte) {
       (kinderen.get(ouder) || [])
         .sort(function (a, b) { return a.created_at < b.created_at ? -1 : 1; })
         .forEach(function (s) { draad.push([s, diepte]); toon(s.id, diepte + 1); });
-    })("wortel", 0);
-    draad.slice(0, MAX).forEach(function (r) { lijst.appendChild(reactie(r[0], r[1])); });
+    }
+    posts
+      .sort(function (a, b) { return a.created_at < b.created_at ? -1 : 1; })
+      .forEach(function (p) { draad.push([p, 0]); toon(p.id, 1); });
+    toon("wortel", 0);
+    draad.slice(0, MAX).forEach(function (r) {
+      const li = reactie(r[0], r[1]);
+      if (posts.includes(r[0])) li.classList.add("mastodon-post");
+      lijst.appendChild(li);
+    });
     blok.classList.toggle("ingekort", draad.length > MAX);
-    status.textContent = alle.size ? "" : "Nog geen reacties. Wees de eerste!";
-    status.hidden = !alle.size ? false : true;
+    status.textContent = reacties ? "" : "Nog geen reacties. Wees de eerste!";
+    status.hidden = reacties > 0;
   });
 })();
 </script>
