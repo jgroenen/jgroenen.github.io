@@ -1,5 +1,73 @@
 [
  {
+  "id": "117723693340589608",
+  "created_at": "2026-12-03T18:03:24.343Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117723693340589608/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117723377646698769",
+   "url": "https://mastodon.nl/@bert_hubert/117723377400682398",
+   "account": "bert_hubert@mastodon.nl",
+   "created_at": "2026-12-03T16:43:03.000Z"
+  }
+ },
+ {
+  "id": "117723689331601003",
+  "created_at": "2026-12-03T18:02:23.171Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117723689331601003",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117723654033296017",
+  "in_reply_to_account_id": "116165464994674628",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@RoosVonk\" class=\"u-url mention\">@<span>RoosVonk</span></a></span> Ander perspectief is dat iedereen eraan mee doet, los van of je melk drinkt. Het doel van het systeem is wat het doet.</p>",
+  "tags": [],
+  "mentions": [
+   "RoosVonk@mastodon.social"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117723627061201151",
+  "created_at": "2026-12-03T17:46:32.999Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117723627061201151",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>&quot;Riemann-hypothese na 150 jaar opgelost, beloning ingetrokken&quot; Ik vind het moeilijk om te bedenken wat &quot;bewijs&quot; conceptueel betekent, als er geen mensen bestaan die het vervolgens doorgronden. Maar in principe is bewijs natuurlijk iets anders dan begrip, maar ik zou zeggen: helaas is dat zo. Doel van de wetenschap is volgens mij toch wel om te begrijpen, niet &quot;slechts&quot; te bewijzen.</p><p><a href=\"https://www.rtl.nl/nieuws/binnenland/artikel/5668533/riemann-hypothese-oplossing-wiskunde\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">rtl.nl/nieuws/binnenland/artik</span><span class=\"invisible\">el/5668533/riemann-hypothese-oplossing-wiskunde</span></a></p>",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 1,
+  "card": {
+   "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5668533/riemann-hypothese-oplossing-wiskunde",
+   "title": "Wiskundig probleem na 150 jaar opgelost, maar dan wordt beloning van 1 miljoen ingetrokken",
+   "description": "Na meer dan 150 jaar is één van de grootste wiskundige problemen gekraakt. Het gaat om de Riemann-hypothese, die in 1859 werd geformuleerd door de Duitse wiskundige Bernhard Riemann. Het werd al die tijd al vermoed, maar nu is er bewijs gevonden voor de juistheid ervan. In 2000 werd er 1 miljoen dollar uitgeloofd voor de oplossing, maar het wiskundig instituut achter die beloning komt daar nu op terug.",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/397/144/original/5d479a30843a4b16.jpg"
+  }
+ },
+ {
   "id": "117721749805663706",
   "created_at": "2026-12-03T09:49:08.355Z",
   "edited_at": null,
