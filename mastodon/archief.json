@@ -1,5 +1,56 @@
 [
  {
+  "id": "117721429962676214",
+  "created_at": "2026-12-03T08:27:47.937Z",
+  "edited_at": "2026-12-03T08:29:48.696Z",
+  "url": "https://social.codefor.nl/@johan/117721429962676214",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>&quot;Een domein waarin de discussies over <a href=\"https://social.codefor.nl/tags/DigitaleAutonomie\" class=\"mention hashtag\" rel=\"tag\">#<span>DigitaleAutonomie</span></a> en <a href=\"https://social.codefor.nl/tags/DigitaleSoevereiniteit\" class=\"mention hashtag\" rel=\"tag\">#<span>DigitaleSoevereiniteit</span></a> al veel langer spelen is sociale media. Daar werd al snel duidelijk dat “soevereiniteit” op het internationale “wereldwijde web” nieuwe vraagstukken oproept. Wie bepaalt immers de normen en waarden op die sociale netwerken?&quot;</p><p><a href=\"https://www.jgroenen.nl/aantekeningen/2026/12/02/alternatieve-sociale-media/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">jgroenen.nl/aantekeningen/2026</span><span class=\"invisible\">/12/02/alternatieve-sociale-media/</span></a></p>",
+  "tags": [
+   "digitaleautonomie",
+   "digitalesoevereiniteit"
+  ],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "card": {
+   "url": "https://www.jgroenen.nl/aantekeningen/2026/12/02/alternatieve-sociale-media/",
+   "title": "Johan Groenen | Alternatieve sociale media",
+   "description": "Bij sociale media speelt de discussie over digitale autonomie al twintig jaar. Steeds meer organisaties zetten naast hun gesloten kanalen één open kanaal (plus-één), of maken een open kanaal in eigen beheer juist het primaire kanaal (één-plus).",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/396/330/original/550e2f010716b12c.png"
+  }
+ },
+ {
+  "id": "117721228164661519",
+  "created_at": "2026-12-03T07:36:28.747Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117721228164661519/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117721193968068348",
+   "url": "https://nrc.social/@MarloesdeKoning/117721193716508194",
+   "account": "MarloesdeKoning@nrc.social",
+   "created_at": "2026-12-03T07:27:43.000Z"
+  }
+ },
+ {
   "id": "117719251815429353",
   "created_at": "2026-12-02T23:13:52.047Z",
   "edited_at": "2026-12-02T23:14:02.865Z",
