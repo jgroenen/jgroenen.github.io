@@ -1,5 +1,6 @@
 {% if include.card %}
 {% if item.collection == "presentaties" or item.collection == "prototypes" %}{% assign card_target = ' target="_blank" rel="noopener"' %}{% else %}{% assign card_target = "" %}{% endif %}
+{% assign card_link = item.extern | default: item.url %}{% if item.collection == "prototypes" and item.extern == nil %}{% assign card_link = nil %}{% endif %}
 {% if include.compact %}
 <div class="card card-compact">
     <div class="card-inner">
@@ -7,7 +8,7 @@
             <img src="{{ item.image | default: site.data.person.picture }}" width="32" height="32" alt="" onerror="this.onerror = null; this.src = '{{ site.data.person.picture }}'">
         </div>
         <div class="card-body">
-            <h2><a href="{{ item.extern | default: item.url }}"{{ card_target }}>{{ item.title }}</a></h2>
+            <h2>{% if card_link %}<a href="{{ card_link }}"{{ card_target }}>{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h2>
             <p class="card-subtitle">{% unless item.hide_date %}{% include date.html date=item.date %}{% endunless %}{% if item.event %}{% unless item.hide_date %} · {% endunless %}{{ item.event }}{% endif %}</p>
         </div>
     </div>
@@ -29,11 +30,11 @@
             <p>{{ item.teaser }}</p>
 
             {% if item.screenshot %}
-            <a class="card-screenshot" href="{{ item.extern | default: item.url }}"{{ card_target }}><img src="{{ item.screenshot }}" alt="Screenshot van {{ item.title }}" loading="lazy" width="960" height="600"></a>
+            {% if card_link %}<a class="card-screenshot" href="{{ card_link }}"{{ card_target }}>{% else %}<span class="card-screenshot">{% endif %}<img src="{{ item.screenshot }}" alt="Screenshot van {{ item.title }}" loading="lazy" width="960" height="600">{% if card_link %}</a>{% else %}</span>{% endif %}
             {% endif %}
 
             {% case item.collection %}{% when "prototypes" %}{% assign card_kleur = "--jg-purple" %}{% when "presentaties" %}{% assign card_kleur = "--jg-indigo" %}{% when "aantekeningen" %}{% assign card_kleur = "--jg-pink" %}{% else %}{% assign card_kleur = "--accent" %}{% endcase %}
-            <p class="card-more card-lees" style="--card-kleur: var({{ card_kleur }})">{% if item.repo %}<a href="{{ item.repo }}"{{ card_target }}>Broncode</a> · {% endif %}<a href="{{ item.extern | default: item.url }}"{{ card_target }}>{% if item.collection == "presentaties" or item.collection == "prototypes" %}Bekijk{% else %}Lees{% endif %} {{ item.label | default: item.title }} »</a></p>
+            {% if item.repo or card_link %}<p class="card-more card-lees" style="--card-kleur: var({{ card_kleur }})">{% if item.repo %}<a href="{{ item.repo }}"{{ card_target }}>Broncode</a>{% if card_link %} · {% endif %}{% endif %}{% if card_link %}<a href="{{ card_link }}"{{ card_target }}>{% if item.collection == "presentaties" or item.collection == "prototypes" %}Bekijk{% else %}Lees{% endif %} {{ item.label | default: item.title }} »</a>{% endif %}</p>{% endif %}
         </div>
     </div>
 </div>

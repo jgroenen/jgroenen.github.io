@@ -156,8 +156,8 @@ permalink: resume.json
       {%- if pt.repo %}
       "highlights": [{{ pt.repo | prepend: "Broncode: " | jsonify }}],
       {%- endif %}
-      "keywords": {% if pt.tags %}{{ pt.tags | jsonify }}{% else %}[]{% endif %},
-      "url": {{ pt.extern | jsonify }}
+      "keywords": {% if pt.tags %}{{ pt.tags | jsonify }}{% else %}[]{% endif %}{% if pt.extern %},
+      "url": {{ pt.extern | jsonify }}{% endif %}
     }
     {%- assign sep = "," -%}
     {%- endfor %}
