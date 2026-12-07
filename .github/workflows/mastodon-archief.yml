@@ -2,12 +2,12 @@ name: mastodon-archief
 
 # Houdt mastodon/archief.json bij met alle publieke posts van @johan@social.codefor.nl
 # en _data/mastodon_links.json met per pagina de posts die ernaar linken.
-# Elk uur alleen de nieuwe posts; op maandag ook de laatste 200 opnieuw
+# Elke dag alleen de nieuwe posts; op maandag ook de laatste 200 opnieuw
 # (bewerkingen, tellingen en verwijderingen). Alleen bij wijzigingen een commit.
 
 on:
   schedule:
-    - cron: '17 * * * *'  # elk uur
+    - cron: '17 4 * * *'  # dagelijks 4:17 UTC
     - cron: '47 4 * * 1'  # maandag 4:47 UTC: controle
   workflow_dispatch:
     inputs:

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Houdt een archief bij van alle publieke posts van @johan@social.codefor.nl.
 
-Draait elk uur in .github/workflows/mastodon-archief.yml; alleen standaardbibliotheek.
+Draait elke dag in .github/workflows/mastodon-archief.yml; alleen standaardbibliotheek.
 
 - Leeg archief: haalt eenmalig de hele geschiedenis op (40 posts per verzoek).
 - Daarna: haalt alleen posts op die nieuwer zijn dan de nieuwste in het archief
