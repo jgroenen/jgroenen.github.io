@@ -40,6 +40,13 @@ aside {
         align-self: flex-start;
     }
 }
+/* Ook een korte pagina vult de kolom */
+@media (min-width: 921px) {
+    main {
+        flex: 1;
+        min-width: 0;
+    }
+}
 main > .section {
     margin-left: 20px;
     width: 100%;
@@ -147,6 +154,12 @@ main > .section {
     margin: 0;
     font-weight: 600;
 }
+.card h2 a {
+    color: inherit;
+}
+.card h2 a:hover {
+    color: var(--accent);
+}
 .card-kicker {
     font-weight: 500;
 }
@@ -232,6 +245,46 @@ main > .section {
     box-shadow: 0 0 0 1px var(--line);
 }
 
+.card .event-omschrijving {
+    margin: var(--space-2) 0;
+}
+
+/* Detailpagina's van prototypes, projecten en events */
+.section > .detail-tags {
+    margin: 0 var(--space-5) var(--space-3);
+}
+/* Links terug naar het overzicht, rechts delen */
+.detail-balk {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    margin: 0 var(--space-5) var(--space-5);
+}
+.detail-balk .detail-terug {
+    margin: 0;
+}
+.detail-balk .mastodon-actions {
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+.detail-terug a {
+    color: var(--accent);
+    font-weight: 600;
+}
+.detail-terug a:hover {
+    text-decoration: underline;
+}
+.detail-beeld {
+    margin: 0 var(--space-5);
+}
+.detail-knoppen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
 /* Tijdlijn van deelprojecten in een kaart: bolletjes met een lijn erdoor */
 .card-timeline {
     list-style: none;
@@ -297,6 +350,18 @@ main > .section {
     text-decoration: none;
     margin: var(--space-3) 0;
     display: inline-block;
+}
+/* Vierkant met pijl eruit, achter een externe link */
+.extern-icoon {
+    width: 0.9em;
+    height: 0.9em;
+    margin-left: 0.15em;
+    vertical-align: -0.08em;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
 }
 .button-mastodon {
     background: var(--mastodon);

@@ -3,13 +3,14 @@ layout: default
 ---
 <section class="section">
     <h1>{{ page.title }}</h1>
-
-    <p>{% for tag in page.tags %}<a class="tag" href="/kaarten/{{ tag | slugify }}/">{{ tag }}</a> {% endfor %}</p>
+    {% if page.tags.size > 0 %}<p class="detail-tags">{% for tag in page.tags %}<a class="tag" href="/kaarten/{{ tag | slugify }}/">{{ tag }}</a> {% endfor %}</p>{% endif %}
+    <div class="detail-balk">
+        <p class="detail-terug"><a href="/aantekeningen/">« Terug naar aantekeningenoverzicht</a></p>
+        {% include mastodon-actions.html %}
+    </div>
 
     <p>{% include date.html date=page.date %}</p>
     {{ content }}
-
-    {% include mastodon-actions.html %}
 
     {% include mastodon-reacties.html %}
 
@@ -17,6 +18,4 @@ layout: default
 
     {% assign collection = site.aantekeningen | sample: 3 %}
     {% include cards.html collection=collection %}
-
-    <p><a href="/aantekeningen/">Bekijk alle aantekeningen</a></p>
 </section>

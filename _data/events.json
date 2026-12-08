@@ -6,7 +6,9 @@
     "hele_dag": false,
     "locatie": "WTC Utrecht",
     "url": "",
-    "uid": "6d8a10452081975e90519574945db86d3011a322d20c07230439b80882519b1f"
+    "omschrijving": "",
+    "uid": "6d8a10452081975e90519574945db86d3011a322d20c07230439b80882519b1f",
+    "slug": "common-ground-fieldlab-14-en-15-september-2026-2026-09-14"
   },
   {
     "titel": "Open State Nazomerborrel",
@@ -15,7 +17,9 @@
     "hele_dag": false,
     "locatie": "",
     "url": "",
-    "uid": "6quesqu50nj78s53vdnib9k38o@google.com"
+    "omschrijving": "",
+    "uid": "6quesqu50nj78s53vdnib9k38o@google.com",
+    "slug": "open-state-nazomerborrel-2026-09-16"
   },
   {
     "titel": "Nextcloud Community Conference 2026",
@@ -24,7 +28,9 @@
     "hele_dag": true,
     "locatie": "Berlijn, Duitsland",
     "url": "https://nextcloud.com/conference-2026/#contributor-week",
-    "uid": "6th3dcva0vpjgm9kbskqea3hup@google.com"
+    "omschrijving": "",
+    "uid": "6th3dcva0vpjgm9kbskqea3hup@google.com",
+    "slug": "nextcloud-community-conference-2026-2026-09-19"
   },
   {
     "titel": "Symposium:‘De European Business Wallet - Op naar eenvoudigere overheidsdienstverlening aan bedrijven’",
@@ -33,7 +39,9 @@
     "hele_dag": false,
     "locatie": "",
     "url": "https://ecp.nl/agenda/symposiumde-european-business-wallet-op-naar-eenvoudigere-overheidsdienstverlening-aan-bedrijven/",
-    "uid": "53go5jcbi3e6irjavd0m03nb8h@google.com"
+    "omschrijving": "",
+    "uid": "53go5jcbi3e6irjavd0m03nb8h@google.com",
+    "slug": "symposium-de-european-business-wallet-op-naar-eenvoudigere-o-2026-09-22"
   },
   {
     "titel": "Digitale Autonomie Unconference",
@@ -42,7 +50,9 @@
     "hele_dag": false,
     "locatie": "Kattenburgerstraat 5, Amsterdam",
     "url": "https://digitaleautonomie.pleio.nl/events/view/d57d81f9-782c-42d2-89bd-f0609cc23e95/digitale-autonomie-unconference",
-    "uid": "7eshr584pof7761tuc7p0on3ra@google.com"
+    "omschrijving": "In deze vijfde editie van onze Unconference brengen we opnieuw de mensen samen die bij en voor de overheid werken aan digitale autonomie. De agenda van…",
+    "uid": "7eshr584pof7761tuc7p0on3ra@google.com",
+    "slug": "digitale-autonomie-unconference-2026-09-25"
   },
   {
     "titel": "Community call “werken aan publieke code”",
@@ -51,7 +61,9 @@
     "hele_dag": false,
     "locatie": "https://videobellen.pleio.nl/werkenaanpubliekecode",
     "url": "https://opensourcewerken.nl/events/view/d0b5f4c7-7a4f-44d9-b11a-b067a8c40519/community-call-werken-aan-publieke-code",
-    "uid": "51jro83fag7o0lum3r7fbim3m1@google.com"
+    "omschrijving": "Een van de uitgangspunten van open source is dat je het sámen doet. Doe je dat goed, dan leg je meteen een stevige basis voor de…",
+    "uid": "51jro83fag7o0lum3r7fbim3m1@google.com",
+    "slug": "community-call-werken-aan-publieke-code-2026-10-12"
   },
   {
     "titel": "Digital Transformation Expo Europe 2026",
@@ -60,7 +72,9 @@
     "hele_dag": true,
     "locatie": "RAI Amsterdam, Europaplein 24, 1078 GZ Amsterdam, Nederland",
     "url": "https://nextcloud.com/blog/event/nextcloud-will-be-present-at-digital-transformation-expo-europe-2026/",
-    "uid": "1t7bbgis2ut3nr3crbvenvdfou@google.com"
+    "omschrijving": "",
+    "uid": "1t7bbgis2ut3nr3crbvenvdfou@google.com",
+    "slug": "digital-transformation-expo-europe-2026-2026-10-19"
   },
   {
     "titel": "NL Internet Governance Forum 2026: Grip op de Digitale Toekomst",
@@ -69,7 +83,9 @@
     "hele_dag": false,
     "locatie": "",
     "url": "https://ecp.nl/agenda/nl-internet-governance-forum-2026-grip-op-de-digitale-toekomst/",
-    "uid": "5tqf4ulu40dq8pu7pf12ek33ce@google.com"
+    "omschrijving": "",
+    "uid": "5tqf4ulu40dq8pu7pf12ek33ce@google.com",
+    "slug": "nl-internet-governance-forum-2026-grip-op-de-digitale-toekom-2026-11-02"
   },
   {
     "titel": "Common Ground Fieldlab",
@@ -78,7 +94,9 @@
     "hele_dag": true,
     "locatie": "",
     "url": "",
-    "uid": "7adtac9astd52prllfoauo2b37@google.com"
+    "omschrijving": "",
+    "uid": "7adtac9astd52prllfoauo2b37@google.com",
+    "slug": "common-ground-fieldlab-2026-11-09"
   },
   {
     "titel": "Annual Agile Conference: Back to the Future",
@@ -87,7 +105,9 @@
     "hele_dag": false,
     "locatie": "Reykjavikplein 1, Utrecht, 3543KA, Netherlands",
     "url": "https://www.agileconsortium.nl/events/save-the-date-back-to-the-future-annual-conference/",
-    "uid": "65rr01rtd1id9miumcnpbf7qam@google.com"
+    "omschrijving": "",
+    "uid": "65rr01rtd1id9miumcnpbf7qam@google.com",
+    "slug": "annual-agile-conference-back-to-the-future-2026-11-11"
   },
   {
     "titel": "OneTeamGov",
@@ -96,7 +116,9 @@
     "hele_dag": false,
     "locatie": "",
     "url": "https://www.oneteamgov.nl/",
-    "uid": "4f8efn7dqu2at3g070aqafcnq7@google.com"
+    "omschrijving": "",
+    "uid": "4f8efn7dqu2at3g070aqafcnq7@google.com",
+    "slug": "oneteamgov-2026-11-12"
   },
   {
     "titel": "Nederland Digitaal Festival 2026 (door ECP & SIDN)",
@@ -105,7 +127,9 @@
     "hele_dag": true,
     "locatie": "",
     "url": "https://ecp.nl/agenda/nederland-digitaal-festival-2026/",
-    "uid": "1vlj1fi9vsu5s76dligjf5tc1t@google.com"
+    "omschrijving": "",
+    "uid": "1vlj1fi9vsu5s76dligjf5tc1t@google.com",
+    "slug": "nederland-digitaal-festival-2026-door-ecp-sidn-2026-11-18"
   },
   {
     "titel": "Nederland Digitaal Festival",
@@ -114,7 +138,9 @@
     "hele_dag": false,
     "locatie": "Korte Voorhout 3, Den Haag, 2511 VA, Netherlands",
     "url": "",
-    "uid": "1pk3us10skmn47eubfqmrl6dtd@google.com"
+    "omschrijving": "Op woensdagmiddag 18 november van 14:00 - 17:30 uur vindt de inhoudelijke aftrap van het Nederland Digitaal Festival 2026 plaats in de Koninklijke Schouwburg in Den Haag. ECP | Platform voor de InformatieSamenleving en…",
+    "uid": "1pk3us10skmn47eubfqmrl6dtd@google.com",
+    "slug": "nederland-digitaal-festival-2026-11-18"
   },
   {
     "titel": "Nederland Digitaal Festival",
@@ -123,7 +149,9 @@
     "hele_dag": false,
     "locatie": "Fokker Terminal, Den Haag",
     "url": "",
-    "uid": "23s71alfrovdmc8s5dq7s4rg17@google.com"
+    "omschrijving": "Op donderdag bestaat het programma van het Nederland Digitaal Festival uit meer dan 30 sessies, inspirerende keynotes, verdiepende sessies, interactieve gesprekken en waardevolle ontmoetingen en komen we samen in de…",
+    "uid": "23s71alfrovdmc8s5dq7s4rg17@google.com",
+    "slug": "nederland-digitaal-festival-2026-11-19"
   },
   {
     "titel": "VNG Uitvoeringscongres",
@@ -132,7 +160,9 @@
     "hele_dag": false,
     "locatie": "",
     "url": "https://www.youtube.com/watch?v=YUy8Db7aIYs",
-    "uid": "4797sop5rl7p7d4ucu81995dm8@google.com"
+    "omschrijving": "Op donderdag 26 november 2026 vindt het VNG Uitvoeringscongres plaats: hét enige congres met de gemeentelijke dienstverlening in de hoofdrol. Een inspirerende dag vol ontmoetingen, ideeën en praktijkvoorbeelden. In een…",
+    "uid": "4797sop5rl7p7d4ucu81995dm8@google.com",
+    "slug": "vng-uitvoeringscongres-2026-11-26"
   },
   {
     "titel": "Overheid ZO (Amsterdam)",
@@ -141,7 +171,9 @@
     "hele_dag": false,
     "locatie": "",
     "url": "https://www.open-overheid.nl/over-open-overheid/festival-zo",
-    "uid": "6grmap9iccq38b9lc4smcb9k68p32bb1clgm6b9i6kom8opkclgm2pb4c4@google.com"
+    "omschrijving": "",
+    "uid": "6grmap9iccq38b9lc4smcb9k68p32bb1clgm6b9i6kom8opkclgm2pb4c4@google.com",
+    "slug": "overheid-zo-amsterdam-2026-12-01"
   },
   {
     "titel": "Workshop: van repository naar open source project",
@@ -150,7 +182,9 @@
     "hele_dag": false,
     "locatie": "Barchman Wuytierslaan 10, 3818 LH Amersfoort",
     "url": "https://opensourcewerken.nl/events/view/f370147e-acf1-4fa3-a77a-3abcf774cbf3/workshop-van-repository-naar-open-source-project",
-    "uid": "54ge3ur75opdl5p2vti6jc2nf3@google.com"
+    "omschrijving": "Hands-on workshop met de tooling van developer.overheid.nl Heb je een repository die je al een tijdje als open source wilt publiceren? Of wil je dat jouw…",
+    "uid": "54ge3ur75opdl5p2vti6jc2nf3@google.com",
+    "slug": "workshop-van-repository-naar-open-source-project-2026-12-01"
   },
   {
     "titel": "Congres 'Baas in eigen data'",
@@ -159,7 +193,9 @@
     "hele_dag": false,
     "locatie": "Cultuur- en congrescentrum Antropia, Hoofdstraat 8, Driebergen 3972 LA, Nederland",
     "url": "",
-    "uid": "5of1dlap2i07758eqnp0mj2sh5@google.com"
+    "omschrijving": "",
+    "uid": "5of1dlap2i07758eqnp0mj2sh5@google.com",
+    "slug": "congres-baas-in-eigen-data-2026-12-03"
   },
   {
     "titel": "Scrum Day Europe",
@@ -168,7 +204,9 @@
     "hele_dag": false,
     "locatie": "Kinepolis Jaarbeurs Utrecht, Jaarbeursboulevard 300, 3521 BC Utrecht, Nederland",
     "url": "https://scrumdayeurope.com/",
-    "uid": "1dohnk89uv5d9h2be61f8e6f37@google.com"
+    "omschrijving": "",
+    "uid": "1dohnk89uv5d9h2be61f8e6f37@google.com",
+    "slug": "scrum-day-europe-2026-12-03"
   },
   {
     "titel": "Open Donderdag: op zoek naar de menselijke maat in een digitale overheid",
@@ -177,7 +215,9 @@
     "hele_dag": false,
     "locatie": "TU Delft Campus Den Haag | Spui 5 | 4e verdieping",
     "url": "",
-    "uid": "5pksbg9hr58na0gv6dfbeesl83@google.com"
+    "omschrijving": "Hoe zorgen we ervoor dat de digitalisering van de overheid daadwerkelijk bijdraagt aan betere dienstverlening? Hoe vertalen we wetten en regels naar digitale processen die begrijpelijk, toegankelijk en rechtvaardig zijn?",
+    "uid": "5pksbg9hr58na0gv6dfbeesl83@google.com",
+    "slug": "open-donderdag-op-zoek-naar-de-menselijke-maat-in-een-digita-2026-12-03"
   },
   {
     "titel": "OneGov Hackathon #3: digitale autonomie en soevereiniteit",
@@ -186,7 +226,9 @@
     "hele_dag": false,
     "locatie": "",
     "url": "https://digitaleautonomie.pleio.nl/events/view/33856533-7c42-40f2-b030-d6bab57ceb3c/onegov-hackathon-3-digitale-autonomie-en-soevereiniteit",
-    "uid": "5t37qp176v1lavpeq8vpvd0kc6@google.com"
+    "omschrijving": "Doe mee aan de OneGov AI Hackathon en bouw samen de slimste oplossingen, live en multidisciplinair! Het thema van deze editie is digitale autonomie en soevereiniteit.",
+    "uid": "5t37qp176v1lavpeq8vpvd0kc6@google.com",
+    "slug": "onegov-hackathon-3-digitale-autonomie-en-soevereiniteit-2026-12-09"
   },
   {
     "titel": "DACC volwassenheidsmodel Digitale Autonomie",
@@ -195,7 +237,9 @@
     "hele_dag": false,
     "locatie": "",
     "url": "https://digitaleautonomie.pleio.nl/events/view/06b5eb12-b4a0-42f9-abb3-9bd50dc1ec4f/denk-mee-over-de-volgende-fase-van-het-dacc-volwassenheidsmodel",
-    "uid": "4geblnmj4kv7ncre5602lucmto@google.com"
+    "omschrijving": "Het DACC-volwassenheidsmodel helpt organisaties bepalen waar ze staan op het gebied van digitale autonomie. We willen het verder ontwikkelen en zo bruikbaar mogelijk maken voor iedereen…",
+    "uid": "4geblnmj4kv7ncre5602lucmto@google.com",
+    "slug": "dacc-volwassenheidsmodel-digitale-autonomie-2026-12-10"
   },
   {
     "titel": "developer.overheid.nl meetup | Samen.Beter.Bouwen.",
@@ -204,7 +248,9 @@
     "hele_dag": false,
     "locatie": "Meetup Utrecht",
     "url": "https://opensourcewerken.nl/events/view/8dfe1365-3742-4832-8359-f2efed31126a/developeroverheidnl-meetup-samenbeterbouwen",
-    "uid": "55esommskm9qt7vnnpnsio1pm7@google.com"
+    "omschrijving": "Na de geslaagde meetup afgelopen juni, kondigen we graag de volgende aan: op 15 december 2026 organiseren we een nieuwe fysieke meetup in Utrecht. developer.overheid.nl meetup…",
+    "uid": "55esommskm9qt7vnnpnsio1pm7@google.com",
+    "slug": "developer-overheid-nl-meetup-samen-beter-bouwen-2026-12-15"
   },
   {
     "titel": "Digitale Autonomie Unconference (zesde editie)",
@@ -213,7 +259,9 @@
     "hele_dag": false,
     "locatie": "",
     "url": "https://digitaleautonomie.pleio.nl/events/view/83a7e91e-d2a0-45f3-b064-894b7397925c/digitale-autonomie-unconference-zesde-editie",
-    "uid": "4u6963lpaavhjalgnl8foc0h76@google.com"
+    "omschrijving": "In deze zesde editie van onze Unconference brengen we opnieuw de mensen samen die bij en voor publieke en overheidsorganisaties werken aan digitale autonomie. De agenda…",
+    "uid": "4u6963lpaavhjalgnl8foc0h76@google.com",
+    "slug": "digitale-autonomie-unconference-zesde-editie-2027-01-29"
   },
   {
     "titel": "FOSDEM 2027",
@@ -222,7 +270,9 @@
     "hele_dag": false,
     "locatie": "ULB, Brussel, België",
     "url": "https://fosdem.org/2027/",
-    "uid": "4uremqq85vqrek6cucg8mqbt10@google.com"
+    "omschrijving": "FOSDEM is a two-day event organised by volunteers to promote the widespread use of free and open source software. FOSDEM is widely recognised as the best such conference in Europe.",
+    "uid": "4uremqq85vqrek6cucg8mqbt10@google.com",
+    "slug": "fosdem-2027-2027-01-30"
   },
   {
     "titel": "DOSBAzaar",
@@ -231,6 +281,8 @@
     "hele_dag": false,
     "locatie": "Ede",
     "url": "https://opensourcewerken.nl/events/view/5973e892-07a9-4040-bc32-64b13f43be97/dosbazaar",
-    "uid": "4cm0k7lmv9fdjpo4n0mfcg6vk9@google.com"
+    "omschrijving": "Op woensdag 10 februari 2027 staat BIT MeetMe in Ede in het teken van digitale soevereiniteit. Tijdens DOSBAzaar 2027 ontdekken leveranciers, organisaties en communityleiders hoe we…",
+    "uid": "4cm0k7lmv9fdjpo4n0mfcg6vk9@google.com",
+    "slug": "dosbazaar-2027-02-10"
   }
 ]

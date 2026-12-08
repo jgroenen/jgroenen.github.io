@@ -7,10 +7,10 @@ halen we daarvan live de replies op bij {{ site.mastodon_instance }}.
 {%- if toots -%}
 <div class="mastodon-reacties" data-instance="{{ site.mastodon_instance }}" data-toots='{{ toots | jsonify | escape }}'>
     <h2>Reacties via Mastodon</h2>
-    <p class="mastodon-reacties-intro">Dit artikel is gedeeld op Mastodon. De post en de reacties daarop verschijnen hier.</p>
+    <p class="mastodon-reacties-intro">{{ include.wat | default: "Dit artikel" }} is gedeeld op Mastodon. De post en de reacties daarop verschijnen hier.</p>
     <ol class="mastodon-reacties-lijst" aria-live="polite"></ol>
     <p class="mastodon-reacties-status">Reacties laden…</p>
-    <p class="section-more">{% assign laatste_toot = toots | last %}<a class="button button-outline mastodon-reageer" href="{{ laatste_toot.url }}" target="_blank" rel="noopener">Praat mee op Mastodon »</a></p>
+    <p class="section-more">{% assign laatste_toot = toots | last %}<a class="button button-outline mastodon-reageer" href="{{ laatste_toot.url }}" target="_blank" rel="noopener">Praat mee op Mastodon {% include pijl.html url=laatste_toot.url %}</a></p>
 </div>
 
 <script>

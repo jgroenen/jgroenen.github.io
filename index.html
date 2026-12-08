@@ -29,7 +29,7 @@ Per kaart een paar kleine previews en een knop naar het overzicht.
         <h1><a href="/projecten/">Mijn Projecten</a></h1>
         {% assign projecten = site.data.projecten | where: "publicatie_status", "live" | reverse %}
         {% for project in projecten limit: 3 %}
-            {% include org-card.html item=project compact=true %}
+            {% include org-card.html item=project soort="projecten" compact=true %}
         {% endfor %}
         {% include section-more.html url="/projecten/" label="Bekijk alle projecten" %}
     </section>
@@ -52,7 +52,7 @@ Per kaart een paar kleine previews en een knop naar het overzicht.
         <h1><a href="/communities/">Mijn Open Communities</a></h1>
         {% assign communities = site.data.communities | where: "publicatie_status", "live" %}
         {% for community in communities limit: 3 %}
-            {% include org-card.html item=community compact=true %}
+            {% include org-card.html item=community soort="communities" compact=true %}
         {% endfor %}
         {% include section-more.html url="/communities/" label="Bekijk alle communities" %}
     </section>
@@ -61,7 +61,7 @@ Per kaart een paar kleine previews en een knop naar het overzicht.
         <h1><a href="/tools/">Toffe Resources</a></h1>
         {% assign tools = site.data.tools | where: "publicatie_status", "live" %}
         {% for tool in tools limit: 3 %}
-            {% include org-card.html item=tool compact=true %}
+            {% include org-card.html item=tool soort="tools" compact=true %}
         {% endfor %}
         {% include section-more.html url="/tools/" label="Bekijk alle tools" %}
     </section>

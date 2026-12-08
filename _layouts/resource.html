@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{% comment %}
+Detailpagina van een community of resource. De inhoud komt uit _data/<collectie>.csv, via de titel.
+{% endcomment %}
+{% assign resource = site.data[page.collection] | where: "titel", page.title | first %}
+<section class="section">
+    <h1>{{ page.title }}</h1>
+    <div class="detail-balk">
+        <p class="detail-terug"><a href="/{{ page.collection }}/">« Terug naar {{ page.terug }}</a></p>
+        {% assign deeltekst = page.title | append: ": " | append: resource.omschrijving %}
+        {% include mastodon-actions.html tekst=deeltekst %}
+    </div>
+
+    <div class="card">
+        <div class="card-inner">
+            <div class="card-logo"><img src="{{ resource.org_logo | default: site.data.person.picture | relative_url }}" width="48" height="48" alt=""></div>
+            <div class="card-body">
+                <h2>{{ resource.type }}</h2>
+                <p class="card-subtitle">{% if resource.org_url %}<a href="{{ resource.org_url }}">{{ resource.org_naam }}</a>{% else %}{{ resource.org_naam }}{% endif %}</p>
+                <p class="card-quote">"{{ resource.omschrijving }}"</p>
+            </div>
+        </div>
+    </div>
+
+    {{ content }}
+
+    <p class="detail-knoppen"><a class="button button-outline" href="{{ resource.url }}" target="_blank" rel="noopener">{{ page.knop }} {% include pijl.html url=resource.url %}</a></p>
+
+    {% include mastodon-reacties.html wat="Deze pagina" %}
+
+    <h2>{{ page.andere }}</h2>
+
+    {% assign anderen = site.data[page.collection] | where: "publicatie_status", "live" | where_exp: "item", "item.titel != page.title" | sample: 3 %}
+    {% for ander in anderen %}
+        {% include org-card.html item=ander soort=page.collection compact=true %}
+    {% endfor %}
+</section>

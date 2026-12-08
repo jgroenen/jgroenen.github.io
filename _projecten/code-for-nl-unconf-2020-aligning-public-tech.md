@@ -1,0 +1,6 @@
+---
+title: "Code for NL #Unconf 2020: Aligning Public Tech"
+teaser: "Mede-organisator · Stichting Code for NL"
+project: "code-for-nl-unconf-2020-aligning-public-tech"
+social_image: "/img/logos/codefornl.jpg"
+---

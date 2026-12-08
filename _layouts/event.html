@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{% comment %}
+Detailpagina van een event. scripts/ics_to_events.py schrijft de pagina's in _events;
+ze blijven staan als het event voorbij is, zodat gedeelde links blijven werken.
+{% endcomment %}
+<section class="section">
+    <h1>{{ page.title | escape }}</h1>
+    <div class="detail-balk">
+        <p class="detail-terug"><a href="/events/">« Terug naar eventoverzicht</a></p>
+        {% assign deeltekst = page.title | append: " · " | append: page.wanneer %}{% if page.locatie != "" %}{% assign deeltekst = deeltekst | append: " · " | append: page.locatie %}{% endif %}
+        {% include mastodon-actions.html tekst=deeltekst %}
+    </div>
+
+    <p><strong>{{ page.wanneer }}</strong>{% if page.locatie != "" %}<br>{% if page.locatie contains "://" %}<a href="{{ page.locatie | escape }}">{{ page.locatie | escape }} {% include pijl.html url=page.locatie %}</a>{% else %}{{ page.locatie | escape }}{% endif %}{% endif %}</p>
+
+    {% if page.omschrijving and page.omschrijving != "" %}
+    <p>{{ page.omschrijving | escape }}</p>
+    {% endif %}
+
+    {% if page.extern != "" %}
+    <p class="detail-knoppen"><a class="button button-outline" href="{{ page.extern | escape }}" target="_blank" rel="noopener">Meer informatie {% include pijl.html url=page.extern %}</a></p>
+    {% endif %}
+
+    {% include mastodon-reacties.html wat="Dit event" %}
+
+    <h2>Andere Public Tech Events</h2>
+
+    {% include event-list.html limit=3 behalve=page.event_slug %}
+</section>

@@ -2,7 +2,8 @@
 {% assign mastodon_instance = site.mastodon_instance %}
 {% assign page_abs = page.url | absolute_url %}
 
-{% assign article_text = 'Ik las dit artikel "' | append: page.title | append: '" van ' | append: mastodon_user | append: ' ' | append: page_abs %}
+{% assign article_text = include.intro | default: 'Ik las dit artikel' | append: ' "' | append: page.title | append: '" van ' | append: mastodon_user | append: ' ' | append: page_abs %}
+{% if include.tekst %}{% assign article_text = include.tekst | append: ' ' | append: page_abs %}{% endif %}
 
 <div class="mastodon-actions">
 

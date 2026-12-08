@@ -1,22 +1,24 @@
-<link rel="image_src" href="{{ page.image | default: site.img }}" />
+{% comment %}Deelplaatje: social_image of screenshot van de pagina, anders image. Altijd een absolute URL.{% endcomment %}
+{% assign social_image = page.social_image | default: page.screenshot | default: page.image | default: site.img | absolute_url %}
+<link rel="image_src" href="{{ social_image }}" />
 <link rel="shortcut icon" type="image/png" href="{{ page.image | default: site.img }}" />
 
 <title>{{ site.title }}{% if page.title %} | {{ page.title }}{% endif %}</title>
-<meta name="title" content="{{ site.title }}{% if page.title %} | {{ page.title }}{% endif %}" />
-<meta name="description" content="{{ page.teaser | default: site.description }}" />
+<meta name="title" content="{{ site.title }}{% if page.title %} | {{ page.title | escape }}{% endif %}" />
+<meta name="description" content="{{ page.teaser | default: site.description | strip_html | escape }}" />
 <meta name="keywords" content="{{ page.keywords | default: site.keywords }}" />
 
 <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
-<meta property="og:title" name="title" content="{{ site.title }}{% if page.title %} | {{ page.title }}{% endif %}" />
-<meta property="og:description" name="site.description" content="{{ page.teaser | default: site.description }}" />
-<meta property="og:image" content="{{ page.image | default: site.img }}" />
-<link rel="image_src" href="{{ page.image | default: site.img }}" />
+<meta property="og:title" name="title" content="{{ site.title }}{% if page.title %} | {{ page.title | escape }}{% endif %}" />
+<meta property="og:description" name="site.description" content="{{ page.teaser | default: site.description | strip_html | escape }}" />
+<meta property="og:image" content="{{ social_image }}" />
+<link rel="image_src" href="{{ social_image }}" />
 <meta name="keywords" content="{{ page.keywords | default: site.keywords }}" />
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:username" content="{{ page.twitter_user | default: site.twitter_user }}" />
-<meta name="twitter:title" content="{{ site.title }}{% if page.title %} | {{ page.title }}{% endif %}" />
-<meta name="twitter:description" content="{{ page.teaser | default: site.description }}" />
-<meta name="twitter:image:src" content="{{ page.image | default: site.img }}" />
+<meta name="twitter:title" content="{{ site.title }}{% if page.title %} | {{ page.title | escape }}{% endif %}" />
+<meta name="twitter:description" content="{{ page.teaser | default: site.description | strip_html | escape }}" />
+<meta name="twitter:image:src" content="{{ social_image }}" />
 
 <meta name="fediverse:creator" content="@johan@codefor.nl">

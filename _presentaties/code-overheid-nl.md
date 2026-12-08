@@ -1,4 +1,5 @@
 ---
+layout: presentatie-extern
 title: code.overheid.nl
 teaser: De broncode van de overheid. Waarom de overheid zelf open software moet maken, en hoe een centraal codeplatform daarbij helpt.
 image: /img/presentaties/code-overheid-nl.jpg

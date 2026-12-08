@@ -1,6 +1,7 @@
 -
     publicatie_status: live
     titel: "Websites en drukwerk"
+    slug: websites-en-drukwerk
     rol: "ZZP Webdesign & ontwikkeling"
     org_naam: Slim webdesign
     org_url: 
@@ -42,6 +43,7 @@
 -
     publicatie_status: live
     titel: "Maatwerk web- en mobiele applicaties"
+    slug: maatwerk-web-en-mobiele-applicaties
     rol: "Product Lead"
     org_naam: Thirdwave
     org_url: https://www.thirdwave.nl/
@@ -123,6 +125,7 @@
 -
     publicatie_status: live
     titel: "Media Injection"
+    slug: media-injection
     rol: "Platform Architect, Product Lead"
     org_naam: Media Injection
     org_url: https://www.linkedin.com/company/media-injection/
@@ -154,6 +157,7 @@
 -
     publicatie_status: live
     titel: The Next Ad
+    slug: the-next-ad
     rol: Kwartiermaker, Product Lead
     org_naam: The Next Ad
     org_url: https://www.linkedin.com/company/the-next-ad/
@@ -169,6 +173,7 @@
 -
     publicatie_status: live
     titel: "Datalab Amsterdam"
+    slug: datalab-amsterdam
     rol: "Kwartiermaker, Strategisch Adviseur"
     org_naam: Gemeente Amsterdam
     org_url: https://www.linkedin.com/company/gemeente-amsterdam/
@@ -251,6 +256,7 @@
 -
     publicatie_status: live
     titel: NL Design System
+    slug: nl-design-system
     rol: Kwartiermaker, Tech Lead
     org_naam: Ministerie van Algemene Zaken
     org_url: https://www.linkedin.com/company/ministry-of-general-affairs/
@@ -266,6 +272,7 @@
 -
     publicatie_status: live
     titel: Kennisloods Rotterdam
+    slug: kennisloods-rotterdam
     rol: Coach Kwartiermaker
     org_naam: Gemeente Rotterdam
     org_url: https://www.linkedin.com/company/gemeente-rotterdam/
@@ -281,6 +288,7 @@
 -
     publicatie_status: live
     titel: Visietraject Data Servicepunt Flevoland
+    slug: visietraject-data-servicepunt-flevoland
     rol: Product Strateeg / Architect
     org_naam: Provincie Flevoland
     org_url: https://www.linkedin.com/company/provincie-flevoland/
@@ -296,6 +304,7 @@
 -
     publicatie_status: live
     titel: Ontwikkeling SMS Flevowegen
+    slug: ontwikkeling-sms-flevowegen
     rol: Product Strateeg / Lead Developer
     org_naam: Provincie Flevoland
     org_url: https://www.linkedin.com/company/provincie-flevoland/
@@ -311,6 +320,7 @@
 -
     publicatie_status: live
     titel: Ontwikkeling Prototype Clarity Use Cases
+    slug: ontwikkeling-prototype-clarity-use-cases
     rol: Product Strateeg / Developer
     org_naam: Waag Futurelab
     org_url: https://www.linkedin.com/company/waag-society/
@@ -326,6 +336,7 @@
 -
     publicatie_status: live
     titel: Code for NL Community
+    slug: code-for-nl-community
     rol: Community Strateeg, Mede-organisator
     org_naam: Stichting Code for NL
     org_url: https://www.linkedin.com/company/codefornl/
@@ -341,6 +352,7 @@
 -
     publicatie_status: live
     titel: Digitale Transformatie Wonen
+    slug: digitale-transformatie-wonen
     rol: Business Analist, Strategisch Adviseur
     org_naam: Gemeente Amsterdam
     org_url: https://www.linkedin.com/company/gemeente-amsterdam/
@@ -356,6 +368,7 @@
 -
     publicatie_status: live
     titel: Inrichting Service Center Publieke Professionals
+    slug: inrichting-service-center-publieke-professionals
     rol: Business Analist, Strategisch Adviseur
     org_naam: Gemeente Amsterdam
     org_url: https://www.linkedin.com/company/gemeente-amsterdam/
@@ -371,6 +384,7 @@
 -
     publicatie_status: live
     titel: AI met Impact
+    slug: ai-met-impact
     rol: Community Strateeg
     org_naam: Stichting Code for NL
     org_url: https://www.linkedin.com/company/codefornl/
@@ -386,6 +400,7 @@
 -
     publicatie_status: live
     titel: "Code for NL #Unconf 2020: Aligning Public Tech"
+    slug: code-for-nl-unconf-2020-aligning-public-tech
     rol: Mede-organisator
     org_naam: Stichting Code for NL
     org_url: https://www.linkedin.com/company/codefornl/
@@ -401,6 +416,7 @@
 -
     publicatie_status: live
     titel: Ontwikkeling Huisvesting Kwetsbare Groepen
+    slug: ontwikkeling-huisvesting-kwetsbare-groepen
     rol: Product Strateeg, Architect
     org_naam: Gemeente Amsterdam
     org_url: https://www.linkedin.com/company/gemeente-amsterdam/
@@ -416,6 +432,7 @@
 -
     publicatie_status: live
     titel: CoronaApps Community
+    slug: coronaapps-community
     rol: Aanjager, Community Manager
     org_naam: Stichting Code for NL
     org_url: https://www.linkedin.com/company/codefornl/
@@ -431,6 +448,7 @@
 -
     publicatie_status: live
     titel: Digitale Ondersteuning Bestrijding COVID-19
+    slug: digitale-ondersteuning-bestrijding-covid-19
     rol: Strategisch Adviseur, Product Strateeg
     org_naam: Ministerie van Volksgezondheid, Welzijn en Sport
     org_url: https://www.linkedin.com/company/ministerie-van-vws/
@@ -446,6 +464,7 @@
 -
     publicatie_status: live
     titel: Consortium Publieke Controle op Algoritmes
+    slug: consortium-publieke-controle-op-algoritmes
     rol: Kartrekker, Product Strateeg, Architect
     org_naam: Ministerie van Binnenlandse Zaken en Koninkrijksrelates
     org_url: https://www.linkedin.com/company/ministerie-van-bzk/
@@ -461,6 +480,7 @@
 -
     publicatie_status: live
     titel: Innovatietraject Algorithm Registers for European Cities
+    slug: innovatietraject-algorithm-registers-for-european-cities
     rol: Community Manager, Product Strateeg, Architect
     org_naam: Eurocities
     org_url: https://www.linkedin.com/company/eurocities/
@@ -476,6 +496,7 @@
 -
     publicatie_status: live
     titel: Verbetering Dienstverlening Meldingen Openbare Ruimte
+    slug: verbetering-dienstverlening-meldingen-openbare-ruimte
     rol: Strategisch Adviseur
     org_naam: Gemeente Rotterdam
     org_url: https://www.linkedin.com/company/gemeente-rotterdam/
@@ -491,6 +512,7 @@
 -
     publicatie_status: live
     titel: Realisatie Algoritmeregister van de Nederlandse Overheid
+    slug: realisatie-algoritmeregister-van-de-nederlandse-overheid
     rol: Product Strateeg, Architect
     org_naam: Ministerie van Binnenlandse Zaken en Koninkrijksrelates
     org_url: https://www.linkedin.com/company/ministerie-van-bzk/
@@ -506,6 +528,7 @@
 -
     publicatie_status: live
     titel: "Code for NL #Unconf 2023: Aligning Public Tech"
+    slug: code-for-nl-unconf-2023-aligning-public-tech
     rol: Mede-organisator
     org_naam: Stichting Code for NL
     org_url: https://www.linkedin.com/company/codefornl/
@@ -521,6 +544,7 @@
 -
     publicatie_status: live
     titel: Ontwikkeling Prototype Algoritmeregister Beheertool
+    slug: ontwikkeling-prototype-algoritmeregister-beheertool
     rol: Product Strateeg, Architect
     org_naam: Provincie Noord-Brabant
     org_url: https://www.linkedin.com/company/provincie-noord-brabant/
@@ -536,6 +560,7 @@
 -
     publicatie_status: live
     titel: Ontwikkeling Prototype Sensorenregister Beheertool
+    slug: ontwikkeling-prototype-sensorenregister-beheertool
     rol: Product Strateeg, Architect
     org_naam: Provincie Noord-Brabant
     org_url: https://www.linkedin.com/company/provincie-noord-brabant/
@@ -551,6 +576,7 @@
 -
     publicatie_status: live
     titel: Ontwikkeling Prototype Gegevens- & Algoritmeboekhouding
+    slug: ontwikkeling-prototype-gegevens-algoritmeboekhouding
     rol: Product Strateeg, Adviseur Opensourcewerken
     org_naam: Ministerie van Justitie en Veiligheid
     org_url: https://www.linkedin.com/company/ministerie-van-justitie-en-veiligheid-/
@@ -566,6 +592,7 @@
 -
     publicatie_status: live
     titel: "Code for NL #Unconf 2024: Aligning Public Tech"
+    slug: code-for-nl-unconf-2024-aligning-public-tech
     rol: Mede-organisator
     org_naam: Stichting Code for NL
     org_url: https://www.linkedin.com/company/codefornl/
@@ -581,6 +608,7 @@
 -
     publicatie_status: live
     titel: Schrijfgroep Opensourcewerken
+    slug: schrijfgroep-opensourcewerken
     rol: Expert Opensourcewerken, Auteur
     org_naam: Opensourcewerken
     org_url: https://www.opensourcewerken.nl/
@@ -596,6 +624,7 @@
 -
     publicatie_status: live
     titel: NL Vertaling "Standaard voor Publieke Code"
+    slug: nl-vertaling-standaard-voor-publieke-code
     rol: Initiatiefnemer, Eindredacteur
     org_naam: Standaard voor Publieke Code
     org_url: https://codefor.nl/community-translations-standard/nl/
@@ -611,6 +640,7 @@
 -
     publicatie_status: live
     titel: FLEX op Dev.loer
+    slug: flex-op-dev-loer
     rol: Mede-organisator
     org_naam: Code for NL
     org_url: https://www.codefor.nl
@@ -626,6 +656,7 @@
 -
     publicatie_status: live
     titel: "Code for NL #Unconf 2025: Digitale Autonomie"
+    slug: code-for-nl-unconf-2025-digitale-autonomie
     rol: Mede-organisator
     org_naam: Stichting Code for NL
     org_url: https://www.linkedin.com/company/codefornl/
@@ -641,6 +672,7 @@
 -
     publicatie_status: live
     titel: PolisNL
+    slug: polisnl
     opdracht: Advies over governance open source samenwerking
     org_naam: PolisNL
     org_url: https://www.polisnl.org/
@@ -656,6 +688,7 @@
 -
     publicatie_status: live
     titel: Governance OpenZaak Ecosysteem
+    slug: governance-openzaak-ecosysteem
     opdracht: Advies over governance open source samenwerking
     org_naam: Common Ground
     org_url: https://commonground.nl
@@ -671,6 +704,7 @@
 -
     publicatie_status: live
     titel: www.opensourcewerken.nl
+    slug: www-opensourcewerken-nl
     opdracht: Expert Opensourcewerken en interim community manager
     org_naam: Opensourcewerken
     org_url: https://www.opensourcewerken.nl/
@@ -686,6 +720,7 @@
 -
     publicatie_status: live
     titel: Voxit Community
+    slug: voxit-community
     opdracht: Inrichting Europese Digital Commons
     org_naam: Voxit Community
     org_url: https://www.voxit.org/
@@ -701,6 +736,7 @@
 -
     publicatie_status: live
     titel: Stichting POTES
+    slug: stichting-potes
     opdracht: Oprichting open source beheerstichting
     org_naam: Stichting POTES
     org_url: https://www.linkedin.com/company/potes-foundation
@@ -716,6 +752,7 @@
 -
     publicatie_status: live
     titel: data.overheid.nl
+    slug: data-overheid-nl
     opdracht: Visieontwikkeling en strategisch advies
     org_naam: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties
     org_url: https://nl.linkedin.com/company/ministerie-van-bzk
@@ -731,6 +768,7 @@
 -
     publicatie_status: live
     titel: code.overheid.nl
+    slug: code-overheid-nl
     opdracht: Advies en inrichten community en support
     org_naam: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties
     org_url: https://nl.linkedin.com/company/ministerie-van-bzk
@@ -746,6 +784,7 @@
 -
     publicatie_status: live
     titel: social.overheid.nl
+    slug: social-overheid-nl
     opdracht: Inrichten community en support
     org_naam: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties
     org_url: https://nl.linkedin.com/company/ministerie-van-bzk
@@ -761,6 +800,7 @@
 -
     publicatie_status: live
     titel: praatmeemetdeoverheid.nl
+    slug: praatmeemetdeoverheid-nl
     opdracht: Inrichten community en support
     org_naam: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties
     org_url: https://nl.linkedin.com/company/ministerie-van-bzk

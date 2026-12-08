@@ -27,11 +27,22 @@ collections:
     permalink: /kaarten/:name/
   projecten:
     output: true
+    permalink: /projecten/:name/
+  communities:
+    output: true
+    permalink: /communities/:name/
+  tools:
+    output: true
+    permalink: /tools/:name/
+  events:
+    output: true
+    permalink: /events/:name/
   presentaties:
     output: true
     permalink: /presentaties/:name/
   prototypes:
-    output: false
+    output: true
+    permalink: /prototypes/:name/
 
 defaults:
   - scope:
@@ -52,5 +63,31 @@ defaults:
   - scope:
       type: projecten
     values:
-      layout: aantekening
+      layout: project
       collection: projecten
+  - scope:
+      type: communities
+    values:
+      layout: resource
+      collection: communities
+      andere: Andere open communities
+      terug: communityoverzicht
+      knop: Naar de community
+  - scope:
+      type: tools
+    values:
+      layout: resource
+      collection: tools
+      andere: Andere toffe resources
+      terug: resourceoverzicht
+      knop: Naar de resource
+  - scope:
+      type: events
+    values:
+      layout: event
+      collection: events
+  - scope:
+      type: prototypes
+    values:
+      layout: prototype
+      collection: prototypes

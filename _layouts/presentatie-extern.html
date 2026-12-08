@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{% comment %}Detailpagina van een presentatie die elders staat (extern: <url>).{% endcomment %}
+<section class="section">
+    <h1>{{ page.title }}</h1>
+    <div class="detail-balk">
+        <p class="detail-terug"><a href="/presentaties/">« Terug naar presentatieoverzicht</a></p>
+        {% include mastodon-actions.html intro="Bekijk de presentatie" %}
+    </div>
+
+    <p>{% unless page.hide_date %}{% include date.html date=page.date %}{% endunless %}{% if page.event %}{% unless page.hide_date %} · {% endunless %}{{ page.event }}{% endif %}</p>
+
+    {% if page.image %}
+    <div class="detail-beeld"><a class="card-screenshot" href="{{ page.extern }}" target="_blank" rel="noopener"><img src="{{ page.image }}" alt=""></a></div>
+    {% endif %}
+
+    <p>{{ page.teaser }}</p>
+
+    <p class="detail-knoppen"><a class="button button-outline" href="{{ page.extern }}" target="_blank" rel="noopener">Bekijk de presentatie {% include pijl.html url=page.extern %}</a></p>
+
+    {% include mastodon-reacties.html wat="Deze presentatie" %}
+
+    <h2>Andere presentaties</h2>
+
+    {% assign collection = site.presentaties | where_exp: "item", "item.url != page.url" | sample: 3 %}
+    {% include cards.html collection=collection compact=true %}
+</section>

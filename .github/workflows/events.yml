@@ -29,5 +29,5 @@ jobs:
       run: |
         git config --global user.name 'Git bot'
         git config --global user.email 'bot@noreply.github.com'
-        git add _data/events.json
+        git add _data/events.json _events
         git diff --cached --quiet && echo "Geen wijzigingen" || (git commit -m "Events bijgewerkt" && git push)

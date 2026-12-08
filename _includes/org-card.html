@@ -1,13 +1,14 @@
 {% comment %}
 Kaart voor een project, community of resource uit _data.
-Parameters: item, quote (omschrijving als citaat tonen),
-more (tekst achter de titel in de link), years (van-tot tonen en lopend markeren),
+Parameters: item, soort (collectie met de detailpagina: projecten, communities of tools), quote (omschrijving als citaat tonen), years (van-tot tonen en lopend markeren),
 compact (kleine preview: logo, kopje, titel als link en organisatie).
 Heeft het item een lijst `projecten` (titel, klant of rol, omschrijving, url, jaar),
 dan komen die als tijdlijn onder de kaart.
+De kaart linkt alleen naar de detailpagina (uit scripts/detailpaginas.rb); externe links staan daar.
 {% endcomment %}
 {% assign card_item = include.item %}
 {% assign kicker = card_item.rol | default: card_item.opdracht | default: card_item.type %}
+{% assign detail = nil %}{% if include.soort %}{% assign detail = site[include.soort] | where: "title", card_item.titel | first %}{% endif %}
 {% if include.compact %}
 <div class="card card-compact">
     <div class="card-inner">
@@ -15,7 +16,7 @@ dan komen die als tijdlijn onder de kaart.
             <img src="{{ card_item.org_logo | default: site.data.person.picture | relative_url }}" width="32" height="32" alt="">
         </div>
         <div class="card-body">
-            <h2><span class="card-kicker">{{ kicker }}</span><br><a href="{{ card_item.url | default: card_item.org_url }}">{{ card_item.titel }}</a></h2>
+            <h2><span class="card-kicker">{{ kicker }}</span><br>{% if detail %}<a href="{{ detail.url }}">{{ card_item.titel }}</a>{% else %}{{ card_item.titel }}{% endif %}</h2>
             <p class="card-subtitle">{{ card_item.org_naam }}</p>
         </div>
     </div>
@@ -32,33 +33,20 @@ dan komen die als tijdlijn onder de kaart.
     {% endif %}
     <div class="card-inner">
         <div class="card-logo">
-            {% if card_item.org_url %}<a href="{{ card_item.org_url }}" aria-label="Naar de organisatiepagina van {{ card_item.org_naam }}">{% endif %}
-                <img src="{{ card_item.org_logo | default: site.data.person.picture | relative_url }}" width="48" height="48" alt="{{ card_item.org_naam }} logo">
-            {% if card_item.org_url %}</a>{% endif %}
+            <img src="{{ card_item.org_logo | default: site.data.person.picture | relative_url }}" width="48" height="48" alt="{{ card_item.org_naam }} logo">
         </div>
         <div class="card-body">
-            <h2><span class="card-kicker">{{ kicker }}</span><br>{{ card_item.titel }}</h2>
-            <p class="card-subtitle">{% if card_item.org_url %}<a href="{{ card_item.org_url }}">{{ card_item.org_naam }}</a>{% else %}{{ card_item.org_naam }}{% endif %}</p>
+            <h2><span class="card-kicker">{{ kicker }}</span><br>{% if detail %}<a href="{{ detail.url }}">{{ card_item.titel }}</a>{% else %}{{ card_item.titel }}{% endif %}</h2>
+            <p class="card-subtitle">{{ card_item.org_naam }}</p>
 
-            {% if card_item.projecten %}
-            <ul class="card-timeline">
-                {% for sub in card_item.projecten %}
-                <li>
-                    <strong>{% if sub.url %}<a href="{{ sub.url }}">{{ sub.titel }}</a>{% else %}{{ sub.titel }}{% endif %}</strong>{% assign sub_label = sub.klant | default: sub.rol %}{% if sub_label %} <span class="card-timeline-klant">· {{ sub_label }}</span>{% endif %}{% if sub.jaar != "" and sub.jaar %} <span class="card-timeline-jaar">{{ sub.jaar }}</span>{% endif %}
-                    {% if sub.omschrijving != "" and sub.omschrijving %}<br><span class="card-timeline-tekst">{{ sub.omschrijving }}</span>{% endif %}
-                </li>
-                {% endfor %}
-            </ul>
-            {% endif %}
+            {% include project-tijdlijn.html projecten=card_item.projecten zonder_links=true %}
 
             {% if include.quote %}
             <p class="card-quote">"{{ card_item.omschrijving }}"</p>
             {% endif %}
 
-            {% if card_item.url %}
-            <p class="card-more">
-                <a target="_blank" href="{{ card_item.url }}">{{ card_item.titel }}{{ include.more }} »</a>
-            </p>
+            {% if detail %}
+            <p class="card-more"><a href="{{ detail.url }}">Bekijk details voor {{ card_item.titel }} »</a></p>
             {% endif %}
         </div>
     </div>

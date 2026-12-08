@@ -1,0 +1,2 @@
+{%- comment -%}Pijl achter een link: vierkant met pijl eruit bij een externe URL, anders ». Parameter: url.{%- endcomment -%}
+{%- if include.url contains "://" -%}<svg class="extern-icoon" viewBox="0 0 24 24" role="img" aria-label="(externe link)"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>{%- else -%}»{%- endif -%}

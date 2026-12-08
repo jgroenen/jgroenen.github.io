@@ -1,0 +1,11 @@
+{% comment %}Deelprojecten als tijdlijn. Parameters: projecten, zonder_links (voor overzichten).{% endcomment %}
+{% if include.projecten %}
+<ul class="card-timeline">
+    {% for sub in include.projecten %}
+    <li>
+        <strong>{% if sub.url and include.zonder_links != true %}<a href="{{ sub.url }}">{{ sub.titel }}</a>{% else %}{{ sub.titel }}{% endif %}</strong>{% assign sub_label = sub.klant | default: sub.rol %}{% if sub_label %} <span class="card-timeline-klant">· {{ sub_label }}</span>{% endif %}{% if sub.jaar != "" and sub.jaar %} <span class="card-timeline-jaar">{{ sub.jaar }}</span>{% endif %}
+        {% if sub.omschrijving != "" and sub.omschrijving %}<br><span class="card-timeline-tekst">{{ sub.omschrijving }}</span>{% endif %}
+    </li>
+    {% endfor %}
+</ul>
+{% endif %}

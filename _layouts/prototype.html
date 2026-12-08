@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<section class="section">
+    <h1>{{ page.title }}</h1>
+    <div class="detail-balk">
+        <p class="detail-terug"><a href="/prototypes/">« Terug naar prototypeoverzicht</a></p>
+        {% include mastodon-actions.html intro="Bekijk" %}
+    </div>
+
+    <p>{% include date.html date=page.date %}{% if page.event %} · {{ page.event }}{% endif %}</p>
+
+    {% if page.screenshot %}
+    <div class="detail-beeld">{% if page.extern %}<a class="card-screenshot" href="{{ page.extern }}" target="_blank" rel="noopener">{% else %}<span class="card-screenshot">{% endif %}<img src="{{ page.screenshot }}" alt="Screenshot van {{ page.title | escape }}" width="960" height="600">{% if page.extern %}</a>{% else %}</span>{% endif %}</div>
+    {% endif %}
+
+    <p>{{ page.teaser }}</p>
+
+    {{ content }}
+
+    {% if page.extern or page.repo %}
+    <p class="detail-knoppen">{% if page.extern %}<a class="button button-outline" href="{{ page.extern }}" target="_blank" rel="noopener">Bekijk het prototype {% include pijl.html url=page.extern %}</a>{% endif %} {% if page.repo %}<a class="button button-outline" href="{{ page.repo }}" target="_blank" rel="noopener">Broncode {% include pijl.html url=page.repo %}</a>{% endif %}</p>
+    {% endif %}
+
+    {% include mastodon-reacties.html wat="Dit prototype" %}
+
+    <h2>Andere PoCs en prototypes</h2>
+
+    {% assign collection = site.prototypes | where_exp: "item", "item.url != page.url" | sample: 3 %}
+    {% include cards.html collection=collection compact=true %}
+</section>

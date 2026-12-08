@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{% comment %}
+Detailpagina van een project. De inhoud komt uit _data/projecten.yml, via de slug in page.project.
+{% endcomment %}
+{% assign project = site.data.projecten | where: "slug", page.project | first %}
+<section class="section">
+    <h1>{{ project.titel }}</h1>
+    <div class="detail-balk">
+        <p class="detail-terug"><a href="/projecten/">« Terug naar projectoverzicht</a></p>
+        {% include mastodon-actions.html intro="Bekijk het project" %}
+    </div>
+
+    <div class="card">
+        <div class="card-inner">
+            <div class="card-logo"><img src="{{ project.org_logo | default: site.data.person.picture | relative_url }}" width="48" height="48" alt=""></div>
+            <div class="card-body">
+                <h2>{{ project.rol | default: project.opdracht | default: project.type }}</h2>
+                <p class="card-subtitle">{% if project.org_url %}<a href="{{ project.org_url }}">{{ project.org_naam }}</a>{% else %}{{ project.org_naam }}{% endif %}{% unless project.van contains "1900" %} · {{ project.van }}{% if project.van != project.tot %} - {{ project.tot | default: "heden" }}{% endif %}{% endunless %}</p>
+                {% unless project.omschrijving contains "nog niet goed omschreven" %}<p>{{ project.omschrijving }}</p>{% endunless %}
+                {% include project-tijdlijn.html projecten=project.projecten %}
+            </div>
+        </div>
+    </div>
+
+    {{ content }}
+
+    {% if project.url %}
+    <p class="detail-knoppen"><a class="button button-outline" href="{{ project.url }}" target="_blank" rel="noopener">Bekijk het project {% include pijl.html url=project.url %}</a></p>
+    {% endif %}
+
+    {% include mastodon-reacties.html wat="Dit project" %}
+
+    <h2>Andere projecten</h2>
+
+    {% assign projecten = site.data.projecten | where: "publicatie_status", "live" | where_exp: "item", "item.slug != page.project" | sample: 3 %}
+    {% for ander in projecten %}
+        {% include org-card.html item=ander soort="projecten" compact=true %}
+    {% endfor %}
+</section>
