@@ -1,5 +1,615 @@
 [
  {
+  "id": "117759031982913927",
+  "created_at": "2026-12-09T23:50:29.233Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117759031982913927/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117755701492407966",
+   "url": "https://framapiaf.org/@peertube/117755700771335324",
+   "account": "peertube@framapiaf.org",
+   "created_at": "2026-12-09T09:43:18.000Z"
+  }
+ },
+ {
+  "id": "117759026776700886",
+  "created_at": "2026-12-09T23:49:09.791Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117759026776700886/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117756123649392157",
+   "url": "https://nrc.social/@MarloesdeKoning/117756123403699528",
+   "account": "MarloesdeKoning@nrc.social",
+   "created_at": "2026-12-09T11:30:47.000Z"
+  }
+ },
+ {
+  "id": "117758432146385159",
+  "created_at": "2026-12-09T21:17:56.455Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117758432146385159",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>Wat is <span class=\"h-card\" translate=\"no\"><a href=\"https://social.growyourown.services/@FediTips\" class=\"u-url mention\">@<span>FediTips</span></a></span> toch een fantastische resource. 🙌 </p><p>Dit bijvoorbeeld: <a href=\"https://fedi.tips/using-multiple-accounts-on-mastodon-and-the-fediverse/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">fedi.tips/using-multiple-accou</span><span class=\"invisible\">nts-on-mastodon-and-the-fediverse/</span></a></p><p>Mooi toch! :)</p>",
+  "tags": [],
+  "mentions": [
+   "FediTips@social.growyourown.services"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 1,
+  "favourites_count": 3,
+  "card": {
+   "url": "https://fedi.tips/using-multiple-accounts-on-mastodon-and-the-fediverse/",
+   "title": "Using multiple accounts on Mastodon and the Fediverse | Fedi.Tips – An Unofficial Guide to Mastodon and the Fediverse",
+   "description": "An unofficial guide to using Mastodon and the Fediverse",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/151/062/original/6945d51ce5cd81b4.png"
+  }
+ },
+ {
+  "id": "117758412828324738",
+  "created_at": "2026-12-09T21:13:01.684Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117758412828324738",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117758394723034811",
+  "in_reply_to_account_id": "116158548323493288",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@krijnsoeteman\" class=\"u-url mention\">@<span>krijnsoeteman</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> Ja, wat ik dus wel erg lekker vind is dat ik meerdere accounts heb in de app, met een account switcher. Een account is voor <a href=\"https://social.codefor.nl/tags/publictech\" class=\"mention hashtag\" rel=\"tag\">#<span>publictech</span></a> gesprekken, een ander account is voor huisje boompje beestje, een andere is een verenigingsaccount. Mastodon maakt het wat dat betreft &quot;gewoon&quot; om niet met één hoofd iedereen en z&#39;n moeder lastig te vallen met allemaal dingen waar ze niks om geven.</p>",
+  "tags": [
+   "publictech"
+  ],
+  "mentions": [
+   "krijnsoeteman@mastodon.nl",
+   "MarloesdeKoning@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117758384593337413",
+  "created_at": "2026-12-09T21:05:50.851Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117758384593337413",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117758380146606679",
+  "in_reply_to_account_id": "116158548323493288",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@krijnsoeteman\" class=\"u-url mention\">@<span>krijnsoeteman</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> (overigens doen de _clients_ dat natuurlijk ook, zoals je mobiele app)</p>",
+  "tags": [],
+  "mentions": [
+   "krijnsoeteman@mastodon.nl",
+   "MarloesdeKoning@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117758380146606679",
+  "created_at": "2026-12-09T21:04:43.000Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117758380146606679",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117758357584887427",
+  "in_reply_to_account_id": "116158548323493288",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@krijnsoeteman\" class=\"u-url mention\">@<span>krijnsoeteman</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> Mbt inloggen elders met bijv. je Mastodon account: misschien is het verwarrende wel dat het _soms_ wél kan - de Mastodon software heeft wel een mogelijkheid om OAuth te gebruiken op een andere site. Dat is _eigenlijk_ bedoeld om bijvoorbeeld de API aan te spreken (voor het bouwen van integraties), maar dat kan een andere applicatie dus ook gewoon gebruiken als loginmechanisme. Daarmee is die applicatie dan wel afhankelijk van die Mastodon instance.</p>",
+  "tags": [],
+  "mentions": [
+   "krijnsoeteman@mastodon.nl",
+   "MarloesdeKoning@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 2,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117758368059821180",
+  "created_at": "2026-12-09T21:01:38.571Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117758368059821180",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117758357584887427",
+  "in_reply_to_account_id": "116158548323493288",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@krijnsoeteman\" class=\"u-url mention\">@<span>krijnsoeteman</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> Ik ben het ook wel met je eens: &quot;don&#39;t make me think&quot; voelt af en toe nog wel ver weg :)</p>",
+  "tags": [],
+  "mentions": [
+   "krijnsoeteman@mastodon.nl",
+   "MarloesdeKoning@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117758330490385920",
+  "created_at": "2026-12-09T20:52:05.305Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117758330490385920",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117758324245083706",
+  "in_reply_to_account_id": "117371346627599949",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@krijnsoeteman\" class=\"u-url mention\">@<span>krijnsoeteman</span></a></span> Nadeel is dat je op meerdere plekken een account nodig hebt (maar dat lijkt eigenlijk op andere toepassingen). Voordeel is dat je niet één centrale account hebt, en dat je dus ook niet door één centrale organisatie overal uit kan worden gegooid.</p>",
+  "tags": [],
+  "mentions": [
+   "MarloesdeKoning@nrc.social",
+   "krijnsoeteman@mastodon.nl"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117758324245083706",
+  "created_at": "2026-12-09T20:50:30.013Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117758324245083706",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117758281730813526",
+  "in_reply_to_account_id": "117371346627599949",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@krijnsoeteman\" class=\"u-url mention\">@<span>krijnsoeteman</span></a></span> Goeie vraag! Hier staat wat leesvoer: <a href=\"https://fedi.tips/can-i-use-my-account-to-log-in-on-other-servers/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">fedi.tips/can-i-use-my-account</span><span class=\"invisible\">-to-log-in-on-other-servers/</span></a></p><p>Korte antwoord: het idee bij <a href=\"https://social.codefor.nl/tags/Fediverse\" class=\"mention hashtag\" rel=\"tag\">#<span>Fediverse</span></a> is dat je geen login elders nodig hebt om interactie te hebben met de content. Maar als je in een andere Fedi toepassing dingen wil doen, dan heb je daar wel een account nodig.</p><p>Reden daarvoor is dat iedere instance zelf gaat over de regels en dus ook over wie wel of niet een account krijgt.</p>",
+  "tags": [
+   "fediverse"
+  ],
+  "mentions": [
+   "MarloesdeKoning@nrc.social",
+   "krijnsoeteman@mastodon.nl"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 1,
+  "card": {
+   "url": "https://fedi.tips/can-i-use-my-account-to-log-in-on-other-servers/",
+   "title": "Can I use my Mastodon account to log in on other servers? | Fedi.Tips – An Unofficial Guide to Mastodon and the Fediverse",
+   "description": "An unofficial guide to using Mastodon and the Fediverse",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/231/109/original/76080dd87df9367e.png"
+  }
+ },
+ {
+  "id": "117758244593396468",
+  "created_at": "2026-12-09T20:30:14.620Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117758244593396468",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p><a href=\"https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">tomshardware.com/tech-industry</span><span class=\"invisible\">/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana</span></a></p>",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 1,
+  "card": {
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+   "title": "Iran threatens to attack AI data centers, disgruntled US residents send addresses to facilities to target — users pitch sites in Texas, Arizona, Ohio, and Louisiana",
+   "description": "Iran's security chief has warned that the nation will strike AI data centers if the war with the US resumes. Some residents are keen to take him up on his offer.",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/395/317/original/43cfa4290455ca2d.jpg"
+  }
+ },
+ {
+  "id": "117758210302739207",
+  "created_at": "2026-12-09T20:21:31.389Z",
+  "edited_at": "2026-12-09T20:22:43.307Z",
+  "url": "https://social.codefor.nl/@johan/117758210302739207",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p><a href=\"https://social.codefor.nl/tags/CodeForNL\" class=\"mention hashtag\" rel=\"tag\">#<span>CodeForNL</span></a> Wegwijzer aan het maken voor <a href=\"https://social.codefor.nl/tags/publictech\" class=\"mention hashtag\" rel=\"tag\">#<span>publictech</span></a> teams/communities... suggesties zijn welkom!<br />Ook nog even kijken of er in ieder geval voor iedere community minstens één open ingang is, anders geef ik die het label &quot;gated&quot;.</p><p><a href=\"https://codefor.nl/communities/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">codefor.nl/communities/</span><span class=\"invisible\"></span></a></p>",
+  "tags": [
+   "publictech",
+   "codefornl"
+  ],
+  "mentions": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/758/206/517/973/471/original/a0a9387b35854b83.png",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/758/206/517/973/471/small/a0a9387b35854b83.png",
+    "description": null
+   }
+  ],
+  "replies_count": 0,
+  "reblogs_count": 1,
+  "favourites_count": 1
+ },
+ {
+  "id": "117757867503526028",
+  "created_at": "2026-12-09T18:54:20.689Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117757867503526028",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p class=\"quote-inline\">RE: <a href=\"https://social.codefor.nl/@johan/117757861815627656\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">social.codefor.nl/@johan/11775</span><span class=\"invisible\">7861815627656</span></a></p><p><a href=\"https://social.codefor.nl/tags/CodeForNL\" class=\"mention hashtag\" rel=\"tag\">#<span>CodeForNL</span></a> Mastodon nu op de site gezet als aangewezen manier van meepraten met de <a href=\"https://social.codefor.nl/tags/community\" class=\"mention hashtag\" rel=\"tag\">#<span>community</span></a></p>",
+  "tags": [
+   "codefornl",
+   "community"
+  ],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 1,
+  "favourites_count": 1
+ },
+ {
+  "id": "117757468068952190",
+  "created_at": "2026-12-09T17:12:45.801Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117757468068952190",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p><a href=\"https://social.codefor.nl/tags/CodeForNL\" class=\"mention hashtag\" rel=\"tag\">#<span>CodeForNL</span></a> Hoe kunnen we meer gebruik maken van Mastodon voor open gesprekken, die mensen nu nog (te) vaak op de Code for NL Slack voeren?</p>",
+  "tags": [
+   "codefornl"
+  ],
+  "mentions": [],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 2,
+  "favourites_count": 1
+ },
+ {
+  "id": "117757135317143091",
+  "created_at": "2026-12-09T15:48:08.410Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117757135317143091/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117756263574191036",
+   "url": "https://social.overheid.nl/@aivd/117756263333632051",
+   "account": "aivd@social.overheid.nl",
+   "created_at": "2026-12-09T12:06:22.000Z"
+  }
+ },
+ {
+  "id": "117757083935883367",
+  "created_at": "2026-12-09T15:35:04.394Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117757083935883367",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117757073494656126",
+  "in_reply_to_account_id": "117371346627599949",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@NRC\" class=\"u-url mention\">@<span>NRC</span></a></span> maar eigenlijk zou heb nog toffer zijn als dit niet alleen boeken waren, maar ook podcasts en meer - ik heb nog niet echt de ultieme &quot;social bookmarks in de Fediverse&quot; app; dat zou tof zijn. Misschien ook maar eens een vibe code prototype maken.</p>",
+  "tags": [],
+  "mentions": [
+   "MarloesdeKoning@nrc.social",
+   "NRC@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 1,
+  "favourites_count": 1
+ },
+ {
+  "id": "117757073494656126",
+  "created_at": "2026-12-09T15:32:25.073Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117757073494656126",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117757071182444555",
+  "in_reply_to_account_id": "117371346627599949",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@NRC\" class=\"u-url mention\">@<span>NRC</span></a></span> liefst wel een beetje dingen die de moeite waard zijn natuurlijk, maar ik heb nog niet alles gelezen...</p>",
+  "tags": [],
+  "mentions": [
+   "MarloesdeKoning@nrc.social",
+   "NRC@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117757039975196009",
+  "created_at": "2026-12-09T15:23:53.606Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117757039975196009/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117756894116589512",
+   "url": "https://social.codefor.nl/@marcva/117756894116589512",
+   "account": "marcva",
+   "created_at": "2026-12-09T14:46:47.980Z"
+  }
+ },
+ {
+  "id": "117757027105575424",
+  "created_at": "2026-12-09T15:20:37.231Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117757027105575424",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p class=\"quote-inline\">RE: <a href=\"https://social.codefor.nl/@johan/117757025411121620\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">social.codefor.nl/@johan/11775</span><span class=\"invisible\">7025411121620</span></a></p><p>Wie wil deze lijst samen bijhouden? Die kan ik toevoegen aan <a href=\"https://bookwyrm.social/group/19107/s/code-for-nl\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">bookwyrm.social/group/19107/s/</span><span class=\"invisible\">code-for-nl</span></a> groepje</p>",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117757025411121620",
+  "created_at": "2026-12-09T15:20:11.377Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117757025411121620",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117756859808857627",
+  "in_reply_to_account_id": "117371346627599949",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@NRC\" class=\"u-url mention\">@<span>NRC</span></a></span> <a href=\"https://bookwyrm.social/list/2184/s/public-tech\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">bookwyrm.social/list/2184/s/pu</span><span class=\"invisible\">blic-tech</span></a></p>",
+  "tags": [],
+  "mentions": [
+   "MarloesdeKoning@nrc.social",
+   "NRC@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 2,
+  "reblogs_count": 0,
+  "favourites_count": 3,
+  "card": {
+   "url": "https://bookwyrm.social/list/2184/s/public-tech",
+   "title": "Book List: Public Tech - BookWyrm",
+   "description": "Boeken relevant voor samenwerken aan een open, eerlijke en inclusieve digitale overheid en samenleving. 16 books - by jpagroenen@bookwyrm.social",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/405/704/original/f5832e9dce0e8080.jpg"
+  }
+ },
+ {
+  "id": "117756991931318192",
+  "created_at": "2026-12-09T15:11:40.515Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117756991931318192/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117756859808857627",
+   "url": "https://nrc.social/@MarloesdeKoning/117756859577909555",
+   "account": "MarloesdeKoning@nrc.social",
+   "created_at": "2026-12-09T14:38:00.000Z"
+  }
+ },
+ {
+  "id": "117755537712793268",
+  "created_at": "2026-12-09T09:01:50.902Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117755537712793268/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "116776662821072561",
+   "url": "https://mastodon.world/@paninid/116776662736721243",
+   "account": "paninid@mastodon.world",
+   "created_at": "2026-06-19T12:01:04.000Z"
+  }
+ },
+ {
+  "id": "117755248951378014",
+  "created_at": "2026-12-09T07:48:24.752Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117755248951378014/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117750522009128740",
+   "url": "https://social.codefor.nl/@codefornl/117750522009128740",
+   "account": "codefornl",
+   "created_at": "2026-12-08T11:46:17.339Z"
+  }
+ },
+ {
+  "id": "117755244741323187",
+  "created_at": "2026-12-09T07:47:20.513Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117755244741323187",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117755233733751324",
+  "in_reply_to_account_id": "116141624676279948",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@tomootes\" class=\"u-url mention\">@<span>tomootes</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.overheid.nl/@developer\" class=\"u-url mention\">@<span>developer</span></a></span> over deze specifieke codebase: deze is ook te vinden op <span class=\"h-card\" translate=\"no\"><a href=\"https://social.overheid.nl/@codeplatform\" class=\"u-url mention\">@<span>codeplatform</span></a></span> <a href=\"https://code.overheid.nl/Kiesraad/Abacus\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">code.overheid.nl/Kiesraad/Abac</span><span class=\"invisible\">us</span></a> - dat is dan de &quot;officiële publicatie&quot; en de github locatie is (denk ik) de werkrepository. Is het mogelijk om dat mee te nemen in de entry op developer.overheid.nl?</p>",
+  "tags": [],
+  "mentions": [
+   "tomootes",
+   "developer@social.overheid.nl",
+   "codeplatform@social.overheid.nl"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 1,
+  "card": {
+   "url": "https://code.overheid.nl/Kiesraad/Abacus",
+   "title": "Abacus",
+   "description": "Abacus, software voor verkiezingsuitslagen en zetelverdeling. Ontwikkeling gebeurt (vooralsnog) op GitHub.",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/099/332/original/714128b7ffb5a385.png"
+  }
+ },
+ {
+  "id": "117755233733751324",
+  "created_at": "2026-12-09T07:44:32.550Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117755233733751324",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>Steeds meer informatie voor zowel de hergebruiker als de maintainer van <a href=\"https://social.codefor.nl/tags/publictech\" class=\"mention hashtag\" rel=\"tag\">#<span>publictech</span></a> <a href=\"https://social.codefor.nl/tags/publiccode\" class=\"mention hashtag\" rel=\"tag\">#<span>publiccode</span></a> <br /><a href=\"https://oss.developer.overheid.nl/repositories/36666d3a-9746-4d57-b4a2-40dd930cb82f\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">oss.developer.overheid.nl/repo</span><span class=\"invisible\">sitories/36666d3a-9746-4d57-b4a2-40dd930cb82f</span></a></p>",
+  "tags": [
+   "publictech",
+   "publiccode"
+  ],
+  "mentions": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/755/227/995/152/198/original/94ee40b257f5151c.png",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/755/227/995/152/198/small/94ee40b257f5151c.png",
+    "description": "Repository-scan showing things like errors, warnings, hints, and dependencies"
+   }
+  ],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117755199649772360",
+  "created_at": "2026-12-09T07:35:52.470Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117755199649772360/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117755171828610270",
+   "url": "https://masto.es/@FediTree/117755171767694851",
+   "account": "FediTree@masto.es",
+   "created_at": "2026-12-09T07:28:47.000Z"
+  }
+ },
+ {
+  "id": "117755162018438737",
+  "created_at": "2026-12-09T07:26:18.263Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117755162018438737",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>What is in the <span class=\"h-card\" translate=\"no\"><a href=\"https://masto.es/@FediTree\" class=\"u-url mention\">@<span>FediTree</span></a></span>? Let&#39;s see...</p>",
+  "tags": [],
+  "mentions": [
+   "FediTree@masto.es"
+  ],
+  "media": [],
+  "replies_count": 2,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
   "id": "117751723394617139",
   "created_at": "2026-12-08T16:51:49.025Z",
   "edited_at": null,
