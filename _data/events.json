@@ -242,6 +242,17 @@
     "slug": "dacc-volwassenheidsmodel-digitale-autonomie-2026-12-10"
   },
   {
+    "titel": "Werken aan Publieke Code inloopuur",
+    "start": "2026-12-14T14:00:00+01:00",
+    "eind": "2026-12-14T15:00:00+01:00",
+    "hele_dag": false,
+    "locatie": "",
+    "url": "https://opensourcewerken.nl/events/view/363bb245-bfe8-4177-a31e-b292e3672d0d/inloopuur-werken-aan-publieke-code",
+    "omschrijving": "Een van de uitgangspunten van open source is dat je het sámen doet. Doe je dat goed, dan leg je meteen een stevige basis voor de…",
+    "uid": "665860hrugquqk9d6rijl10i7d@google.com",
+    "slug": "werken-aan-publieke-code-inloopuur-2026-12-14"
+  },
+  {
     "titel": "developer.overheid.nl meetup | Samen.Beter.Bouwen.",
     "start": "2026-12-15T12:30:48+01:00",
     "eind": "2026-12-15T16:00:48+01:00",
@@ -251,6 +262,17 @@
     "omschrijving": "Na de geslaagde meetup afgelopen juni, kondigen we graag de volgende aan: op 15 december 2026 organiseren we een nieuwe fysieke meetup in Utrecht. developer.overheid.nl meetup…",
     "uid": "55esommskm9qt7vnnpnsio1pm7@google.com",
     "slug": "developer-overheid-nl-meetup-samen-beter-bouwen-2026-12-15"
+  },
+  {
+    "titel": "Edu meets Gov @SURF",
+    "start": "2026-12-18T12:00:00+01:00",
+    "eind": "2026-12-18T16:30:00+01:00",
+    "hele_dag": false,
+    "locatie": "",
+    "url": "",
+    "omschrijving": "",
+    "uid": "4pmon3n3j4cma3lknc32hoddu3@google.com",
+    "slug": "edu-meets-gov-surf-2026-12-18"
   },
   {
     "titel": "Digitale Autonomie Unconference (zesde editie)",
