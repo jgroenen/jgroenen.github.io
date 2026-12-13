@@ -1,0 +1,36 @@
+# Mensen die ik in het echt heb ontmoet en voor wie ik insta. Elke link krijgt
+# rel="met" (XFN: https://gmpg.org/xfn/11#met), net zoals mijn eigen profielen rel="me" hebben.
+# Geen echte namen: alleen de handle of het adres dat iemand zelf openbaar gebruikt.
+#
+# Per persoon:
+#   label: handle of website, zoals @naam@server of example.nl (verplicht)
+#   url:   Mastodon-account of persoonlijke website (verplicht)
+#   icon:  plaatje, zoals de profielfoto bij Mastodon (optioneel; anders het icoon van de site)
+#   rel:   extra XFN-waarden, bijvoorbeeld "colleague" of "friend" (optioneel)
+- label: "@tomootes@social.codefor.nl"
+  url: https://social.codefor.nl/@tomootes
+  icon: https://social.codefor.nl/system/accounts/avatars/116/165/161/472/202/377/original/8a4e7aed5ec894f9.png
+- label: "@bo@social.codefor.nl"
+  url: https://social.codefor.nl/@bo
+  icon: https://social.codefor.nl/system/accounts/avatars/116/143/488/718/688/820/original/b6aa3b157433e41b.jpeg
+- label: "@marcva@social.codefor.nl"
+  url: https://social.codefor.nl/@marcva
+  icon: https://social.codefor.nl/system/accounts/avatars/116/144/076/168/858/174/original/6fe7bd9f8955573f.png
+- label: "@spreeker@social.codefor.nl"
+  url: https://social.codefor.nl/@spreeker
+  icon: https://social.codefor.nl/system/accounts/avatars/116/170/304/330/297/200/original/c21dce6685c9c6d9.png
+- label: "@Sven@social.codefor.nl"
+  url: https://social.codefor.nl/@Sven
+  icon: https://social.codefor.nl/system/accounts/avatars/116/401/693/689/749/225/original/41cb5ae054dfc9c8.jpg
+- label: "@peet@social.codefor.nl"
+  url: https://social.codefor.nl/@peet
+  icon: https://social.codefor.nl/system/accounts/avatars/116/148/249/766/121/525/original/b1b0ad1eb8965efe.jpg
+- label: "@boeren@social.codefor.nl"
+  url: https://social.codefor.nl/@boeren
+  icon: https://social.codefor.nl/system/accounts/avatars/116/373/701/616/631/179/original/7fdfb467e15fed6f.jpg
+- label: "@MarloesdeKoning@nrc.social"
+  url: https://nrc.social/@MarloesdeKoning
+  icon: https://social.codefor.nl/system/cache/accounts/avatars/117/371/346/627/599/949/original/2d72484434974035.png
+- label: "@koen@procolix.social"
+  url: https://procolix.social/@koen
+  icon: https://social.codefor.nl/system/cache/accounts/avatars/116/147/589/661/925/772/original/9db477de98790009.jpg

@@ -1,0 +1,17 @@
+{% comment %}
+Mensen die ik in het echt heb ontmoet, uit _data/ontmoet.yml. Links met rel="met":
+het tegenhanger van rel="me" bij Ik, elders. Het blok verschijnt pas als er iemand in staat.
+{% endcomment %}
+{% assign mensen = site.data.ontmoet %}
+{% if mensen and mensen.size > 0 %}
+<section class="section profiles ontmoet">
+    <h1>Echt ontmoet</h1>
+    <p class="section-text">Mensen die ik in het echt heb ontmoet en voor wie ik insta. <a href="/prototypes/echt-ontmoet/">Over dit experiment »</a></p>
+    <div class="section-body profile-links">
+        {% for mens in mensen %}
+        {% if mens.icon %}{% assign icon = mens.icon %}{% else %}{% assign icon = 'https://www.google.com/s2/favicons?sz=64&domain=' | append: mens.url %}{% endif %}
+        <a class="profile-link" href="{{ mens.url }}" target="_blank" rel="met{% if mens.rel %} {{ mens.rel }}{% endif %}" title="{{ mens.label | escape }}" aria-label="{{ mens.label | escape }}"><img src="{{ icon }}" alt=""></a>
+        {% endfor %}
+    </div>
+</section>
+{% endif %}
