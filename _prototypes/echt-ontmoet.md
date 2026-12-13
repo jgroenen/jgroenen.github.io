@@ -22,6 +22,8 @@ tags: ['social web', 'indieweb']
 
 <p>Voor zover ik weet doen Mastodon en andere platforms nog niets met <code>rel="met"</code>. Het idee lijkt op <a href="https://indieweb.org/Vouch">Vouch</a> van de IndieWeb, waar je met een link van een bekende laat zien dat je te vertrouwen bent. Ook jij kunt meedoen: zet op je eigen site <code>rel="met"</code> bij de mensen die je hebt ontmoet.</p>
 
+<p>Een ontmoeting zegt iets over het moment waarop die plaatsvond. Een account kan later worden overgenomen, gehackt of verkocht, en dan zit er misschien niet meer dezelfde persoon achter. Vermoed je dat dat bij een van de accounts in de lijst is gebeurd? Laat het me weten op <a href="https://social.codefor.nl/@johan">Mastodon</a>, dan kijk ik ernaar en haal ik de link zo nodig weg.</p>
+
 <h2>Ook in de lijst?</h2>
 
 <p>Hebben we elkaar ontmoet en wil je ook genoemd worden? Stuur me even een bericht op <a href="https://social.codefor.nl/@johan">Mastodon</a>. Nog niet ontmoet? Stuur dan ook een bericht, dan drinken we eerst een kop koffie. :)</p>
