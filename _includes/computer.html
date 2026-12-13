@@ -6,7 +6,7 @@
         --laptop-mid: #9D9266;
         --laptop-warm: #9D8759;
         --laptop-dark: #736936;
-        --laptop-sticker-bg: rgba(181, 168, 120, .25);
+        --sticker-bg: rgba(181, 168, 120, .25);
         width: 310px;
         background: var(--laptop);
         border-top: 10px solid var(--laptop-light);
@@ -46,6 +46,23 @@
         border-right: 4px solid var(--laptop-warm);
         border-top: 4px solid var(--laptop-dark);
     }
+    /* Old school beeldbuis over het scherm: fijne scanlines, zoals op de
+       laptopklep, en een donkere rand alsof het glas bol is. Een canvas kan
+       zelf niets over zich heen krijgen, dus dit ligt er precies overheen
+       (marge 10px + rand 4px) */
+    .computer::before {
+        content: "";
+        position: absolute;
+        top: 14px;
+        left: 14px;
+        width: 280px;
+        height: 210px;
+        background:
+            repeating-linear-gradient(to bottom, rgba(0, 0, 0, .3) 0 1px, transparent 1px 3px),
+            radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, .45));
+        pointer-events: none;
+        z-index: 1;
+    }
     .computer .bottom {
         position: relative;
     }
@@ -60,66 +77,14 @@
         border-right: 4px solid var(--laptop-warm);
         border-top: 4px solid var(--laptop-dark);
     }
-    .computer .logo-tiltshift {
-        position: relative;
-        width: 50px;
-        height: 50px;
-        background: var(--laptop-sticker-bg) url(/img/stickers/tiltshift-sticker.svg) center center no-repeat;
-        background-blend-mode: darken;
-        background-size: 50px;
-        position: absolute;
-        top: -5px;
-        left: 30px;
-        -webkit-transform: rotate(15deg);
-    }
-    .computer .logo-codefornl {
-        position: relative;
-        width: 100px;
-        height: 22px;
-        background: var(--laptop-sticker-bg) url(/img/stickers/codefornl-sticker.svg) center center no-repeat;
-        background-blend-mode: darken;
-        background-size: 100px;
-        position: absolute;
-        top: 20px;
-        left: 102px;
-        -webkit-transform: rotate(-5deg);
-    }
-    .computer .logo-publiccode {
-        position: relative;
-        width: 40px;
-        height: 40px;
-        background: var(--laptop-sticker-bg) url(/img/stickers/publiccode-sticker.png) center center no-repeat;
-        background-blend-mode: darken;
-        background-size: 40px;
-        position: absolute;
-        top: -8px;
-        left: 260px;
-        -webkit-transform: rotate(5deg);
-    }
-    .computer .logo-opensourcewerken {
-        position: relative;
-        width: 32px;
-        height: 32px;
-        background: var(--laptop-sticker-bg) url(/img/stickers/opensourcewerken-sticker.png) center center no-repeat;
-        background-blend-mode: darken;
-        background-size: 32px;
-        position: absolute;
-        top: 13px;
-        left: 222px;
-        -webkit-transform: rotate(-10deg);
-    }
-    .computer .logo-hacker-patch {
-        position: relative;
-        width: 40px;
-        height: 40px;
-        background: var(--laptop-sticker-bg) url(/img/stickers/hacker-patch-sticker.svg) center center no-repeat;
-        background-blend-mode: darken;
-        background-size: 42px;
-        position: absolute;
-        top: -8px;
-        left: 73px;
-        -webkit-transform: rotate(1deg);
-    }
+    /* Plekken van de stickers op de laptop; de stickers zelf staan in css/stickers.css */
+    .computer .sticker-tiltshift { top: -5px; left: 30px; --draai: 15deg; }
+    .computer .sticker-codefornl { top: 20px; left: 102px; --draai: -5deg; }
+    .computer .sticker-publiccode { top: -8px; left: 260px; --draai: 5deg; }
+    .computer .sticker-opensourcewerken { top: 13px; left: 222px; --draai: -10deg; }
+    .computer .sticker-hacker-patch { top: -8px; left: 73px; --draai: 1deg; }
+    .computer .sticker-opennederland { top: -6px; left: 4px; --draai: -4deg; }
+    .computer .sticker-glitter { top: 17px; left: 250px; --draai: 8deg; }
 </style>
 <div id="easterEgg" class="banner-image easter-egg" style="background-image: url({{ site.banner | relative_url }})">
     <div class="computer-blur"></div>
@@ -127,11 +92,13 @@
         <canvas class="screen"></canvas>
         <div class="bottom">
             <div class="drive"></div>
-            <a target="_blank" href="https://www.tiltshift.nl"><div class="logo-tiltshift" alt="Tiltshift logo sticker"></div></a>
-            <a target="_blank" href="https://www.codefor.nl"><div class="logo-codefornl" alt="Code for NL logo sticker"></div></a>
-            <a target="_blank" href="https://www.standardforpubliccode.org"><div class="logo-publiccode" alt="Standard for Public Code logo sticker"></div></a>
-            <a target="_blank" href="https://www.opensourcewerken.nl"><div class="logo-opensourcewerken" alt="Opensourcewerken logo sticker"></div></a>
-            <a target="_blank" href="https://en.wikipedia.org/wiki/Hacker_culture"><div class="logo-hacker-patch" alt="Hacker patch sticker"></div></a>
+            <a target="_blank" href="https://www.tiltshift.nl"><span class="sticker sticker-tiltshift" role="img" aria-label="Tiltshift logo sticker"></span></a>
+            <a target="_blank" href="https://www.codefor.nl"><span class="sticker sticker-codefornl" role="img" aria-label="Code for NL logo sticker"></span></a>
+            <a target="_blank" href="https://www.standardforpubliccode.org"><span class="sticker sticker-publiccode" role="img" aria-label="Standard for Public Code logo sticker"></span></a>
+            <a target="_blank" href="https://www.opensourcewerken.nl"><span class="sticker sticker-opensourcewerken" role="img" aria-label="Opensourcewerken logo sticker"></span></a>
+            <a target="_blank" href="https://en.wikipedia.org/wiki/Hacker_culture"><span class="sticker sticker-hacker-patch" role="img" aria-label="Hacker patch sticker"></span></a>
+            <a target="_blank" href="https://www.opennederland.nl"><span class="sticker sticker-opennederland" role="img" aria-label="Open Nederland logo sticker"></span></a>
+            <a target="_blank" href="https://www.opensourcewerken.nl"><span class="sticker sticker-glitter" role="img" aria-label="Opensourcewerken glittersticker"><span class="wit"></span><span class="regenboog"></span></span></a>
         </div>
     </div>
 </div>

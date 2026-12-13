@@ -9,7 +9,7 @@ het tegenhanger van rel="me" bij Ik, elders. Het blok verschijnt pas als er iema
     <p class="section-text">Accounts van mensen die ik in het echt heb ontmoet. Hiermee verklaar ik, ook machineleesbaar, dat er achter deze accounts echte mensen zitten en geen bots. <a href="/prototypes/echt-ontmoet/">Over dit experiment »</a></p>
     <div class="section-body profile-links">
         {% for mens in mensen %}
-        {% if mens.icon %}{% assign icon = mens.icon %}{% else %}{% assign icon = 'https://www.google.com/s2/favicons?sz=64&domain=' | append: mens.url %}{% endif %}
+        {% assign icon = mens.icon %}
         <a class="profile-link" href="{{ mens.url }}" target="_blank" rel="met{% if mens.rel %} {{ mens.rel }}{% endif %}" title="{{ mens.label | escape }}" aria-label="{{ mens.label | escape }}"><img src="{{ icon }}" alt=""></a>
         {% endfor %}
     </div>

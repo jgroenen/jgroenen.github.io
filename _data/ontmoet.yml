@@ -5,7 +5,7 @@
 # Per persoon:
 #   label: handle of website, zoals @naam@server of example.nl (verplicht)
 #   url:   Mastodon-account of persoonlijke website (verplicht)
-#   icon:  plaatje, zoals de profielfoto bij Mastodon (optioneel; anders het icoon van de site)
+#   icon:  plaatje, zoals de profielfoto bij Mastodon (verplicht)
 #   rel:   extra XFN-waarden, bijvoorbeeld "colleague" of "friend" (optioneel)
 - label: "@tomootes@social.codefor.nl"
   url: https://social.codefor.nl/@tomootes

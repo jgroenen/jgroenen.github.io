@@ -4,32 +4,47 @@
   icon: https://joinmastodon.org/logos/logo-purple.svg
 - url: https://ibestuur.nl/auteurs/johan-groenen
   name: iBestuur
+  icon: /img/profielen/ibestuur.png
 - url: https://opensourcewerken.nl/user/ceb48dc2-422c-440b-b008-b6a685ccccf3/profile/publications
   name: Opensourcewerken
+  icon: /img/profielen/opensourcewerken.png
 - url: https://www.tiltshift.nl/mensen/johan-groenen/
   name: Tiltshift
+  icon: /img/profielen/tiltshift.png
 - url: https://www.opennederland.nl/leden/johan-groenen/
   name: Open Nederland
+  icon: /img/profielen/open-nederland.png
 - url: https://codeforall.org/2022/10/07/5-minutes-with-johan-groenen/
   name: Code for All
+  icon: /img/profielen/code-for-all.png
 - url: https://medium.com/@jpagroenen
   name: Medium
+  icon: /img/profielen/medium.png
 - url: https://www.gebruikercentraal.nl/design-systems-in-het-buitenland-6-lessen/
   name: Gebruiker Centraal
+  icon: /img/profielen/gebruiker-centraal.png
 - url: https://codefor.nl/code-fellows/
   name: Code for NL
+  icon: /img/profielen/code-for-nl.png
 - url: https://www.slideshare.net/JohanGroenen
   name: SlideShare
+  icon: /img/profielen/slideshare.png
 - url: https://openresearch.amsterdam/nl/page/33368/johan-groenen
   name: Open Research Amsterdam
+  icon: /img/profielen/open-research-amsterdam.jpg
 - url: https://www.meetup.com/members/8920798/
   name: Meetup
+  icon: /img/profielen/meetup.png
 - url: https://code.overheid.nl/johan.groenen
   name: code.overheid.nl
+  icon: /img/profielen/code-overheid-nl.png
 - url: https://codeberg.org/jgroenen
   name: Codeberg
+  icon: /img/profielen/codeberg.png
 - url: https://www.linkedin.com/in/jgroenen/
   name: LinkedIn
+  icon: /img/profielen/linkedin.png
 - url: https://github.com/jgroenen/jgroenen.github.io
   name: GitHub
+  icon: /img/profielen/github.png
   label: Broncode van deze site op GitHub

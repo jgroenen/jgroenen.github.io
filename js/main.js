@@ -1,10 +1,13 @@
 import EasterEgg from './modules/EasterEgg.mjs';
 import initEvents from './modules/events.mjs';
+import plakLaptopklep from './modules/laptopklep.mjs';
 
 initEvents();
+var laptopklep = plakLaptopklep();
 
 var imageElement = document.getElementsByClassName("profile-image")[0];
-var canvasElement = document.getElementsByTagName("canvas")[0];
+// Het scherm van de laptop in de kop (niet het canvas van de laptopklep)
+var canvasElement = document.querySelector(".computer canvas.screen");
 if (canvasElement) {
     var accent = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
     var easterEgg = new EasterEgg(canvasElement, [accent, '#061569']);
@@ -16,5 +19,7 @@ if (canvasElement) {
         ctx.fillStyle = accent;
         ctx.fillRect(0, 0, canvasElement.width, canvasElement.height);
         easterEgg.start();
+        // Het algoritme ook op de achtergrond, als oude tv
+        laptopklep.then(function (klep) { klep.toonBron(canvasElement); });
     });
 }
