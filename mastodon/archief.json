@@ -1,5 +1,627 @@
 [
  {
+  "id": "117781366486456253",
+  "created_at": "2026-12-13T22:30:26.711Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117781366486456253",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117781251937802514",
+  "in_reply_to_account_id": "116147589661925772",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://procolix.social/@koen\" class=\"u-url mention\">@<span>koen</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@wsslmn\" class=\"u-url mention\">@<span>wsslmn</span></a></span> ja, ben wel benieuwd hoe jullie staan wat betreft dat Opssec argument?</p>",
+  "tags": [],
+  "mentions": [
+   "koen@procolix.social",
+   "wsslmn@mastodon.nl"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117781184475013011",
+  "created_at": "2026-12-13T21:44:09.437Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117781184475013011",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117781178717298890",
+  "in_reply_to_account_id": "116158548375021713",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@mboelen\" class=\"u-url mention\">@<span>mboelen</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> had het vandaag met iemand over dat we in het nieuwe jaar 1x per maand een <a href=\"https://social.codefor.nl/tags/OpenHack\" class=\"mention hashtag\" rel=\"tag\">#<span>OpenHack</span></a> dag willen doen, om dit soort ideeën uit te werken.</p>",
+  "tags": [
+   "openhack"
+  ],
+  "mentions": [
+   "mboelen@mastodon.nl",
+   "MarloesdeKoning@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117781178717298890",
+  "created_at": "2026-12-13T21:42:41.580Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117781178717298890",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117781173186843659",
+  "in_reply_to_account_id": "116158548375021713",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@mboelen\" class=\"u-url mention\">@<span>mboelen</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> icm <a href=\"https://jsonresume.org/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">jsonresume.org/</span><span class=\"invisible\"></span></a> (zo klinkt het ten minste). Dit is ook wel een beetje een setup waar ik naar aan het kijken ben. Maar ook wel naar manieren om dat peer2peer te doen, encrypted.</p>",
+  "tags": [],
+  "mentions": [
+   "mboelen@mastodon.nl",
+   "MarloesdeKoning@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 2,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "card": {
+   "url": "https://jsonresume.org/",
+   "title": "JSON Resume: the open standard for resumes",
+   "description": "Write your resume once in JSON and publish it anywhere: 228 open-source themes, a CLI, and free hosting from a GitHub gist.",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/412/459/original/b6570a07f140533d.png"
+  }
+ },
+ {
+  "id": "117781173186843659",
+  "created_at": "2026-12-13T21:41:17.194Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117781173186843659",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117781126706505436",
+  "in_reply_to_account_id": "116158548375021713",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@mboelen\" class=\"u-url mention\">@<span>mboelen</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> <a href=\"https://social.codefor.nl/@johan/117780958440107593\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">social.codefor.nl/@johan/11778</span><span class=\"invisible\">0958440107593</span></a></p>",
+  "tags": [],
+  "mentions": [
+   "mboelen@mastodon.nl",
+   "MarloesdeKoning@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117781005800253717",
+  "created_at": "2026-12-13T20:58:43.076Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117781005800253717",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117780994746168385",
+  "in_reply_to_account_id": "117423203217064905",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.bsd.cafe/@prutser\" class=\"u-url mention\">@<span>prutser</span></a></span> hm ja, dan zou je misschien moeten encrypten of zo</p>",
+  "tags": [],
+  "mentions": [
+   "prutser@bsd.cafe"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117780970524779937",
+  "created_at": "2026-12-13T20:49:44.815Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117780970524779937",
+  "visibility": "public",
+  "language": "en",
+  "in_reply_to_id": "117780969566199700",
+  "in_reply_to_account_id": "116148249766121525",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@peet\" class=\"u-url mention\">@<span>peet</span></a></span> Precies :)</p>",
+  "tags": [],
+  "mentions": [
+   "peet"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117780964880733288",
+  "created_at": "2026-12-13T20:48:18.693Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117780964880733288",
+  "visibility": "public",
+  "language": "en",
+  "in_reply_to_id": "117780963918583608",
+  "in_reply_to_account_id": "116148249766121525",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@peet\" class=\"u-url mention\">@<span>peet</span></a></span> Jij bent toch nog steeds wel een echt persoon?</p>",
+  "tags": [],
+  "mentions": [
+   "peet"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117780963918583608",
+  "created_at": "2026-12-13T20:48:04.013Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117780963918583608",
+  "visibility": "public",
+  "language": "en",
+  "in_reply_to_id": "117780962886313011",
+  "in_reply_to_account_id": "116148249766121525",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@peet\" class=\"u-url mention\">@<span>peet</span></a></span> Ja, nou, ik heb de tekst live aangepast: &quot;Accounts van mensen die ik in het echt heb ontmoet. Hiermee verklaar ik, ook machineleesbaar, dat er achter deze accounts echte mensen zitten en geen bots.&quot;</p>",
+  "tags": [],
+  "mentions": [
+   "peet"
+  ],
+  "media": [],
+  "replies_count": 2,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117780961477346781",
+  "created_at": "2026-12-13T20:47:26.761Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117780961477346781",
+  "visibility": "public",
+  "language": "en",
+  "in_reply_to_id": "117780849744318711",
+  "in_reply_to_account_id": "116148249766121525",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@peet\" class=\"u-url mention\">@<span>peet</span></a></span> Niet meer?</p>",
+  "tags": [],
+  "mentions": [
+   "peet"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117780958440107593",
+  "created_at": "2026-12-13T20:46:40.419Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117780958440107593",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>OK, ik kende deze nog niet echt (behalve rel=me van Mastodon): <a href=\"https://gmpg.org/xfn/11\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">gmpg.org/xfn/11</span><span class=\"invisible\"></span></a></p><p>Toch eens even mee experimenteren. <a href=\"https://social.codefor.nl/tags/WebOfTrust\" class=\"mention hashtag\" rel=\"tag\">#<span>WebOfTrust</span></a></p>",
+  "tags": [
+   "weboftrust"
+  ],
+  "mentions": [],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "card": {
+   "url": "https://gmpg.org/xfn/11",
+   "title": "XFN 1.1 profile",
+   "description": "",
+   "image": null
+  }
+ },
+ {
+  "id": "117780845921769803",
+  "created_at": "2026-12-13T20:18:03.531Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117780845921769803",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117780497577763528",
+  "in_reply_to_account_id": "116141624676279948",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@tomootes\" class=\"u-url mention\">@<span>tomootes</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@peet\" class=\"u-url mention\">@<span>peet</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@bo\" class=\"u-url mention\">@<span>bo</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@marcva\" class=\"u-url mention\">@<span>marcva</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@spreeker\" class=\"u-url mention\">@<span>spreeker</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@Sven\" class=\"u-url mention\">@<span>Sven</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@boeren\" class=\"u-url mention\">@<span>boeren</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://procolix.social/@koen\" class=\"u-url mention\">@<span>koen</span></a></span> <a href=\"https://social.codefor.nl/tags/PoC\" class=\"mention hashtag\" rel=\"tag\">#<span>PoC</span></a> <a href=\"https://social.codefor.nl/tags/prototyping\" class=\"mention hashtag\" rel=\"tag\">#<span>prototyping</span></a> <a href=\"https://social.codefor.nl/tags/WebOfTrust\" class=\"mention hashtag\" rel=\"tag\">#<span>WebOfTrust</span></a></p>",
+  "tags": [
+   "poc",
+   "prototyping",
+   "weboftrust"
+  ],
+  "mentions": [
+   "tomootes",
+   "peet",
+   "bo",
+   "marcva",
+   "spreeker",
+   "Sven",
+   "boeren",
+   "MarloesdeKoning@nrc.social",
+   "koen@procolix.social"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117780825608293504",
+  "created_at": "2026-12-13T20:12:53.565Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117780825608293504",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117780818038302013",
+  "in_reply_to_account_id": "116141624676279948",
+  "spoiler_text": "",
+  "content": "<p>Also this <a href=\"https://social.codefor.nl/tags/naturalComputing\" class=\"mention hashtag\" rel=\"tag\">#<span>naturalComputing</span></a> <a href=\"https://social.codefor.nl/tags/GameOfLife\" class=\"mention hashtag\" rel=\"tag\">#<span>GameOfLife</span></a></p>",
+  "tags": [
+   "naturalcomputing",
+   "gameoflife"
+  ],
+  "mentions": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/780/823/680/593/107/original/185ad1078c87b482.png",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/780/823/680/593/107/small/185ad1078c87b482.png",
+    "description": "Personal website running Game of Life on an old virtual laptop"
+   }
+  ],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117780818038302013",
+  "created_at": "2026-12-13T20:10:58.057Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117780818038302013",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p><a href=\"https://social.codefor.nl/tags/dunno\" class=\"mention hashtag\" rel=\"tag\">#<span>dunno</span></a> Just playing around a bit</p>",
+  "tags": [
+   "dunno"
+  ],
+  "mentions": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/780/813/584/664/053/original/162bbe004ce7361c.png",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/780/813/584/664/053/small/162bbe004ce7361c.png",
+    "description": "Personal website with swag stickers in the background"
+   }
+  ],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117780512358653102",
+  "created_at": "2026-12-13T18:53:13.756Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117780512358653102",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>Ik heb het archetype De Boogschutter!</p><p><a href=\"https://social.codefor.nl/@johan/wrapstodon/2026/321d71087e9c3317\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">social.codefor.nl/@johan/wraps</span><span class=\"invisible\">todon/2026/321d71087e9c3317</span></a></p><p><a href=\"https://social.codefor.nl/tags/Wrapstodon2026\" class=\"mention hashtag\" rel=\"tag\">#<span>Wrapstodon2026</span></a></p>",
+  "tags": [
+   "wrapstodon2026"
+  ],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117780497577763528",
+  "created_at": "2026-12-13T18:49:28.217Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117780497577763528",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p><a href=\"https://social.codefor.nl/tags/CodeForNL\" class=\"mention hashtag\" rel=\"tag\">#<span>CodeForNL</span></a> net rel=met toegevoegd aan mijn rel=me website <a href=\"https://www.jgroenen.nl/prototypes/echt-ontmoet/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">jgroenen.nl/prototypes/echt-on</span><span class=\"invisible\">tmoet/</span></a></p>",
+  "tags": [
+   "codefornl"
+  ],
+  "mentions": [],
+  "media": [],
+  "replies_count": 3,
+  "reblogs_count": 3,
+  "favourites_count": 4,
+  "card": {
+   "url": "https://www.jgroenen.nl/prototypes/echt-ontmoet/",
+   "title": "Johan Groenen | Echt ontmoet (rel=\"met\")",
+   "description": "Naast de links naar mijn eigen profielen (rel=\"me\") staan op deze site nu ook links naar mensen die ik in het echt heb ontmoet, met rel=\"met\". Een klein experiment met een web of trust dat vooral voor machines leesbaar is, en pas daarna voor mensen.",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/412/316/original/8a03b4d8b6e46172.jpg"
+  }
+ },
+ {
+  "id": "117779923322343409",
+  "created_at": "2026-12-13T16:23:25.777Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117779923322343409",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117779854676037598",
+  "in_reply_to_account_id": "116158548375021713",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@mboelen\" class=\"u-url mention\">@<span>mboelen</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> OK, ik heb het toegevoegd: <a href=\"https://www.jgroenen.nl/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">jgroenen.nl/</span><span class=\"invisible\"></span></a> <a href=\"https://social.codefor.nl/tags/CodeForNL\" class=\"mention hashtag\" rel=\"tag\">#<span>CodeForNL</span></a></p>",
+  "tags": [
+   "codefornl"
+  ],
+  "mentions": [
+   "mboelen@mastodon.nl",
+   "MarloesdeKoning@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 1,
+  "card": {
+   "url": "https://www.jgroenen.nl/",
+   "title": "Johan Groenen | Projecten",
+   "description": "Digitale gemeenschapsgoederen en open source werken in de publieke sector: van concept naar werkende software naar draaiende dienst.",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/002/314/original/5885cb3cb5de706d.png"
+  }
+ },
+ {
+  "id": "117779854676037598",
+  "created_at": "2026-12-13T16:05:58.315Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117779854676037598",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117779768447412750",
+  "in_reply_to_account_id": "116158548375021713",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@mboelen\" class=\"u-url mention\">@<span>mboelen</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> Ja, <a href=\"https://social.codefor.nl/tags/smallinternet\" class=\"mention hashtag\" rel=\"tag\">#<span>smallinternet</span></a> heet dat toch? Is tof, net als <a href=\"https://social.codefor.nl/tags/indieweb\" class=\"mention hashtag\" rel=\"tag\">#<span>indieweb</span></a>. Ik zat er vandaag over na te denken, en ik denk dat ik een pagina ga maken over &quot;rel=met&quot; (naast &quot;rel=me&quot;) op je website zetten - daar kun je dan aangeven dat je personen in het echt hebt ontmoet (en dat het dus echte personen zijn). Ik maak een voorbeeld op mijn website.</p>",
+  "tags": [
+   "smallinternet",
+   "indieweb"
+  ],
+  "mentions": [
+   "mboelen@mastodon.nl",
+   "MarloesdeKoning@nrc.social"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 1,
+  "favourites_count": 1
+ },
+ {
+  "id": "117779843362889106",
+  "created_at": "2026-12-13T16:03:05.689Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117779843362889106",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117768328349914029",
+  "in_reply_to_account_id": "116141624676279948",
+  "spoiler_text": "",
+  "content": "<p>Het is toch niet echt niks wat we aan het bouwen zijn met z&#39;n allen <a href=\"https://social.codefor.nl/tags/opensourcewerken\" class=\"mention hashtag\" rel=\"tag\">#<span>opensourcewerken</span></a> <a href=\"https://social.codefor.nl/tags/community\" class=\"mention hashtag\" rel=\"tag\">#<span>community</span></a> <a href=\"https://social.codefor.nl/tags/CodeForNL\" class=\"mention hashtag\" rel=\"tag\">#<span>CodeForNL</span></a> :D</p>",
+  "tags": [
+   "opensourcewerken",
+   "community",
+   "codefornl"
+  ],
+  "mentions": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/779/841/160/660/627/original/ff57a23da9ac321b.png",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/779/841/160/660/627/small/ff57a23da9ac321b.png",
+    "description": null
+   }
+  ],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117779350997664262",
+  "created_at": "2026-12-13T13:57:52.793Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117779350997664262",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117779009922405396",
+  "in_reply_to_account_id": "117371346627599949",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@mboelen\" class=\"u-url mention\">@<span>mboelen</span></a></span> ik zou vooral willen toevoegen mbt &quot;dead internet&quot; dat het _open internet_ en _web 2.0_ in z&#39;n huidige vorm een kansloze toekomst tegemoet gaat; het is goed om na te denken waarom, wat we sowieso nu al moeten doen, en hoe we een volgende iteratie willen vormgeven.</p>",
+  "tags": [],
+  "mentions": [
+   "MarloesdeKoning@nrc.social",
+   "mboelen@mastodon.nl"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 2,
+  "favourites_count": 2
+ },
+ {
+  "id": "117779341048393021",
+  "created_at": "2026-12-13T13:55:20.979Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117779341048393021/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117779009922405396",
+   "url": "https://nrc.social/@MarloesdeKoning/117779009679593624",
+   "account": "MarloesdeKoning@nrc.social",
+   "created_at": "2026-12-13T12:31:04.000Z"
+  }
+ },
+ {
+  "id": "117778937978660236",
+  "created_at": "2026-12-13T12:12:50.624Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117778937978660236/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117778823691287708",
+   "url": "https://mastodon.nl/@tkdocs/117778823587483936",
+   "account": "tkdocs@mastodon.nl",
+   "created_at": "2026-12-13T11:43:45.000Z"
+  }
+ },
+ {
+  "id": "117778721147660263",
+  "created_at": "2026-12-13T11:17:42.045Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117778721147660263/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117768361904936153",
+   "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:o2zbts7lyuztn2uy5pqaikhi/post/3n4fp4ncw3c2s",
+   "account": "tcarmody.bsky.social@bsky.brid.gy",
+   "created_at": "2026-12-11T15:23:12.809Z"
+  }
+ },
+ {
+  "id": "117778719297111633",
+  "created_at": "2026-12-13T11:17:13.808Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117778719297111633/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117768344984174483",
+   "url": "https://bsky.brid.gy/r/https://bsky.app/profile/did:plc:o2zbts7lyuztn2uy5pqaikhi/post/3n4fouxfpms2s",
+   "account": "tcarmody.bsky.social@bsky.brid.gy",
+   "created_at": "2026-12-11T15:18:54.951Z"
+  }
+ },
+ {
+  "id": "117778665506648366",
+  "created_at": "2026-12-13T11:03:33.028Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117778665506648366",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p><a href=\"https://www.totaaltv.nl/nieuws/ziggo-gehackt-grote-internetstoring-niet-door-softwareupdate/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">totaaltv.nl/nieuws/ziggo-gehac</span><span class=\"invisible\">kt-grote-internetstoring-niet-door-softwareupdate/</span></a></p>",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "card": {
+   "url": "https://www.totaaltv.nl/nieuws/ziggo-gehackt-grote-internetstoring-niet-door-softwareupdate/",
+   "title": "Ziggo gehackt: grote internetstoring niet door software-update",
+   "description": "De internetstoring bij duizenden zakelijke Ziggo-klanten kwam niet door een software-update van de modem, maar door hackers die een onbekend lek misbruikten.",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/411/819/original/374bef0e2460c5d1.jpg"
+  }
+ },
+ {
+  "id": "117778664618847646",
+  "created_at": "2026-12-13T11:03:19.483Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117778664618847646/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117778415726613972",
+   "url": "https://mastodon.social/@RoosVonk/117778415486888138",
+   "account": "RoosVonk@mastodon.social",
+   "created_at": "2026-12-13T09:59:58.000Z"
+  }
+ },
+ {
+  "id": "117777874555085619",
+  "created_at": "2026-12-13T07:42:24.066Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117777874555085619/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117777692702615885",
+   "url": "https://nrc.social/@MarloesdeKoning/117777692332567795",
+   "account": "MarloesdeKoning@nrc.social",
+   "created_at": "2026-12-13T06:56:03.000Z"
+  }
+ },
+ {
   "id": "117775784012115159",
   "created_at": "2026-12-12T22:50:44.911Z",
   "edited_at": null,
