@@ -636,7 +636,7 @@
   "mentions": [],
   "media": [],
   "replies_count": 0,
-  "reblogs_count": 1,
+  "reblogs_count": 3,
   "favourites_count": 1
  },
  {
@@ -941,7 +941,7 @@
     "description": "Graaf met daarop in het centrum Code for NL Slack, met daaromheen de kanalen van verschillende communities."
    }
   ],
-  "replies_count": 0,
+  "replies_count": 1,
   "reblogs_count": 0,
   "favourites_count": 1
  },
@@ -1135,8 +1135,8 @@
   "mentions": [],
   "media": [],
   "replies_count": 0,
-  "reblogs_count": 0,
-  "favourites_count": 1
+  "reblogs_count": 1,
+  "favourites_count": 2
  },
  {
   "id": "117761969218097187",
@@ -1518,7 +1518,7 @@
   "media": [],
   "replies_count": 0,
   "reblogs_count": 1,
-  "favourites_count": 3,
+  "favourites_count": 4,
   "card": {
    "url": "https://fedi.tips/using-multiple-accounts-on-mastodon-and-the-fediverse/",
    "title": "Using multiple accounts on Mastodon and the Fediverse | Fedi.Tips – An Unofficial Guide to Mastodon and the Fediverse",
@@ -1589,7 +1589,7 @@
   "media": [],
   "replies_count": 2,
   "reblogs_count": 0,
-  "favourites_count": 0
+  "favourites_count": 1
  },
  {
   "id": "117758368059821180",
@@ -1654,7 +1654,7 @@
   "media": [],
   "replies_count": 1,
   "reblogs_count": 0,
-  "favourites_count": 1,
+  "favourites_count": 3,
   "card": {
    "url": "https://fedi.tips/can-i-use-my-account-to-log-in-on-other-servers/",
    "title": "Can I use my Mastodon account to log in on other servers? | Fedi.Tips – An Unofficial Guide to Mastodon and the Fediverse",
@@ -2164,30 +2164,6 @@
   "favourites_count": 3
  },
  {
-  "id": "117750522578349130",
-  "created_at": "2026-12-08T11:46:26.023Z",
-  "edited_at": null,
-  "url": "https://social.codefor.nl/users/johan/statuses/117750522578349130/activity",
-  "visibility": "public",
-  "language": null,
-  "in_reply_to_id": null,
-  "in_reply_to_account_id": null,
-  "spoiler_text": "",
-  "content": "",
-  "tags": [],
-  "mentions": [],
-  "media": [],
-  "replies_count": 0,
-  "reblogs_count": 0,
-  "favourites_count": 0,
-  "reblog": {
-   "id": "117750522009128740",
-   "url": "https://social.codefor.nl/@codefornl/117750522009128740",
-   "account": "codefornl",
-   "created_at": "2026-12-08T11:46:17.339Z"
-  }
- },
- {
   "id": "117749827652997509",
   "created_at": "2026-12-08T08:49:42.302Z",
   "edited_at": null,
@@ -2277,7 +2253,7 @@
   "media": [],
   "replies_count": 0,
   "reblogs_count": 0,
-  "favourites_count": 0
+  "favourites_count": 1
  },
  {
   "id": "117744106006146780",
@@ -2320,7 +2296,7 @@
   "media": [],
   "replies_count": 0,
   "reblogs_count": 0,
-  "favourites_count": 0,
+  "favourites_count": 1,
   "card": {
    "url": "https://open.spotify.com/track/3e9BareWvE1p6YiFqlFEx7?si=Lts7i5IYRg6qCYKzWB_QxQ&utm_source=native-share-menu&sci=spotify:card-config:6heOmh0Jk88p443gSy2Bgl",
    "title": "Misa Criolla: 1. Kyrie",
@@ -3810,8 +3786,8 @@
   ],
   "media": [],
   "replies_count": 0,
-  "reblogs_count": 1,
-  "favourites_count": 0,
+  "reblogs_count": 2,
+  "favourites_count": 1,
   "card": {
    "url": "https://www.fordfoundation.org/news-and-stories/big-ideas/public-interest-technology/",
    "title": "Public Interest Technology - Ford Foundation",
@@ -4162,7 +4138,7 @@
   "mentions": [],
   "media": [],
   "replies_count": 3,
-  "reblogs_count": 16,
+  "reblogs_count": 13,
   "favourites_count": 9,
   "card": {
    "url": "https://www.rtl.nl/nieuws/tech/artikel/5667508/ai-bedrijf-charachterai-failliet-miljoenen-privegesprekken-te-koop",
