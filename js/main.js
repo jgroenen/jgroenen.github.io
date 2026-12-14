@@ -23,3 +23,27 @@ if (canvasElement) {
         laptopklep.then(function (klep) { klep.toonBron(canvasElement); });
     });
 }
+
+// De achtergrond als screensaver op volledig scherm; een klik, tik of toets sluit hem
+var volledigScherm = document.querySelector(".volledig-scherm");
+if (volledigScherm && document.fullscreenEnabled) {
+    volledigScherm.hidden = false;
+    volledigScherm.addEventListener('click', function () {
+        var klep = document.querySelector(".laptopklep");
+        if (klep) klep.requestFullscreen().catch(function () {});
+    });
+    function sluit() {
+        if (document.fullscreenElement) document.exitFullscreen();
+    }
+    document.addEventListener('fullscreenchange', function () {
+        var klep = document.querySelector(".laptopklep");
+        if (!klep) return;
+        if (document.fullscreenElement === klep) {
+            klep.addEventListener('click', sluit);
+            document.addEventListener('keydown', sluit);
+        } else {
+            klep.removeEventListener('click', sluit);
+            document.removeEventListener('keydown', sluit);
+        }
+    });
+}

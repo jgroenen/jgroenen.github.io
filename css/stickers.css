@@ -229,6 +229,49 @@ a:hover .sticker-glitter::after {
         repeating-linear-gradient(to bottom, rgba(0, 0, 0, .18) 0 1px, transparent 1px 3px),
         rgba(0, 0, 0, .65);
 }
+/* De knop die de klep op volledig scherm zet: wit, rechtsonder in de hoek */
+.volledig-scherm {
+    position: fixed;
+    right: var(--space-3);
+    bottom: var(--space-3);
+    z-index: 2;
+    display: flex;
+    padding: var(--space-1);
+    border: 0;
+    background: none;
+    color: #fff;
+    opacity: .7;
+    cursor: pointer;
+}
+.volledig-scherm:hover,
+.volledig-scherm:focus-visible {
+    opacity: 1;
+}
+.volledig-scherm[hidden] {
+    display: none;
+}
+.volledig-scherm svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+/* Op volledig scherm, als screensaver: een vel in de papierkleur van de
+   site (--paper) in plaats van zwart, geen muis, en een klik,
+   tik of toets sluit hem weer (zie js/main.js) */
+.laptopklep:fullscreen {
+    pointer-events: auto;
+    cursor: none;
+    background: var(--paper);
+}
+.laptopklep:fullscreen::after {
+    background:
+        repeating-linear-gradient(to bottom, rgba(0, 0, 0, .18) 0 1px, transparent 1px 3px),
+        color-mix(in srgb, var(--paper) 30%, transparent);
+}
 .wrapper, .footer {
     position: relative;
     z-index: 1;
