@@ -1,5 +1,234 @@
 [
  {
+  "id": "117786693878033851",
+  "created_at": "2026-12-14T21:05:16.256Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117786693878033851/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117786358331743367",
+   "url": "https://mastodon.nl/@bert_hubert/117786358085023306",
+   "account": "bert_hubert@mastodon.nl",
+   "created_at": "2026-12-14T19:39:52.000Z"
+  }
+ },
+ {
+  "id": "117785942497681976",
+  "created_at": "2026-12-14T17:54:11.101Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117785942497681976/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117785671647621131",
+   "url": "https://waag.social/@dennmans/117785671533959658",
+   "account": "dennmans@waag.social",
+   "created_at": "2026-12-14T16:45:16.000Z"
+  }
+ },
+ {
+  "id": "117784415358854859",
+  "created_at": "2026-12-14T11:25:48.812Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117784415358854859/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117783617568806802",
+   "url": "https://social.codefor.nl/@johan/117783617568806802",
+   "account": "johan",
+   "created_at": "2026-12-14T08:02:55.505Z"
+  }
+ },
+ {
+  "id": "117784411094107076",
+  "created_at": "2026-12-14T11:24:43.734Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117784411094107076",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117783617568806802",
+  "in_reply_to_account_id": "116141624676279948",
+  "spoiler_text": "",
+  "content": "<p>Weet eigenlijk niet waarom daar geen preview bij getoond wordt..</p>",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117784402698700011",
+  "created_at": "2026-12-14T11:22:35.634Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117784402698700011/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117784358133770001",
+   "url": "https://mastodon.social/@NOS/117784358074559598",
+   "account": "NOS@mastodon.social",
+   "created_at": "2026-12-14T11:11:14.000Z"
+  }
+ },
+ {
+  "id": "117783617568806802",
+  "created_at": "2026-12-14T08:02:55.505Z",
+  "edited_at": "2026-12-14T11:25:37.085Z",
+  "url": "https://social.codefor.nl/@johan/117783617568806802",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p><a href=\"https://opensourcewerken.nl/blog/view/c0e32620-6d87-4849-a6d1-c8769f495db7/strategische-mogelijkheden-voor-alternatieve-sociale-media\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">opensourcewerken.nl/blog/view/</span><span class=\"invisible\">c0e32620-6d87-4849-a6d1-c8769f495db7/strategische-mogelijkheden-voor-alternatieve-sociale-media</span></a> <a href=\"https://social.codefor.nl/tags/SocialMedia\" class=\"mention hashtag\" rel=\"tag\">#<span>SocialMedia</span></a> <a href=\"https://social.codefor.nl/tags/Mastodon\" class=\"mention hashtag\" rel=\"tag\">#<span>Mastodon</span></a> <a href=\"https://social.codefor.nl/tags/strategie\" class=\"mention hashtag\" rel=\"tag\">#<span>strategie</span></a></p>",
+  "tags": [
+   "socialmedia",
+   "mastodon",
+   "strategie"
+  ],
+  "mentions": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/784/413/318/058/976/original/9bff33e89f94e0eb.png",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/784/413/318/058/976/small/9bff33e89f94e0eb.png",
+    "description": "Screenshot van het artikel op opensourcewerken.nl"
+   }
+  ],
+  "replies_count": 1,
+  "reblogs_count": 5,
+  "favourites_count": 3
+ },
+ {
+  "id": "117783594763768910",
+  "created_at": "2026-12-14T07:57:07.525Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117783594763768910",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117783589220209315",
+  "in_reply_to_account_id": "116144629884138566",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://m.tzyl.eu/@ton\" class=\"u-url mention\">@<span>ton</span></a></span> Andere associatie die dat oproept zijn crypto IDs/wallets, maar dan voor informatie/berichten. En <a href=\"https://social.codefor.nl/tags/Nostr\" class=\"mention hashtag\" rel=\"tag\">#<span>Nostr</span></a></p>",
+  "tags": [
+   "nostr"
+  ],
+  "mentions": [
+   "ton@m.tzyl.eu"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117783589220209315",
+  "created_at": "2026-12-14T07:55:42.936Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117783589220209315",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117783580475496190",
+  "in_reply_to_account_id": "116144629884138566",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://m.tzyl.eu/@ton\" class=\"u-url mention\">@<span>ton</span></a></span> Hier nog even op verder prakkeserend: misschien dat accounts anoniem gaan worden, en web of trust dus écht identiteit en vertrouwen gaat geven aan verder anonieme, misschien zelfs onvindbare accounts? Beetje als Darknet?</p>",
+  "tags": [],
+  "mentions": [
+   "ton@m.tzyl.eu"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117783580475496190",
+  "created_at": "2026-12-14T07:53:29.502Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117783580475496190",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117783131723494175",
+  "in_reply_to_account_id": "116144629884138566",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://m.tzyl.eu/@ton\" class=\"u-url mention\">@<span>ton</span></a></span> Is het nodig om canonical te doen? Ik had zelf het idee om niet te vouchen voor personen, maar voor accounts: &quot;ik verklaar dat er een betrouwbaar mens achter dit account zit&quot;. Op die manier is het ook niet nodig om één ID te hebben, maar kunnen accounts persona zijn.</p>",
+  "tags": [],
+  "mentions": [
+   "ton@m.tzyl.eu"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117783569800511696",
+  "created_at": "2026-12-14T07:50:46.616Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117783569800511696",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117783145867072753",
+  "in_reply_to_account_id": "116144629884138566",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://m.tzyl.eu/@ton\" class=\"u-url mention\">@<span>ton</span></a></span> Mooie challenge voor een <a href=\"https://social.codefor.nl/tags/hackathon\" class=\"mention hashtag\" rel=\"tag\">#<span>hackathon</span></a> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@codefornl\" class=\"u-url mention\">@<span>codefornl</span></a></span> <a href=\"https://social.codefor.nl/tags/CodeForNL\" class=\"mention hashtag\" rel=\"tag\">#<span>CodeForNL</span></a></p>",
+  "tags": [
+   "hackathon",
+   "codefornl"
+  ],
+  "mentions": [
+   "ton@m.tzyl.eu",
+   "codefornl"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
   "id": "117781366486456253",
   "created_at": "2026-12-13T22:30:26.711Z",
   "edited_at": null,
