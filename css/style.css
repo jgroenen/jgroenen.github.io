@@ -767,3 +767,22 @@ main > .stack {
         border-radius: 0;
     }
 }
+
+/* Bookmarks (js/bookmarks.js) */
+.bookmarks-status {
+    margin: 0;
+    padding: var(--space-6, 2.5rem) var(--space-4, 1rem);
+    text-align: center;
+    font-style: italic;
+    opacity: .6;
+}
+.bookmark {
+    scroll-margin-top: var(--space-4);
+}
+.bookmark-doel {
+    box-shadow: inset 4px 0 0 var(--accent);
+}
+.bookmark-tags {
+    font-size: .9em;
+    opacity: .7;
+}

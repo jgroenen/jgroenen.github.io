@@ -1,0 +1,20 @@
+---
+layout: default
+permalink: bookmarks/
+title: Bookmarks
+---
+{% comment %}
+De bookmarks worden live van Mastodon geladen door js/bookmarks.js: mijn posts met
+#bookmark, #bookmarks, #leestip, #kijktip, #luistertip of #tooltip, van johan@social.codefor.nl,
+jpagroenen@mastodon.social en jpagroenen@mastodon.nl. Alle links op een kaart gaan naar de Mastodon-post. Naar één bookmark linken:
+/bookmarks/#anker (het anker volgt uit de titel; de homepage linkt zo).
+{% endcomment %}
+<section class="section">
+    <h1>{{ page.title }}</h1>
+    <p class="section-text">Live vanuit Mastodon: posts met #bookmark of #leestip #kijktip #luistertip.</p>
+    <div data-bookmarks>
+        <p class="bookmarks-status">Bookmarks laden…</p>
+        <noscript><p>Zonder JavaScript: zie <a href="https://{{ site.mastodon_instance }}/@johan/tagged/bookmark">#bookmark</a> en <a href="https://{{ site.mastodon_instance }}/@johan/tagged/leestip">#leestip</a> op Mastodon.</p></noscript>
+    </div>
+</section>
+<script type="module" src="{{ "/js/bookmarks.js" | relative_url }}"></script>

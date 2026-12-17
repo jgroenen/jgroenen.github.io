@@ -18,6 +18,12 @@ Per kaart een paar kleine previews en een knop naar het overzicht.
         {% include section-more.html url="/events/" label="Bekijk alle events" %}
     </section>
 
+    <section class="section" id="bookmarks" style="--tab: var(--jg-red)">
+        <h1><a href="/bookmarks/">Bookmarks</a></h1>
+        <div data-bookmarks data-bookmarks-limit="3"><p class="bookmarks-status">Bookmarks laden…</p></div>
+        {% include section-more.html url="/bookmarks/" label="Bekijk alle bookmarks" %}
+    </section>
+
     <section class="section" id="prototypes" style="--tab: var(--jg-purple)">
         <h1><a href="/prototypes/">PoCs en prototypes</a></h1>
         {% assign collection = site.prototypes | sort: "date" | reverse %}
@@ -66,3 +72,4 @@ Per kaart een paar kleine previews en een knop naar het overzicht.
         {% include section-more.html url="/tools/" label="Bekijk alle tools" %}
     </section>
 </div>
+<script type="module" src="{{ "/js/bookmarks.js" | relative_url }}"></script>
