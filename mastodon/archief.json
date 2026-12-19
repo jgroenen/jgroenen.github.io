@@ -1,5 +1,558 @@
 [
  {
+  "id": "117809615295423236",
+  "created_at": "2026-12-18T22:14:29.329Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117809615295423236/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117806592688723586",
+   "url": "https://someone.elses.computer/@xot/117806592372129218",
+   "account": "xot@someone.elses.computer",
+   "created_at": "2026-12-18T09:25:43.000Z"
+  }
+ },
+ {
+  "id": "117809335903905921",
+  "created_at": "2026-12-18T21:03:26.150Z",
+  "edited_at": "2026-12-18T21:18:05.427Z",
+  "url": "https://social.codefor.nl/@johan/117809335903905921",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>Note to self: add Voxit stickers</p>",
+  "tags": [],
+  "mentions": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/809/330/355/450/631/original/b975bfb5fd2dd853.png",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/809/330/355/450/631/small/b975bfb5fd2dd853.png",
+    "description": "Computer generated swag table with stickers for Opensourcewerken, Open nederland, Tiltshift, Codeberg, Code for NL, Mastodon, Hacker culture, Public Code, Forgejo"
+   }
+  ],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 2
+ },
+ {
+  "id": "117809328662646362",
+  "created_at": "2026-12-18T21:01:35.660Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117809328662646362",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117809316808763368",
+  "in_reply_to_account_id": "116141765224161171",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://front-end.social/@hdv\" class=\"u-url mention\">@<span>hdv</span></a></span> Yes, via <a href=\"https://wiki.nixos.org/wiki/Flatpak\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">wiki.nixos.org/wiki/Flatpak</span><span class=\"invisible\"></span></a> maar ik moet er nog goed voor gaan zitten, want tot nu toe te weinig tijd gehad</p>",
+  "tags": [],
+  "mentions": [
+   "hdv@front-end.social"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "card": {
+   "url": "https://wiki.nixos.org/wiki/Flatpak",
+   "title": "Flatpak - Official NixOS Wiki",
+   "description": "Flatpak is a Linux application sandboxing and distribution framework.\nThis article extends the documentation in the NixOS manual.\nFlatpak on NixOS can be used either in a declarative or imperative way. The imperative way is better suited for beginners, If you're just starting out with NixOS, and/or don...",
+   "image": null
+  }
+ },
+ {
+  "id": "117809233278626367",
+  "created_at": "2026-12-18T20:37:20.214Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117809233278626367",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117809034556624994",
+  "in_reply_to_account_id": "116469559921741255",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@Wnas\" class=\"u-url mention\">@<span>Wnas</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://front-end.social/@hdv\" class=\"u-url mention\">@<span>hdv</span></a></span> Pleio is ook mooi</p>",
+  "tags": [],
+  "mentions": [
+   "Wnas@mastodon.nl",
+   "hdv@front-end.social"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117809231513785450",
+  "created_at": "2026-12-18T20:36:53.286Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117809231513785450",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117809054659774535",
+  "in_reply_to_account_id": "116141765224161171",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://front-end.social/@hdv\" class=\"u-url mention\">@<span>hdv</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.edu.nl/@wlaatje\" class=\"u-url mention\">@<span>wlaatje</span></a></span> Ik heb nu wel de DAWO Nixos laptop in huis, maar nog niet mijn BZK mailadressen. Ik hoop dat dat snel kan, want dan kan ik die andere laptop lekker uit laten---dat kost telkens 15 minuten opstarten uit sleep mode.</p>",
+  "tags": [],
+  "mentions": [
+   "hdv@front-end.social",
+   "wlaatje@social.edu.nl"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117809223490828771",
+  "created_at": "2026-12-18T20:34:50.865Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117809223490828771/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117809146522634418",
+   "url": "https://mstdn.social/@barbarakathmann/117809146469140827",
+   "account": "barbarakathmann@mstdn.social",
+   "created_at": "2026-12-18T20:15:15.000Z"
+  }
+ },
+ {
+  "id": "117808829483375811",
+  "created_at": "2026-12-18T18:54:38.787Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117808829483375811/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117806206768866543",
+   "url": "https://social.codefor.nl/@johan/117806206768866543",
+   "account": "johan",
+   "created_at": "2026-12-18T07:47:39.343Z"
+  }
+ },
+ {
+  "id": "117808828835053101",
+  "created_at": "2026-12-18T18:54:28.896Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117808828835053101/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117808366940196887",
+   "url": "https://mastodon.social/@wearenew_public/117808366673036913",
+   "account": "wearenew_public@mastodon.social",
+   "created_at": "2026-12-18T16:56:56.000Z"
+  }
+ },
+ {
+  "id": "117808825101704573",
+  "created_at": "2026-12-18T18:53:31.930Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117808825101704573",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117808601641490228",
+  "in_reply_to_account_id": "116141765224161171",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://front-end.social/@hdv\" class=\"u-url mention\">@<span>hdv</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.edu.nl/@WaardRichard\" class=\"u-url mention\">@<span>WaardRichard</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.edu.nl/@wlaatje\" class=\"u-url mention\">@<span>wlaatje</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@joepbc\" class=\"u-url mention\">@<span>joepbc</span></a></span> Bedoel je dat je zo&#39;n laptop wil?</p>",
+  "tags": [],
+  "mentions": [
+   "hdv@front-end.social",
+   "WaardRichard@social.edu.nl",
+   "wlaatje@social.edu.nl",
+   "joepbc@mastodon.social"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117808321937735544",
+  "created_at": "2026-12-18T16:45:34.256Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117808321937735544/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117807684389004798",
+   "url": "https://social.edu.nl/@WaardRichard/117807684350557720",
+   "account": "WaardRichard@social.edu.nl",
+   "created_at": "2026-12-18T14:03:25.000Z"
+  }
+ },
+ {
+  "id": "117808307788169423",
+  "created_at": "2026-12-18T16:41:58.352Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117808307788169423/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117808233363165537",
+   "url": "https://mastodon.nl/@bartknubben/117808232501040185",
+   "account": "bartknubben@mastodon.nl",
+   "created_at": "2026-12-18T16:22:49.000Z"
+  }
+ },
+ {
+  "id": "117807725621445630",
+  "created_at": "2026-12-18T14:13:55.192Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117807725621445630/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117807434762356458",
+   "url": "https://social.edu.nl/@wlaatje/117807434619777303",
+   "account": "wlaatje@social.edu.nl",
+   "created_at": "2026-12-18T12:59:54.000Z"
+  }
+ },
+ {
+  "id": "117807194273789589",
+  "created_at": "2026-12-18T11:58:47.470Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117807194273789589",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>Hello World! <a href=\"https://social.codefor.nl/tags/EduMeetsGov\" class=\"mention hashtag\" rel=\"tag\">#<span>EduMeetsGov</span></a></p>",
+  "tags": [
+   "edumeetsgov"
+  ],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 3
+ },
+ {
+  "id": "117806914847001560",
+  "created_at": "2026-12-18T10:47:43.756Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117806914847001560/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117806829982707333",
+   "url": "https://mastodon.social/@Edent/117806829748074532",
+   "account": "Edent@mastodon.social",
+   "created_at": "2026-12-18T10:26:05.000Z"
+  }
+ },
+ {
+  "id": "117806618201686249",
+  "created_at": "2026-12-18T09:32:17.307Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117806618201686249",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117806617235304257",
+  "in_reply_to_account_id": "116165436675183994",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@bolzano\" class=\"u-url mention\">@<span>bolzano</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.overheid.nl/@codeplatform\" class=\"u-url mention\">@<span>codeplatform</span></a></span> :&#39;D</p>",
+  "tags": [],
+  "mentions": [
+   "bolzano@mastodon.nl",
+   "codeplatform@social.overheid.nl"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117806538944497027",
+  "created_at": "2026-12-18T09:12:07.938Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117806538944497027/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117806517572772185",
+   "url": "https://mastodon.social/@_elena/117806517351336348",
+   "account": "_elena@mastodon.social",
+   "created_at": "2026-12-18T09:06:38.000Z"
+  }
+ },
+ {
+  "id": "117806513279320315",
+  "created_at": "2026-12-18T09:05:36.322Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117806513279320315",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>Bijna vergeten <span class=\"h-card\" translate=\"no\"><a href=\"https://social.overheid.nl/@codeplatform\" class=\"u-url mention\">@<span>codeplatform</span></a></span> Gelukkig veiliggesteld :) <a href=\"https://social.codefor.nl/tags/MerryChristmas\" class=\"mention hashtag\" rel=\"tag\">#<span>MerryChristmas</span></a>  <a href=\"https://code.overheid.nl/MinBZK/woo-besluit-broncode-digid-app/src/branch/master/Source/DigiD.iOS/Services/NFCService.cs\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">code.overheid.nl/MinBZK/woo-be</span><span class=\"invisible\">sluit-broncode-digid-app/src/branch/master/Source/DigiD.iOS/Services/NFCService.cs</span></a></p>",
+  "tags": [
+   "merrychristmas"
+  ],
+  "mentions": [
+   "codeplatform@social.overheid.nl"
+  ],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/806/511/497/719/960/original/64c0a18fa53fdf1d.png",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/806/511/497/719/960/small/64c0a18fa53fdf1d.png",
+    "description": "digid code \"kerstboom\""
+   }
+  ],
+  "replies_count": 2,
+  "reblogs_count": 0,
+  "favourites_count": 2
+ },
+ {
+  "id": "117806274066304152",
+  "created_at": "2026-12-18T08:04:46.218Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117806274066304152",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117806242911534953",
+  "in_reply_to_account_id": "116159289583420975",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@wsslmn\" class=\"u-url mention\">@<span>wsslmn</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Mndell\" class=\"u-url mention\">@<span>Mndell</span></a></span> Ja, EZK is voor bepaalde zaken beleidsopdrachtgever, en realisatie ligt bij BZK</p>",
+  "tags": [],
+  "mentions": [
+   "wsslmn@mastodon.nl",
+   "Mndell@mastodon.social"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117806206768866543",
+  "created_at": "2026-12-18T07:47:39.343Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117806206768866543",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>Alvast <a href=\"https://social.codefor.nl/tags/fijnefeestdagen\" class=\"mention hashtag\" rel=\"tag\">#<span>fijnefeestdagen</span></a> allemaal! Volgend jaar maandelijks <span class=\"h-card\" translate=\"no\"><a href=\"https://social.codefor.nl/@codefornl\" class=\"u-url mention\">@<span>codefornl</span></a></span> <a href=\"https://social.codefor.nl/tags/hackathon\" class=\"mention hashtag\" rel=\"tag\">#<span>hackathon</span></a> en/of Flex@&lt;locatie&gt; samenwerkdag en (nog) meer focus op open cultuur en innovatie in <a href=\"https://social.codefor.nl/tags/publictech\" class=\"mention hashtag\" rel=\"tag\">#<span>publictech</span></a>, en meer in de weer met de volgende generatie makers en veranderaars.</p><p>Hebben jullie al <a href=\"https://social.codefor.nl/tags/GoedeVoornemens\" class=\"mention hashtag\" rel=\"tag\">#<span>GoedeVoornemens</span></a>?</p>",
+  "tags": [
+   "fijnefeestdagen",
+   "hackathon",
+   "publictech",
+   "goedevoornemens"
+  ],
+  "mentions": [
+   "codefornl"
+  ],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/806/189/401/584/275/original/65b877fabd51c89a.png",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/806/189/401/584/275/small/65b877fabd51c89a.png",
+    "description": "Fijne feestdagen"
+   }
+  ],
+  "replies_count": 1,
+  "reblogs_count": 1,
+  "favourites_count": 2
+ },
+ {
+  "id": "117806182008431814",
+  "created_at": "2026-12-18T07:41:21.527Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117806182008431814/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117805915155830174",
+   "url": "https://mastodon.social/@astridpoot/117805914932223927",
+   "account": "astridpoot@mastodon.social",
+   "created_at": "2026-12-18T06:33:26.000Z"
+  }
+ },
+ {
+  "id": "117806179467962521",
+  "created_at": "2026-12-18T07:40:42.763Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117806179467962521",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p class=\"quote-inline\">RE: <a href=\"https://mastodon.nl/@erikkemp/117785261135909220\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">mastodon.nl/@erikkemp/11778526</span><span class=\"invisible\">1135909220</span></a></p><p>Ja, belangrijk: je hebt de open software/digitale commons, je hebt de soevereine diensten die je op basis van die software realiseert, en dan heb je de creatieve integratie van die diensten in de dingen die je doet - hoe je ze op een zinvolle manier gebruikt en onderdeel maakt van bestaande activiteiten, processen, communities, etc. Dat laatste is een belangrijke stap, maar wordt nog wel eens vergeten. <a href=\"https://social.codefor.nl/tags/implementatie\" class=\"mention hashtag\" rel=\"tag\">#<span>implementatie</span></a> <a href=\"https://social.codefor.nl/tags/innovatie\" class=\"mention hashtag\" rel=\"tag\">#<span>innovatie</span></a> <a href=\"https://social.codefor.nl/tags/digitaleAutonomie\" class=\"mention hashtag\" rel=\"tag\">#<span>digitaleAutonomie</span></a></p>",
+  "tags": [
+   "implementatie",
+   "innovatie",
+   "digitaleautonomie"
+  ],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 3,
+  "favourites_count": 4
+ },
+ {
+  "id": "117806162729034815",
+  "created_at": "2026-12-18T07:36:27.346Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117806162729034815",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117806159340269079",
+  "in_reply_to_account_id": "116159289691847403",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://social.edu.nl/@wlaatje\" class=\"u-url mention\">@<span>wlaatje</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Frieke72\" class=\"u-url mention\">@<span>Frieke72</span></a></span> zo meteen nog wat laatste aanpassingen maken aan de slides</p>",
+  "tags": [],
+  "mentions": [
+   "wlaatje@social.edu.nl",
+   "Frieke72@mastodon.social"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117806159340269079",
+  "created_at": "2026-12-18T07:35:35.640Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117806159340269079",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117805957488113858",
+  "in_reply_to_account_id": "116159289691847403",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://social.edu.nl/@wlaatje\" class=\"u-url mention\">@<span>wlaatje</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Frieke72\" class=\"u-url mention\">@<span>Frieke72</span></a></span> nou, &quot;bewonderen&quot; :) ik zal proberen een update te geven van wat er bij BZK gebeurt aan &quot;soevereine alternatieven&quot;. <a href=\"https://social.codefor.nl/tags/inspiratie\" class=\"mention hashtag\" rel=\"tag\">#<span>inspiratie</span></a> <a href=\"https://social.codefor.nl/tags/digitaleAutonomie\" class=\"mention hashtag\" rel=\"tag\">#<span>digitaleAutonomie</span></a></p>",
+  "tags": [
+   "inspiratie",
+   "digitaleautonomie"
+  ],
+  "mentions": [
+   "wlaatje@social.edu.nl",
+   "Frieke72@mastodon.social"
+  ],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/806/154/295/493/109/original/0b0444a59fdbe893.png",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/806/154/295/493/109/small/0b0444a59fdbe893.png",
+    "description": "Realisatie van soevereine alternatieven: praatmeemetdeoverheid.nl, code.overheid.nl en social.overheid.nl"
+   }
+  ],
+  "replies_count": 2,
+  "reblogs_count": 1,
+  "favourites_count": 4
+ },
+ {
   "id": "117802457830995659",
   "created_at": "2026-12-17T15:54:15.089Z",
   "edited_at": null,
