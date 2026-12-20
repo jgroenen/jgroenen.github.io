@@ -1,5 +1,135 @@
 [
  {
+  "id": "117815690788206001",
+  "created_at": "2026-12-19T23:59:33.990Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117815690788206001",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p class=\"quote-inline\">RE: <a href=\"https://social.edu.nl/@EdwinvMeerkerk/117813394562560833\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">social.edu.nl/@EdwinvMeerkerk/</span><span class=\"invisible\">117813394562560833</span></a></p><p>&quot;We worden opgejut miljarden in AI te investeren zonder met elkaar ook maar één keer te bespreken welke AI we precies bedoelen en wat AI nou eigenlijk is. Zonder met elkaar af te spreken wat we ervan hopen en verwachten en wat de gevolgen zijn voor ons land en onze morele verantwoordelijkheden. Wat zijn we, bijvoorbeeld, bereid op te offeren voor de economische investeringen in informatietechnologie? Rechtsbescherming? Veiligheid?&quot;</p>",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 2,
+  "favourites_count": 0
+ },
+ {
+  "id": "117812793561649642",
+  "created_at": "2026-12-19T11:42:45.824Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117812793561649642",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p><a href=\"https://social.codefor.nl/tags/bookmark\" class=\"mention hashtag\" rel=\"tag\">#<span>bookmark</span></a> <a href=\"https://social.codefor.nl/tags/leestip\" class=\"mention hashtag\" rel=\"tag\">#<span>leestip</span></a> Small Pieces Loosely Joined klassieker over de organisatie van het web <a href=\"https://www.smallpieces.com/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">smallpieces.com/</span><span class=\"invisible\"></span></a></p>",
+  "tags": [
+   "bookmark",
+   "leestip"
+  ],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "card": {
+   "url": "https://www.smallpieces.com/",
+   "title": "Small Pieces Loosely Joined",
+   "description": "",
+   "image": null
+  }
+ },
+ {
+  "id": "117812784449663925",
+  "created_at": "2026-12-19T11:40:26.784Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117812784449663925",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117812774968602466",
+  "in_reply_to_account_id": "116153193053204898",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://social.coop/@smallcircles\" class=\"u-url mention\">@<span>smallcircles</span></a></span> het hele idee van investeren in innovatie en groei van bedrijven, met de verwachting dat dat zomaar via werkgelegenheid en belastingen zichzelf weer terugbetaalt is misschien niet meer van deze tijd?</p>",
+  "tags": [],
+  "mentions": [
+   "smallcircles@social.coop"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117812774968602466",
+  "created_at": "2026-12-19T11:38:02.116Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117812774968602466",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117812724286522352",
+  "in_reply_to_account_id": "116153193053204898",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://social.coop/@smallcircles\" class=\"u-url mention\">@<span>smallcircles</span></a></span> voor de toekomst goed om ervoor te zorgen dat Nederland, dat blijkbaar een kweekbed is van grote, gespecialiseerde ondernemingen, een aandeel neemt in die ondernemingen tijdens de groei, zodat het win-win is, zelfs als ze weggaan.</p>",
+  "tags": [],
+  "mentions": [
+   "smallcircles@social.coop"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 1,
+  "favourites_count": 2
+ },
+ {
+  "id": "117812766665760747",
+  "created_at": "2026-12-19T11:35:55.424Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117812766665760747/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117812724286522352",
+   "url": "https://social.coop/@smallcircles/117812723846194524",
+   "account": "smallcircles@social.coop",
+   "created_at": "2026-12-19T11:25:02.000Z"
+  }
+ },
+ {
+  "id": "117812410679512999",
+  "created_at": "2026-12-19T10:05:23.506Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117812410679512999",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p class=\"quote-inline\">RE: <a href=\"https://social.anoxinon.de/@codebergstatus/117810243584907174\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">social.anoxinon.de/@codebergst</span><span class=\"invisible\">atus/117810243584907174</span></a></p><p><a href=\"https://social.codefor.nl/tags/CloneBombing\" class=\"mention hashtag\" rel=\"tag\">#<span>CloneBombing</span></a> <a href=\"https://social.codefor.nl/tags/DDOS\" class=\"mention hashtag\" rel=\"tag\">#<span>DDOS</span></a></p>",
+  "tags": [
+   "clonebombing",
+   "ddos"
+  ],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
   "id": "117809615295423236",
   "created_at": "2026-12-18T22:14:29.329Z",
   "edited_at": null,
