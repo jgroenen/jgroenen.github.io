@@ -1,5 +1,77 @@
 [
  {
+  "id": "117821151966185539",
+  "created_at": "2026-12-20T23:08:24.955Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117821151966185539/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117819114528393077",
+   "url": "https://infosec.exchange/@littlealex/117819114563835943",
+   "account": "littlealex@infosec.exchange",
+   "created_at": "2026-12-20T14:30:16.000Z"
+  }
+ },
+ {
+  "id": "117820364827220710",
+  "created_at": "2026-12-20T19:48:14.168Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117820364827220710/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117819359438372468",
+   "url": "https://mastodon.social/@zenincolor/117819359468566897",
+   "account": "zenincolor@mastodon.social",
+   "created_at": "2026-12-20T15:32:33.000Z"
+  }
+ },
+ {
+  "id": "117819035151419441",
+  "created_at": "2026-12-20T14:10:04.923Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117819035151419441",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>Kijk, weer eens een ander geluid<br /><a href=\"https://www.welingelichtekringen.nl/tech/europese-ai-mistral-amerikaanse-top\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">welingelichtekringen.nl/tech/e</span><span class=\"invisible\">uropese-ai-mistral-amerikaanse-top</span></a></p>",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 6,
+  "favourites_count": 7,
+  "card": {
+   "url": "https://www.welingelichtekringen.nl/tech/europese-ai-mistral-amerikaanse-top",
+   "title": "Europese AI kost een tiende en zit Amerikanen op de hielen",
+   "description": "Europese AI van Mistral scoort in een Zwitserse bankentest bijna even hoog als de Amerikaanse top, voor een tiende van de prijs per taak.",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/422/530/original/77a84c6fd5c4eb75.png"
+  }
+ },
+ {
   "id": "117815690788206001",
   "created_at": "2026-12-19T23:59:33.990Z",
   "edited_at": null,
