@@ -86,8 +86,8 @@
   "mentions": [],
   "media": [],
   "replies_count": 0,
-  "reblogs_count": 2,
-  "favourites_count": 0
+  "reblogs_count": 30,
+  "favourites_count": 21
  },
  {
   "id": "117812793561649642",
@@ -134,7 +134,7 @@
   "media": [],
   "replies_count": 0,
   "reblogs_count": 0,
-  "favourites_count": 1
+  "favourites_count": 2
  },
  {
   "id": "117812774968602466",
@@ -316,7 +316,7 @@
   "media": [],
   "replies_count": 1,
   "reblogs_count": 0,
-  "favourites_count": 0
+  "favourites_count": 1
  },
  {
   "id": "117809223490828771",
@@ -652,9 +652,9 @@
     "description": "Fijne feestdagen"
    }
   ],
-  "replies_count": 1,
-  "reblogs_count": 1,
-  "favourites_count": 2
+  "replies_count": 2,
+  "reblogs_count": 2,
+  "favourites_count": 4
  },
  {
   "id": "117806182008431814",
@@ -803,7 +803,7 @@
   ],
   "replies_count": 0,
   "reblogs_count": 1,
-  "favourites_count": 0
+  "favourites_count": 1
  },
  {
   "id": "117802443261692089",
@@ -1021,26 +1021,6 @@
   }
  },
  {
-  "id": "117798425969495315",
-  "created_at": "2026-12-16T22:48:53.767Z",
-  "edited_at": null,
-  "url": "https://social.codefor.nl/@johan/117798425969495315",
-  "visibility": "public",
-  "language": "nl",
-  "in_reply_to_id": null,
-  "in_reply_to_account_id": null,
-  "spoiler_text": "",
-  "content": "<p class=\"quote-inline\">RE: <a href=\"https://stodon.swhack.com/@dpk/117798388686039347\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">stodon.swhack.com/@dpk/1177983</span><span class=\"invisible\">88686039347</span></a></p><p><a href=\"https://social.codefor.nl/tags/troostrijk\" class=\"mention hashtag\" rel=\"tag\">#<span>troostrijk</span></a></p>",
-  "tags": [
-   "troostrijk"
-  ],
-  "mentions": [],
-  "media": [],
-  "replies_count": 0,
-  "reblogs_count": 0,
-  "favourites_count": 0
- },
- {
   "id": "117798054342233669",
   "created_at": "2026-12-16T21:14:23.181Z",
   "edited_at": null,
@@ -1061,15 +1041,18 @@
  {
   "id": "117797911915228319",
   "created_at": "2026-12-16T20:38:09.918Z",
-  "edited_at": null,
+  "edited_at": "2026-12-17T12:10:27.382Z",
   "url": "https://social.codefor.nl/@johan/117797911915228319",
   "visibility": "public",
   "language": "nl",
   "in_reply_to_id": null,
   "in_reply_to_account_id": null,
   "spoiler_text": "",
-  "content": "<p><a href=\"https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">gatesnotes.com/work/make-ai-wo</span><span class=\"invisible\">rk-for-everyone/reader/an-open-letter-to-congress</span></a></p>",
-  "tags": [],
+  "content": "<p><a href=\"https://social.codefor.nl/tags/bookmarks\" class=\"mention hashtag\" rel=\"tag\">#<span>bookmarks</span></a> <a href=\"https://social.codefor.nl/tags/leestip\" class=\"mention hashtag\" rel=\"tag\">#<span>leestip</span></a> Bill Gates over &quot;low hanging fruit&quot; stappen mbt AI <a href=\"https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">gatesnotes.com/work/make-ai-wo</span><span class=\"invisible\">rk-for-everyone/reader/an-open-letter-to-congress</span></a></p>",
+  "tags": [
+   "bookmarks",
+   "leestip"
+  ],
   "mentions": [],
   "media": [],
   "replies_count": 0,
@@ -1594,7 +1577,7 @@
   "media": [],
   "replies_count": 1,
   "reblogs_count": 0,
-  "favourites_count": 0
+  "favourites_count": 1
  },
  {
   "id": "117790741586417178",
@@ -1978,7 +1961,7 @@
    "wsslmn@mastodon.nl"
   ],
   "media": [],
-  "replies_count": 0,
+  "replies_count": 1,
   "reblogs_count": 0,
   "favourites_count": 0
  },
@@ -2001,9 +1984,9 @@
    "MarloesdeKoning@nrc.social"
   ],
   "media": [],
-  "replies_count": 0,
+  "replies_count": 1,
   "reblogs_count": 0,
-  "favourites_count": 1
+  "favourites_count": 2
  },
  {
   "id": "117781178717298890",
@@ -2209,7 +2192,7 @@
   "media": [],
   "replies_count": 1,
   "reblogs_count": 0,
-  "favourites_count": 0
+  "favourites_count": 1
  },
  {
   "id": "117780825608293504",
@@ -2302,9 +2285,9 @@
   ],
   "mentions": [],
   "media": [],
-  "replies_count": 3,
+  "replies_count": 5,
   "reblogs_count": 3,
-  "favourites_count": 4,
+  "favourites_count": 7,
   "card": {
    "url": "https://www.jgroenen.nl/prototypes/echt-ontmoet/",
    "title": "Johan Groenen | Echt ontmoet (rel=\"met\")",
@@ -2331,9 +2314,9 @@
    "MarloesdeKoning@nrc.social"
   ],
   "media": [],
-  "replies_count": 1,
+  "replies_count": 2,
   "reblogs_count": 0,
-  "favourites_count": 1,
+  "favourites_count": 2,
   "card": {
    "url": "https://www.jgroenen.nl/",
    "title": "Johan Groenen | Projecten",
@@ -2362,8 +2345,8 @@
   ],
   "media": [],
   "replies_count": 1,
-  "reblogs_count": 1,
-  "favourites_count": 1
+  "reblogs_count": 2,
+  "favourites_count": 2
  },
  {
   "id": "117779843362889106",
