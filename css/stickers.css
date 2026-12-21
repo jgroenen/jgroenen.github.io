@@ -72,6 +72,16 @@
     background-size: calc(28 * var(--s));
     box-shadow: 0 0 0 .5px rgba(0, 0, 0, .15);
 }
+/* Witte sticker met het Voxit-logo */
+.sticker-voxit {
+    width: calc(72 * var(--s));
+    height: calc(32 * var(--s));
+    border-radius: calc(4 * var(--s));
+    background-color: #fff;
+    background-image: url(/img/stickers/voxit-sticker.svg);
+    background-size: calc(62 * var(--s));
+    box-shadow: 0 0 0 .5px rgba(0, 0, 0, .15);
+}
 /* Doorzichtige plastic sticker: een lichte waas over het folie, een
    glansstreep, een lichte rand en een klein schaduwrandje */
 .sticker-opennederland {

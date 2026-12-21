@@ -50,6 +50,7 @@ const STICKERS = {
     'mastodon': { w: 40, h: 40, kans: 3, vorm: 'cirkel', vulling: '#fff', lagen: [{ src: '/img/stickers/mastodon-sticker.svg', b: 24, v: 1.053 }] },
     'codeberg': { w: 96, h: 30, kans: 3, vorm: 'rond', r: 4, vulling: '#fff', lagen: [{ src: '/img/stickers/codeberg-sticker.svg', b: 84, v: 0.294 }] },
     'forgejo': { w: 40, h: 40, kans: 3, vorm: 'cirkel', vulling: '#fff', lagen: [{ src: '/img/stickers/forgejo-sticker.svg', b: 28, v: 1 }] },
+    'voxit': { w: 72, h: 32, kans: 3, vorm: 'rond', r: 4, vulling: '#fff', lagen: [{ src: '/img/stickers/voxit-sticker.svg', b: 62, v: 0.369 }] },
     // Zeldzaam; op de klep stilstaand. De schilfers komen uit css/stickers.css
     'glitter': {
         w: 30, h: 30, kans: 1, max: 6, vorm: 'cirkel', vulling: 'glitter',
