@@ -35,6 +35,8 @@
     height: calc(32 * var(--s));
     background-image: url(/img/stickers/opensourcewerken-sticker.png);
     background-size: calc(32 * var(--s));
+    /* Rond: anders kleurt --sticker-bg de doorzichtige hoeken van het vierkant mee */
+    border-radius: 50%;
 }
 .sticker-hacker-patch {
     width: calc(40 * var(--s));
@@ -72,15 +74,16 @@
     background-size: calc(28 * var(--s));
     box-shadow: 0 0 0 .5px rgba(0, 0, 0, .15);
 }
-/* Witte sticker met het Voxit-logo */
+/* Vergeeld-beige sticker met het Voxit-logo */
 .sticker-voxit {
     width: calc(72 * var(--s));
     height: calc(32 * var(--s));
     border-radius: calc(4 * var(--s));
-    background-color: #fff;
-    background-image: url(/img/stickers/voxit-sticker.svg);
-    background-size: calc(62 * var(--s));
-    box-shadow: 0 0 0 .5px rgba(0, 0, 0, .15);
+    /* Het papier als eigen laag, zodat het net als Code for NL de tint van
+       --sticker-bg krijgt (darken) */
+    background-image: url(/img/stickers/voxit-sticker.svg), linear-gradient(160deg, #f1e9d2, #e6dbbc 55%, #d6c79d);
+    background-size: calc(62 * var(--s)), 100% 100%;
+    box-shadow: 0 0 0 .5px rgba(0, 0, 0, .05);
 }
 /* Doorzichtige plastic sticker: een lichte waas over het folie, een
    glansstreep, een lichte rand en een klein schaduwrandje */
@@ -88,13 +91,13 @@
     width: calc(104 * var(--s));
     height: calc(24 * var(--s));
     background:
-        linear-gradient(160deg, rgba(255, 255, 255, .45), rgba(255, 255, 255, .1) 35%, transparent 55%, rgba(255, 255, 255, .2)),
-        linear-gradient(100deg, transparent 18%, rgba(255, 255, 255, .35) 22%, transparent 30%),
+        linear-gradient(160deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, .04) 35%, transparent 55%, rgba(255, 255, 255, .08)),
+        linear-gradient(100deg, transparent 18%, rgba(255, 255, 255, .14) 22%, transparent 30%),
         url(/img/stickers/opennederland-sticker.png) center / calc(92 * var(--s)) no-repeat,
-        rgba(255, 255, 255, .14);
+        rgba(255, 255, 255, .05);
     box-shadow:
-        inset 0 0 0 .5px rgba(255, 255, 255, .55),
-        0 .5px 1px rgba(0, 0, 0, .18);
+        inset 0 0 0 .5px rgba(255, 255, 255, .1),
+        0 .5px .5px rgba(0, 0, 0, .04);
 }
 
 /* Opensourcewerken in holografische lila-zilveren glitter, in lagen:

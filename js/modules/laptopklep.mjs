@@ -44,7 +44,7 @@ const STICKERS = {
     'hacker-patch': { w: 40, h: 40, kans: 3, lagen: [{ src: '/img/stickers/hacker-patch-sticker.svg', b: 42, v: 1 }] },
     // Doorzichtig plastic: lichte waas, logo, glansstreep
     'opennederland': {
-        w: 104, h: 24, kans: 2, vulling: 'rgba(255, 255, 255, .14)', glans: true,
+        w: 104, h: 24, kans: 2, vulling: 'rgba(255, 255, 255, .05)', glans: true,
         lagen: [{ src: '/img/stickers/opennederland-sticker.png', b: 92, v: 0.2 }],
     },
     'mastodon': { w: 40, h: 40, kans: 3, vorm: 'cirkel', vulling: '#fff', lagen: [{ src: '/img/stickers/mastodon-sticker.svg', b: 24, v: 1.053 }] },
@@ -150,9 +150,9 @@ function tekenSticker(ctx, soort, plaatjes, x, y, draai, s) {
         }
     }
     if (soort.glans) {
-        ctx.fillStyle = verloop(ctx, 160, w, h, [[0, 'rgba(255,255,255,.45)'], [0.35, 'rgba(255,255,255,.1)'], [0.55, 'rgba(255,255,255,0)'], [1, 'rgba(255,255,255,.2)']]);
+        ctx.fillStyle = verloop(ctx, 160, w, h, [[0, 'rgba(255,255,255,.18)'], [0.35, 'rgba(255,255,255,.04)'], [0.55, 'rgba(255,255,255,0)'], [1, 'rgba(255,255,255,.08)']]);
         ctx.fillRect(-w / 2, -h / 2, w, h);
-        ctx.fillStyle = verloop(ctx, 100, w, h, [[0.18, 'rgba(255,255,255,0)'], [0.22, 'rgba(255,255,255,.35)'], [0.3, 'rgba(255,255,255,0)']]);
+        ctx.fillStyle = verloop(ctx, 100, w, h, [[0.18, 'rgba(255,255,255,0)'], [0.22, 'rgba(255,255,255,.14)'], [0.3, 'rgba(255,255,255,0)']]);
         ctx.fillRect(-w / 2, -h / 2, w, h);
     }
     ctx.restore();
