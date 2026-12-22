@@ -1,5 +1,190 @@
 [
  {
+  "id": "117826733797354376",
+  "created_at": "2026-12-21T22:47:56.940Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117826733797354376",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p class=\"quote-inline\">RE: <a href=\"https://mastodon.social/@xabd/117818459604672670\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">mastodon.social/@xabd/11781845</span><span class=\"invisible\">9604672670</span></a></p><p><a href=\"https://geofed.nl/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">geofed.nl/</span><span class=\"invisible\"></span></a> is looking for local volunteers to run a node in a distributed, geo based <a href=\"https://social.codefor.nl/tags/searchengine\" class=\"mention hashtag\" rel=\"tag\">#<span>searchengine</span></a>.</p>",
+  "tags": [
+   "searchengine"
+  ],
+  "mentions": [],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117826726302378306",
+  "created_at": "2026-12-21T22:46:02.573Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117826726302378306",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>AI-Tsjernobyl klinkt wel meer zoals ik het ook wel voor me zie. Meer dan Terminator.<br /><a href=\"https://www.bright.nl/nieuws/2171899/google-ai-onderzoeker-stapt-op-en-waarschuwt-voor-het-gevaar-van-ai.html\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">bright.nl/nieuws/2171899/googl</span><span class=\"invisible\">e-ai-onderzoeker-stapt-op-en-waarschuwt-voor-het-gevaar-van-ai.html</span></a></p>",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "card": {
+   "url": "https://www.bright.nl/nieuws/2171899/google-ai-onderzoeker-stapt-op-en-waarschuwt-voor-het-gevaar-van-ai.html",
+   "title": "AI-topman binnen Google stapt op",
+   "description": "",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/424/538/original/e25512ae9a31593f.webp"
+  }
+ },
+ {
+  "id": "117826343260792022",
+  "created_at": "2026-12-21T21:08:37.824Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117826343260792022/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117806206768866543",
+   "url": "https://social.codefor.nl/@johan/117806206768866543",
+   "account": "johan",
+   "created_at": "2026-12-18T07:47:39.343Z"
+  }
+ },
+ {
+  "id": "117826341138706496",
+  "created_at": "2026-12-21T21:08:05.445Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117826341138706496",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>Added <a href=\"https://social.codefor.nl/tags/Voxit\" class=\"mention hashtag\" rel=\"tag\">#<span>Voxit</span></a> sticker</p>",
+  "tags": [
+   "voxit"
+  ],
+  "mentions": [],
+  "media": [
+   {
+    "type": "image",
+    "url": "https://social.codefor.nl/system/media_attachments/files/117/826/339/929/447/076/original/ed0bf663bd51eaa4.jpeg",
+    "preview_url": "https://social.codefor.nl/system/media_attachments/files/117/826/339/929/447/076/small/ed0bf663bd51eaa4.jpeg",
+    "description": null
+   }
+  ],
+  "replies_count": 0,
+  "reblogs_count": 1,
+  "favourites_count": 3
+ },
+ {
+  "id": "117826328633099250",
+  "created_at": "2026-12-21T21:04:54.622Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117826328633099250",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p class=\"quote-inline\">RE: <a href=\"https://techhub.social/@Techmeme/117826319537585370\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">techhub.social/@Techmeme/11782</span><span class=\"invisible\">6319537585370</span></a></p><p>Ik ben bang dat dit gaat lukken</p>",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 1
+ },
+ {
+  "id": "117825851318856166",
+  "created_at": "2026-12-21T19:03:31.385Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117825851318856166",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117825849066115849",
+  "in_reply_to_account_id": "116141710846094642",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Mastodon\" class=\"u-url mention\">@<span>Mastodon</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://actu.blois.fr/@villedeblois\" class=\"u-url mention\">@<span>villedeblois</span></a></span> not yet our own instance</p>",
+  "tags": [],
+  "mentions": [
+   "Mastodon@mastodon.social",
+   "villedeblois@blois.fr"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0
+ },
+ {
+  "id": "117825849066115849",
+  "created_at": "2026-12-21T19:02:57.010Z",
+  "edited_at": "2026-12-21T19:03:44.391Z",
+  "url": "https://social.codefor.nl/@johan/117825849066115849",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": "117824890765155216",
+  "in_reply_to_account_id": "116141710846094642",
+  "spoiler_text": "",
+  "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Mastodon\" class=\"u-url mention\">@<span>Mastodon</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://actu.blois.fr/@villedeblois\" class=\"u-url mention\">@<span>villedeblois</span></a></span> Nice! For my little hometown I&#39;m also trying to build the &quot;community center&quot; website on top of Mastodon: <a href=\"https://www.dorpshuiszwammerdam.nl\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">dorpshuiszwammerdam.nl</span><span class=\"invisible\"></span></a></p>",
+  "tags": [],
+  "mentions": [
+   "Mastodon@mastodon.social",
+   "villedeblois@blois.fr"
+  ],
+  "media": [],
+  "replies_count": 1,
+  "reblogs_count": 0,
+  "favourites_count": 2,
+  "card": {
+   "url": "https://www.dorpshuiszwammerdam.nl/",
+   "title": "Samen bouwen aan de ontmoetingsplek van Zwammerdam",
+   "description": "Het dorpshuis is meer dan een gebouw. Het is een plek waar Dammenaren elkaar ontmoeten.",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/341/971/original/779b25bcf56cebbd.jpg"
+  }
+ },
+ {
+  "id": "117825838445159181",
+  "created_at": "2026-12-21T19:00:14.948Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/users/johan/statuses/117825838445159181/activity",
+  "visibility": "public",
+  "language": null,
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "",
+  "tags": [],
+  "mentions": [],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "reblog": {
+   "id": "117824890765155216",
+   "url": "https://mastodon.social/@Mastodon/117824890129817707",
+   "account": "Mastodon@mastodon.social",
+   "created_at": "2026-12-21T14:59:04.000Z"
+  }
+ },
+ {
   "id": "117821151966185539",
   "created_at": "2026-12-20T23:08:24.955Z",
   "edited_at": null,
