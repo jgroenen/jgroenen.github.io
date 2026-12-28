@@ -529,7 +529,7 @@
   ],
   "mentions": [],
   "media": [],
-  "replies_count": 1,
+  "replies_count": 2,
   "reblogs_count": 0,
   "favourites_count": 1
  },
@@ -548,7 +548,7 @@
   "mentions": [],
   "media": [],
   "replies_count": 0,
-  "reblogs_count": 0,
+  "reblogs_count": 1,
   "favourites_count": 0,
   "card": {
    "url": "https://www.bright.nl/nieuws/2171899/google-ai-onderzoeker-stapt-op-en-waarschuwt-voor-het-gevaar-van-ai.html",
@@ -785,8 +785,8 @@
   "mentions": [],
   "media": [],
   "replies_count": 0,
-  "reblogs_count": 30,
-  "favourites_count": 21
+  "reblogs_count": 35,
+  "favourites_count": 27
  },
  {
   "id": "117812793561649642",
@@ -807,7 +807,7 @@
   "media": [],
   "replies_count": 0,
   "reblogs_count": 0,
-  "favourites_count": 0,
+  "favourites_count": 1,
   "card": {
    "url": "https://www.smallpieces.com/",
    "title": "Small Pieces Loosely Joined",
@@ -1039,30 +1039,6 @@
    "url": "https://mstdn.social/@barbarakathmann/117809146469140827",
    "account": "barbarakathmann@mstdn.social",
    "created_at": "2026-12-18T20:15:15.000Z"
-  }
- },
- {
-  "id": "117808829483375811",
-  "created_at": "2026-12-18T18:54:38.787Z",
-  "edited_at": null,
-  "url": "https://social.codefor.nl/users/johan/statuses/117808829483375811/activity",
-  "visibility": "public",
-  "language": null,
-  "in_reply_to_id": null,
-  "in_reply_to_account_id": null,
-  "spoiler_text": "",
-  "content": "",
-  "tags": [],
-  "mentions": [],
-  "media": [],
-  "replies_count": 0,
-  "reblogs_count": 0,
-  "favourites_count": 0,
-  "reblog": {
-   "id": "117806206768866543",
-   "url": "https://social.codefor.nl/@johan/117806206768866543",
-   "account": "johan",
-   "created_at": "2026-12-18T07:47:39.343Z"
   }
  },
  {
@@ -2191,30 +2167,6 @@
   }
  },
  {
-  "id": "117792664596643443",
-  "created_at": "2026-12-15T22:23:42.191Z",
-  "edited_at": null,
-  "url": "https://social.codefor.nl/users/johan/statuses/117792664596643443/activity",
-  "visibility": "public",
-  "language": null,
-  "in_reply_to_id": null,
-  "in_reply_to_account_id": null,
-  "spoiler_text": "",
-  "content": "",
-  "tags": [],
-  "mentions": [],
-  "media": [],
-  "replies_count": 0,
-  "reblogs_count": 0,
-  "favourites_count": 0,
-  "reblog": {
-   "id": "117792141875344474",
-   "url": "https://cyberplace.social/@GossiTheDog/117792141436595990",
-   "account": "GossiTheDog@cyberplace.social",
-   "created_at": "2026-12-15T20:10:39.000Z"
-  }
- },
- {
   "id": "117792656878715584",
   "created_at": "2026-12-15T22:21:44.424Z",
   "edited_at": null,
@@ -2704,7 +2656,7 @@
    "MarloesdeKoning@nrc.social"
   ],
   "media": [],
-  "replies_count": 2,
+  "replies_count": 1,
   "reblogs_count": 0,
   "favourites_count": 0,
   "card": {
@@ -2721,7 +2673,7 @@
   "url": "https://social.codefor.nl/@johan/117781173186843659",
   "visibility": "public",
   "language": "nl",
-  "in_reply_to_id": "117781126706505436",
+  "in_reply_to_id": null,
   "in_reply_to_account_id": "116158548375021713",
   "spoiler_text": "",
   "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@mboelen\" class=\"u-url mention\">@<span>mboelen</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> <a href=\"https://social.codefor.nl/@johan/117780958440107593\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">social.codefor.nl/@johan/11778</span><span class=\"invisible\">0958440107593</span></a></p>",
@@ -3013,7 +2965,7 @@
    "MarloesdeKoning@nrc.social"
   ],
   "media": [],
-  "replies_count": 2,
+  "replies_count": 1,
   "reblogs_count": 0,
   "favourites_count": 2,
   "card": {
@@ -3030,7 +2982,7 @@
   "url": "https://social.codefor.nl/@johan/117779854676037598",
   "visibility": "public",
   "language": "nl",
-  "in_reply_to_id": "117779768447412750",
+  "in_reply_to_id": null,
   "in_reply_to_account_id": "116158548375021713",
   "spoiler_text": "",
   "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.nl/@mboelen\" class=\"u-url mention\">@<span>mboelen</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://nrc.social/@MarloesdeKoning\" class=\"u-url mention\">@<span>MarloesdeKoning</span></a></span> Ja, <a href=\"https://social.codefor.nl/tags/smallinternet\" class=\"mention hashtag\" rel=\"tag\">#<span>smallinternet</span></a> heet dat toch? Is tof, net als <a href=\"https://social.codefor.nl/tags/indieweb\" class=\"mention hashtag\" rel=\"tag\">#<span>indieweb</span></a>. Ik zat er vandaag over na te denken, en ik denk dat ik een pagina ga maken over &quot;rel=met&quot; (naast &quot;rel=me&quot;) op je website zetten - daar kun je dan aangeven dat je personen in het echt hebt ontmoet (en dat het dus echte personen zijn). Ik maak een voorbeeld op mijn website.</p>",
@@ -3093,8 +3045,8 @@
    "mboelen@mastodon.nl"
   ],
   "media": [],
-  "replies_count": 1,
-  "reblogs_count": 2,
+  "replies_count": 0,
+  "reblogs_count": 1,
   "favourites_count": 2
  },
  {
