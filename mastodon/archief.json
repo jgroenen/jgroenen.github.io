@@ -1,5 +1,35 @@
 [
  {
+  "id": "117869267061687613",
+  "created_at": "2026-12-29T11:04:43.050Z",
+  "edited_at": null,
+  "url": "https://social.codefor.nl/@johan/117869267061687613",
+  "visibility": "public",
+  "language": "nl",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "spoiler_text": "",
+  "content": "<p>Interview with <span class=\"h-card\" translate=\"no\"><a href=\"https://fosstodon.org/@Gina\" class=\"u-url mention\">@<span>Gina</span></a></span> by @nextcl<br /><a href=\"https://nextcloud.com/blog/gina-plat-diversity-in-tech/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">nextcloud.com/blog/gina-plat-d</span><span class=\"invisible\">iversity-in-tech/</span></a> 🫶 <a href=\"https://social.codefor.nl/tags/diversity\" class=\"mention hashtag\" rel=\"tag\">#<span>diversity</span></a> <a href=\"https://social.codefor.nl/tags/tech\" class=\"mention hashtag\" rel=\"tag\">#<span>tech</span></a> <a href=\"https://social.codefor.nl/tags/opensource\" class=\"mention hashtag\" rel=\"tag\">#<span>opensource</span></a></p>",
+  "tags": [
+   "diversity",
+   "tech",
+   "opensource"
+  ],
+  "mentions": [
+   "Gina@fosstodon.org"
+  ],
+  "media": [],
+  "replies_count": 0,
+  "reblogs_count": 4,
+  "favourites_count": 17,
+  "card": {
+   "url": "https://nextcloud.com/blog/gina-plat-diversity-in-tech/",
+   "title": "Who gets to build open source? Gina Plat on diversity in tech - Nextcloud",
+   "description": "Our host Ingo talks to Gina Plat, Head of GovTech at OpenProject, open source advocate, and former Dutch gov OSPO, about diversity in tech.",
+   "image": "https://social.codefor.nl/system/cache/preview_cards/images/000/423/921/original/1cafa3492baa14df.png"
+  }
+ },
+ {
   "id": "117863807821933688",
   "created_at": "2026-12-28T11:56:21.658Z",
   "edited_at": null,
